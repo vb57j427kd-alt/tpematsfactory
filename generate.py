@@ -1037,6 +1037,44 @@ VEHICLE_GEO = {
                "either count to a named position, so state the piece count you need and "
                "it is confirmed against the W-273 mould for your year."),
     },
+    # 2026-11-30 GEO batch (same round-robin: single-listing vehicle pages, slug
+    # order, start = (333 * 3) % 301 -> 96, three Geely pages). Every fact below is
+    # read off that page's own catalogue row and the listing text it renders.
+    "geely-ex5-starray-cityray-coolray": {
+        "definition": (
+            "Geely EX5 STARRAY CITYRAY COOLRAY floor liners on this page are 3D TPE "
+            "trays with high side walls and full-coverage moulding, and the model name "
+            "carries four separate Geely vehicles - the EX5, Starray, Cityray and "
+            "Coolray - so fitment is confirmed per vehicle rather than read off the page "
+            "title."),
+        "qa": ("Which Geely models does this page cover?",
+               "Four: the EX5, STARRAY, CITYRAY and COOLRAY. The catalogue stores them "
+               "as one model name and the order is placed against it, so tell us which "
+               "of the four you need and the model year, and the mould is checked "
+               "against that vehicle before the order is confirmed."),
+    },
+    "geely-g6": {
+        "definition": (
+            "Geely g6 mats on this page are all-weather TPE mats with a raised perimeter "
+            "rather than a deep-channel liner, moulded for the left-hand-drive footwell, "
+            "and mud and spills rinse off them instead of soaking in."),
+        "qa": ("Is this a flat mat or a deep-dish liner for the Geely g6?",
+               "A flat mat. The single listing for this model is an all-weather mat with "
+               "a raised perimeter, listed for left-hand drive, and no floor liner or "
+               "cargo liner is listed for the g6 on this page. Send the model year and "
+               "the mould is checked before the order is confirmed."),
+    },
+    "geely-galaxy-l6-edge": {
+        "definition": (
+            "The Geely Galaxy L6 Edge cargo liner on this page is a TPE tray covering "
+            "the cargo area, with a raised lip that holds water, mud and grit inside the "
+            "liner instead of letting it run into the trim; the listing text also writes "
+            "the name as Galaxy L6 Edge Wrap."),
+        "qa": ("Does this page cover the footwells or the cargo area?",
+               "The cargo area. The single listing for this model is a trunk mat / cargo "
+               "liner with a raised lip, and no footwell liner is listed for the Galaxy "
+               "L6 Edge on this page."),
+    },
 }
 
 
