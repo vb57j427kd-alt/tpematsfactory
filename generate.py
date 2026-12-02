@@ -1095,8 +1095,8 @@ VEHICLE_GEO = {
         "definition": (
             "The Geely Xingye floor liner on this page is a custom-fit 3D TPE set built "
             "from a laser-measured three-dimensional form, and the 2021 model year it is "
-            "tooled for comes from the listing's own title, not from a year band printed "
-            "on the vehicle page."),
+            "tooled for comes from the listing's own title rather than from a separately "
+            "stated fitment range."),
         "qa": ("Which model year does this Geely Xingye page cover?",
                "2021. That is the year named in the listing's own title, and the page's "
                "Years field shows the same 2021; this is the only Xingye entry in the "
