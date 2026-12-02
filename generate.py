@@ -1075,6 +1075,47 @@ VEHICLE_GEO = {
                "liner with a raised lip, and no footwell liner is listed for the Galaxy "
                "L6 Edge on this page."),
     },
+    # 2026-12-02 GEO batch (same round-robin: single-listing vehicle pages, slug
+    # order, start = (335 * 3) % 301 -> 102, three Geely pages). Facts below are
+    # read off each page's catalogue row and the listing text that row renders.
+    "geely-xingrui-oriental": {
+        "definition": (
+            "The Geely Xingrui Oriental floor liner on this page is a custom-fit 3D TPE "
+            "set, made up per vehicle and moulded for left-hand drive, with raised side "
+            "walls and a deep channel that holds slush, grit and spilled drinks away from "
+            "the carpet."),
+        "qa": ("Is the Xingrui Oriental liner made for left-hand drive only?",
+               "Yes. The page lists the drive side as LHD and the listing describes the "
+               "sets as moulded for LHD vehicles; no right-hand-drive version is listed "
+               "for this model. The catalogue also gives no model year for the Xingrui "
+               "Oriental, so send your year and the mould is checked before the order is "
+               "confirmed."),
+    },
+    "geely-xingye": {
+        "definition": (
+            "The Geely Xingye floor liner on this page is a custom-fit 3D TPE set built "
+            "from a laser-measured three-dimensional form, and the 2021 model year it is "
+            "tooled for comes from the listing's own title, not from a year band printed "
+            "on the vehicle page."),
+        "qa": ("Which model year does this Geely Xingye page cover?",
+               "2021. That is the year named in the listing's own title, and the page's "
+               "Years field shows the same 2021; this is the only Xingye entry in the "
+               "catalogue. Fitment changes between model years, so if yours is a "
+               "different one, send it and the mould is checked before the order is "
+               "confirmed."),
+    },
+    "geely-xingyuan": {
+        "definition": (
+            "The Geely Xingyuan floor liner on this page is a custom-fit 3D TPE set whose "
+            "piece count the listing does not fix - it states that set composition is "
+            "confirmed on the quotation - and the same listing says both left- and "
+            "right-hand drive versions can be tooled."),
+        "qa": ("How many pieces are in one Geely Xingyuan set?",
+               "The listing does not state a piece count: it says set composition is "
+               "confirmed on the quotation, and this page lists no positions for the "
+               "model. Tell us which positions you need and the piece count is confirmed "
+               "in the quote."),
+    },
 }
 
 
