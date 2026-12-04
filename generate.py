@@ -144,7 +144,7 @@ FINDER_JS = """
       return true;
     });
     if(!hits.length){
-      out.innerHTML='<div class="empty"><b>No listing for that combination yet.</b> Send us the make, model and year - we check tooling and come back with a price and sample lead time, or tell you plainly that we cannot make it. <a href="javascript:void(0)" data-em="yale|mahjongbest.com" style="color:var(--accent)">request this vehicle</a>.</div>';
+      out.innerHTML='<div class="empty"><b>No listing for that combination yet.</b> Send us the make, model and year - we check tooling and come back with a price and sample lead time, or tell you plainly that we cannot make it. <a href="javascript:void(0)" data-em="yale|zzcbtech.com" style="color:var(--accent)">request this vehicle</a>.</div>';
       if(st)st.textContent='';return;
     }
     var cards='',n=0,vlist='';
@@ -375,7 +375,7 @@ def vehicle_dropdown():
     if not VEHICLES:
         return ('<div class="dd-col"><h6>Coverage</h6>'
                 '<a href="/shop-by-vehicle/">Vehicle index</a>'
-                '<a href="javascript:void(0)" data-em="yale|mahjongbest.com">Ask for your model</a></div>')
+                '<a href="javascript:void(0)" data-em="yale|zzcbtech.com">Ask for your model</a></div>')
     makes = {}
     for v in VEHICLES:
         makes.setdefault(v["make"], []).append(v)
@@ -396,10 +396,10 @@ def nav(active=""):
     blog = '<a href="/blog/">Blog</a>' if ARTICLES else ""
     return f"""<nav><div class="wrap nav-in">
 <a href="/" class="logo">{logo()}</a>
-<a href="javascript:void(0)" data-em="yale|mahjongbest.com" class="btn btn-p nav-cta">Get Quote</a>
+<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-p nav-cta">Get Quote</a>
 <div class="nav-links"><a href="/">Home</a>{cats}
 <div class="dd"><a href="/shop-by-vehicle/" class="dd-t">Shop by Vehicle &#9662;</a><div class="dd-menu">{vehicle_dropdown()}</div></div>
-{blog}<a href="javascript:void(0)" data-em="yale|mahjongbest.com" style="color:var(--accent)">Get Quote</a></div>
+{blog}<a href="javascript:void(0)" data-em="yale|zzcbtech.com" style="color:var(--accent)">Get Quote</a></div>
 </div></nav>"""
 
 
@@ -468,7 +468,7 @@ def footer():
 <div><a href="/" class="logo">{logo()}</a><p style="color:var(--t3);font-size:.84rem;margin-top:12px">{SITE['tagline']}. OEM/ODM welcome, worldwide shipping.</p></div>
 <div><h5>Categories</h5>{cat_links}</div>
 <div><h5>Shop by Vehicle</h5>{veh_links}</div>
-<div><h5>Contact</h5><a href="https://wa.me/{WA}" target="_blank" rel="noopener">WhatsApp: +{WA}</a>{contact}<a href="javascript:void(0)" data-em="yale|mahjongbest.com">Request a quote</a> <a href="javascript:void(0)" onclick="openContact()">Payment details</a></div>
+<div><h5>Contact</h5><a href="https://wa.me/{WA}" target="_blank" rel="noopener">WhatsApp: +{WA}</a>{contact}<a href="javascript:void(0)" data-em="yale|zzcbtech.com">Request a quote</a> <a href="javascript:void(0)" onclick="openContact()">Payment details</a></div>
 </div>
 <div class="copy">&copy; {YEAR} {BRAND} ({DOMAIN}). All rights reserved. TPE floor liners, all-weather mats and cargo liners direct from the factory.</div>
 </div></footer>
@@ -655,9 +655,9 @@ def finder_block():
 <div><label>Year</label><select id="fYear"></select></div>
 <div><label>Make</label><select id="fMake"></select></div>
 <div><label>Model</label><select id="fModel"></select></div>
-<div><a class="btn btn-p" href="javascript:void(0)" data-em="yale|mahjongbest.com">Get Quote</a></div>
+<div><a class="btn btn-p" href="javascript:void(0)" data-em="yale|zzcbtech.com">Get Quote</a></div>
 </div>
-<p class="finder-note" style="margin-top:14px">Not in the list? Send us the make, model and year - we check the tooling and come back with price and sample lead time. <a href="javascript:void(0)" data-em="yale|mahjongbest.com" style="color:var(--accent)">Request your vehicle</a></p>
+<p class="finder-note" style="margin-top:14px">Not in the list? Send us the make, model and year - we check the tooling and come back with price and sample lead time. <a href="javascript:void(0)" data-em="yale|zzcbtech.com" style="color:var(--accent)">Request your vehicle</a></p>
 <p class="finder-note" id="fStatus"></p>
 <div class="finder-res" id="fResult"></div>
 </div>"""
@@ -772,7 +772,7 @@ def index_html():
 <h1>3D TPE Car Floor Liners - <span>Factory Direct</span>, Custom Fit</h1>
 <p class="lede">We mould TPE floor liners, all-weather mats and cargo liners for specific vehicles - not universal rubber sheets. Tell us the year, make and model and we quote from existing tooling.</p>
 <div class="hp-cta"><a href="#finder" class="btn btn-p">Find Mats for My Car</a>
-<a href="javascript:void(0)" data-em="yale|mahjongbest.com" class="btn btn-o">Get Wholesale Quote</a>
+<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-o">Get Wholesale Quote</a>
 <a href="https://wa.me/{WA}" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a></div>
 </div>
 {hero_shot}
@@ -807,7 +807,7 @@ def index_html():
 <section id="contact" class="cta"><div class="wrap">
 <h2>Sourcing TPE Car Mats?</h2>
 <p>Factory-direct FOB pricing, low MOQ, samples before bulk. Send your vehicle list and target market.</p>
-<a href="javascript:void(0)" data-em="yale|mahjongbest.com" class="btn btn-p">Get Wholesale Quote</a>
+<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-p">Get Wholesale Quote</a>
 <a href="https://wa.me/{WA}" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp +{WA}</a>
 </div></section>
 <script>{finder_js()}</script>
@@ -888,7 +888,7 @@ def category_html(cid):
 <section id="contact" class="cta"><div class="wrap">
 <h2>Need Bulk Pricing for {c["name"]}?</h2>
 <p>Send your vehicle list and target market - we quote from existing tooling and suggest the SKUs that move in your country.</p>
-<a href="javascript:void(0)" data-em="yale|mahjongbest.com" class="btn btn-p">Get Wholesale Quote</a>
+<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-p">Get Wholesale Quote</a>
 <a href="https://wa.me/{WA}" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp +{WA}</a>
 </div></section>
 {footer()}"""
@@ -975,7 +975,7 @@ def product_page(p):
 <div class="pd-moq">{p["moq"]} &middot; FOB China &middot; Worldwide shipping</div>
 <p class="pd-desc">{p["desc"]}</p>
 <div class="cta-row">
-<a href="javascript:void(0)" data-em="yale|mahjongbest.com" class="btn btn-p">Get Wholesale Quote</a>
+<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-p">Get Wholesale Quote</a>
 <a href="https://wa.me/{WA}?text={p["slug"].replace("-", "%20")}%20inquiry" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp Inquiry</a>
 </div>
 {fit_html}
@@ -1313,7 +1313,7 @@ def vehicle_page(v):
 <div class="sec-head"><div><span class="tag">Vehicle Fitment</span>
 <h1>3D TPE Floor Liners for {vfull(v)}</h1>
 <p style="color:var(--t3);margin-top:8px">{lead_p}</p></div>
-<a href="javascript:void(0)" data-em="yale|mahjongbest.com">Get quote &rarr;</a></div>
+<a href="javascript:void(0)" data-em="yale|zzcbtech.com">Get quote &rarr;</a></div>
 {hero}
 <div class="fit">{meta_html}</div>
 {ysrc}
@@ -1322,14 +1322,14 @@ def vehicle_page(v):
 {geo_html}<section><div class="wrap">
 <div class="sec-head"><div><span class="tag">Available Products</span><h2>{vname(v)} Mats &amp; Liners</h2></div></div>
 {grid}
-<p style="color:var(--t2);font-size:.9rem;margin-top:20px">Not the right year? Fitment changes between generations - <a href="/shop-by-vehicle/" style="color:var(--accent)">pick another year</a> or <a href="javascript:void(0)" data-em="yale|mahjongbest.com" style="color:var(--accent)">tell us your year</a>.</p>
+<p style="color:var(--t2);font-size:.9rem;margin-top:20px">Not the right year? Fitment changes between generations - <a href="/shop-by-vehicle/" style="color:var(--accent)">pick another year</a> or <a href="javascript:void(0)" data-em="yale|zzcbtech.com" style="color:var(--accent)">tell us your year</a>.</p>
 </div></section>
 {faq_block(faq_items)}
 {sib_html}
 <section id="contact" class="cta"><div class="wrap">
 <h2>{vname(v)} Floor Liners - Wholesale</h2>
 <p>Samples before bulk, OEM branding, container consolidation. Send your quantity and market.</p>
-<a href="javascript:void(0)" data-em="yale|mahjongbest.com" class="btn btn-p">Get Wholesale Quote</a>
+<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-p">Get Wholesale Quote</a>
 <a href="https://wa.me/{WA}" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp +{WA}</a>
 </div></section>
 {footer()}"""
@@ -1381,7 +1381,7 @@ def vehicle_index():
 <section id="contact" class="cta"><div class="wrap">
 <h2>Don't See Your Car?</h2>
 <p>Send the make, model and year. We check the tooling list and reply with FOB pricing, MOQ and sample lead time - or tell you straight away if it is not something we can make.</p>
-<a href="javascript:void(0)" data-em="yale|mahjongbest.com" class="btn btn-p">Request Your Vehicle</a>
+<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-p">Request Your Vehicle</a>
 <a href="https://wa.me/{WA}" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp +{WA}</a>
 </div></section>
 {footer()}"""
@@ -1430,7 +1430,7 @@ def article_page(a):
 <section id="contact" class="cta"><div class="wrap">
 <h2>Need a Quote for TPE Mats?</h2>
 <p>Send your vehicle list, quantity and target market.</p>
-<a href="javascript:void(0)" data-em="yale|mahjongbest.com" class="btn btn-p">Get Wholesale Quote</a>
+<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-p">Get Wholesale Quote</a>
 </div></section>
 {footer()}"""
     return shell(title, desc, canonical, a.get("img", ""), body, ld)

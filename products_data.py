@@ -31,7 +31,7 @@ SITE = {
     # address, which had two test messages actually arrive on 2026-09-20.
     # Note mahjongbest.com currently publishes TWO SPF records (-all and ~all),
     # so receivers may treat its sender policy as ambiguous.
-    "email": "yale@mahjongbest.com",
+    "email": "yale@zzcbtech.com",
     "formspree": "mvkgzrqr",  # form Wholesale Quote Request, verified 2026-09-20; test POST returned HTTP 200
     "ga4": "G-QH57L3C2J0",    # created 2026-09-20, dedicated to this site
     "clarity": "yl2mwy2l99",  # created 2026-09-20, dedicated to this site
