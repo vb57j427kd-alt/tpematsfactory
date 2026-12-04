@@ -1151,19 +1151,56 @@ VEHICLE_GEO = {
                "different one, send it and the mould is checked before the order is "
                "confirmed."),
     },
-    "geely-xingyuan": {
-        "definition": (
-            "The Geely Xingyuan floor liner on this page is a custom-fit 3D TPE set whose "
-            "piece count the listing does not fix - it states that set composition is "
-            "confirmed on the quotation - and the same listing says both left- and "
-            "right-hand drive versions can be tooled."),
-        "qa": ("How many pieces are in one Geely Xingyuan set?",
-               "The listing does not state a piece count: it says set composition is "
-               "confirmed on the quotation, and this page lists no positions for the "
-               "model. Tell us which positions you need and the piece count is confirmed "
-               "in the quote."),
-    },
-}
+     "geely-xingyuan": {
+         "definition": (
+             "The Geely Xingyuan floor liner on this page is a custom-fit 3D TPE set whose "
+             "piece count the listing does not fix - it states that set composition is "
+             "confirmed on the quotation - and the same listing says both left- and "
+             "right-hand drive versions can be tooled."),
+         "qa": ("How many pieces are in one Geely Xingyuan set?",
+                "The listing does not state a piece count: it says set composition is "
+                "confirmed on the quotation, and this page lists no positions for the "
+                "model. Tell us which positions you need and the piece count is confirmed "
+                "in the quote."),
+     },
+     # 2026-12-04 GEO batch (same round-robin: single-listing vehicle pages, slug
+     # order, start = (337 * 3) % 301 -> 108). Facts below are read off each page's
+     # own catalogue row and the listing text that row renders on the page itself.
+     "haval-h6": {
+         "definition": (
+             "Haval H6 all-weather mats on this page are custom-fit TPE mats moulded to "
+             "the 2021-2024 H6 footwell in 5 mm material, halogen-free and recyclable, in "
+             "a compound with no plasticiser, so there is no chemical smell in a hot cabin "
+             "and mud and spills rinse straight off."),
+         "qa": ("Is the Haval H6 mat priced per piece or as a set?",
+                "Per piece. The listing is priced at $17/piece with a 10-piece minimum and "
+                "separately says sets are made up per vehicle, so state the piece count "
+                "your car needs and it is confirmed against the mould before the order is "
+                "placed."),
+     },
+     "haval-h6-2021-2024": {
+         "definition": (
+             "The Haval H6 2021-2024 floor liner on this page is a three-piece 3D TPE set "
+             "moulded to the footwell of that year range in 5 mm material, odourless and "
+             "halogen-free, and it stays flexible in cold weather instead of cracking."),
+         "qa": ("Which positions does the three-piece Haval H6 2021-2024 set cover?",
+                "The listing states a three-piece set for 2021-2024 but does not name which "
+                "positions those three pieces cover, and this page carries no positions "
+                "field for the model. Tell us which footwells you need covered and the "
+                "piece count is confirmed against the mould before ordering."),
+     },
+     "honda-accord-11th": {
+         "definition": (
+             "Honda Accord 11th floor liners on this page are custom-fit 3D TPE trays made "
+             "up per vehicle for model year 2023, odourless and halogen-free, and they "
+             "rinse clean rather than needing to be scrubbed."),
+         "qa": ("Does this page state a model year for the Honda Accord 11th?",
+                "Yes - 2023. That is the only year the catalogue gives for this entry and "
+                "the listing's own title names the same year. Fitment changes between model "
+                "years, so if your Accord is a different one, send the year and the mould "
+                "is checked before the order is confirmed."),
+     },
+ }
 
 
 def geo_lead(v, prods):
