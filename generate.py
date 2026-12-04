@@ -60,6 +60,63 @@ if os.path.isfile(_home_css_path):
 JS = """
 function openContact(){var m=document.getElementById('modal');if(m)m.classList.add('open')}
 function closeQuote(){var m=document.getElementById('modal');if(m)m.classList.remove('open')}
+ function qv(id){var e=document.getElementById(id);return e?e.value:''}
+ function openQuote(el){
+   var m=document.getElementById('qmodal'),f=document.getElementById('qform');
+   if(!m||!f)return;
+   var p=el&&el.getAttribute?el.getAttribute('data-product'):'';
+   var hid=document.getElementById('qProduct'),line=document.getElementById('qfor');
+   if(hid)hid.value=p||'';
+   if(line)line.textContent=p?('Enquiring about: '+p):'TPE floor liners, all-weather mats and cargo liners - factory-direct FOB pricing.';
+   m.classList.add('open');
+   var n=document.getElementById('qName');
+   if(n)setTimeout(function(){n.focus()},60);
+ }
+ function closeQuoteForm(){
+   var m=document.getElementById('qmodal');if(m)m.classList.remove('open');
+   var b=document.getElementById('qSend'),s=document.getElementById('qStatus');
+   if(b){b.disabled=false;b.textContent='Send Enquiry'}
+   if(s)s.textContent='';
+ }
+ function sendQuote(ev){
+   if(ev&&ev.preventDefault)ev.preventDefault();
+   var f=document.getElementById('qform');
+   if(!f)return false;
+   var b=document.getElementById('qSend'),s=document.getElementById('qStatus');
+   var name=qv('qName'),email=qv('qEmail');
+   if(!name||!email){if(s)s.textContent='Please add your name and email so we can reply.';return false}
+   var fd=new FormData(f);
+   fd.append('access_key',__ACCESS_KEY__);
+   fd.append('subject','TPE mats enquiry - '+name);
+   fd.append('from_name','tpematsfactory.com enquiry form');
+   fd.append('page_url',location.href);
+   if(b){b.disabled=true;b.textContent='Sending...'}
+   if(s)s.textContent='';
+   fetch('https://api.web3forms.com/submit',{method:'POST',headers:{Accept:'application/json'},body:fd})
+     .then(function(r){return r.json()})
+     .then(function(d){
+       if(d&&d.success){
+         f.reset();
+         var hid=document.getElementById('qProduct');if(hid)hid.value='';
+         if(b){b.textContent='Sent - thank you'}
+         if(s){
+           s.innerHTML='Enquiry sent. We reply within 24 hours on working days. To add photos or a vehicle list, email <a href="javascript:void(0)" data-em="__EMLOCAL__|__EMDOMAIN__" data-lbl="Email {e}" style="color:var(--accent)">Email us</a> or send it on WhatsApp.';
+           if(typeof fillEmail==='function')fillEmail();
+         }
+         setTimeout(closeQuoteForm,9000);
+       }else{
+         if(b){b.disabled=false;b.textContent='Send Enquiry'}
+         if(s)s.innerHTML='That did not go through. Please try again, or email <a href="javascript:void(0)" data-em="__EMLOCAL__|__EMDOMAIN__" data-lbl="Email {e}" style="color:var(--accent)">Email us</a>.';
+         if(typeof fillEmail==='function')fillEmail();
+       }
+     })
+     .catch(function(){
+       if(b){b.disabled=false;b.textContent='Send Enquiry'}
+       if(s)s.innerHTML='No connection to the form service. Please email <a href="javascript:void(0)" data-em="__EMLOCAL__|__EMDOMAIN__" data-lbl="Email {e}" style="color:var(--accent)">Email us</a> instead.';
+       if(typeof fillEmail==='function')fillEmail();
+     });
+   return false;
+ }
  function fillEmail(){
    // Assemble the address at runtime: Cloudflare's email obfuscation rewrites the
    // literal form into a /cdn-cgi path that 404s on this zone (see email_link()).
@@ -74,12 +131,17 @@ function closeQuote(){var m=document.getElementById('modal');if(m)m.classList.re
    }
  }
  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',fillEmail)}else{fillEmail()}
- document.addEventListener('DOMContentLoaded',function(){
-   var m=document.getElementById('modal');
-   if(!m)return;
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeQuote()});
-  m.addEventListener('click',function(e){if(e.target===m)closeQuote()});
-});
+  document.addEventListener('DOMContentLoaded',function(){
+    var m=document.getElementById('modal'),q=document.getElementById('qmodal');
+    if(!m&&!q)return;
+   document.addEventListener('keydown',function(e){
+     if(e.key!=='Escape')return;
+     if(q&&q.classList.contains('open')){closeQuoteForm();return}
+     closeQuote();
+   });
+   if(m)m.addEventListener('click',function(e){if(e.target===m)closeQuote()});
+   if(q)q.addEventListener('click',function(e){if(e.target===q)closeQuoteForm()});
+ });
 """
 
 FINDER_JS = """
@@ -192,18 +254,21 @@ def analytics():
 
 
 def js():
-    fs = ""
-    if SITE.get("formspree"):
-        fs = ("var fd=new FormData();fd.append('product',currentProduct);fd.append('name',g('qName'));"
-              "fd.append('email',g('qEmail'));fd.append('country',g('qCountry'));fd.append('phone',g('qPhone'));"
-              "fd.append('company',g('qCompany'));fd.append('vehicle',g('qVehicle'));fd.append('quantity',g('qQty'));"
-              "fd.append('message',g('qMsg'));"
-              f"fetch('https://formspree.io/f/{SITE['formspree']}',{{method:'POST',body:fd,headers:{{Accept:'application/json'}}}}).catch(function(){{}});")
-    # json.dumps, not a raw substitution: the brand lands inside a JS string
-    # literal, so an unquoted name would be a SyntaxError on every page.
-    return (JS.replace("__BRAND__", json.dumps(BRAND))
-              .replace("__WA__", WA)
-              .replace("__FORMSPREE__", fs))
+    """Page script.
+
+    The old Formspree branch is gone rather than kept "just in case": the JS
+    template stopped carrying a __FORMSPREE__ placeholder when the quote form was
+    pulled out on 2026-11-18, so that replace() emitted nothing and the site ended
+    up with a dead `formspree: mvkgzrqr` config and no form on any page. Enquiries
+    now post to Web3Forms; the access key is the only thing injected here, and it
+    is safe to ship in public HTML - it can only send to the one bound inbox.
+    """
+    key = SITE.get("web3forms") or ""
+    em = SITE.get("email") or ""
+    local, _, domain = em.partition("@")
+    return (JS.replace("__ACCESS_KEY__", json.dumps(key))
+              .replace("__EMLOCAL__", local)
+              .replace("__EMDOMAIN__", domain))
 
 
 def finder_js():
@@ -396,10 +461,10 @@ def nav(active=""):
     blog = '<a href="/blog/">Blog</a>' if ARTICLES else ""
     return f"""<nav><div class="wrap nav-in">
 <a href="/" class="logo">{logo()}</a>
-<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-p nav-cta">Get Quote</a>
+<a href="javascript:void(0)" onclick="openQuote(this)" class="btn btn-p nav-cta">Get Quote</a>
 <div class="nav-links"><a href="/">Home</a>{cats}
 <div class="dd"><a href="/shop-by-vehicle/" class="dd-t">Shop by Vehicle &#9662;</a><div class="dd-menu">{vehicle_dropdown()}</div></div>
-{blog}<a href="javascript:void(0)" data-em="yale|zzcbtech.com" style="color:var(--accent)">Get Quote</a></div>
+{blog}<a href="javascript:void(0)" onclick="openQuote(this)" style="color:var(--accent)">Get Quote</a></div>
 </div></nav>"""
 
 
@@ -453,6 +518,56 @@ def quote_modal():
 {bank}
 </div></div>"""
 
+def quote_cta(text, cls="btn btn-p", product="", style=""):
+    """A call to action that opens the enquiry form.
+
+    Deliberately not an email_link: a mailto only fires for a visitor who has a
+    mail client wired up, and most overseas buyers tap these on a phone where
+    nothing at all happens. The form posts to Web3Forms and lands in the inbox
+    that the access key is bound to.
+    """
+    attrs = ' class="%s"' % cls if cls else ""
+    if style:
+        attrs += ' style="%s"' % style
+    prod = ' data-product="%s"' % product if product else ""
+    return '<a href="javascript:void(0)" onclick="openQuote(this)"%s%s>%s</a>' % (attrs, prod, text)
+
+
+def quote_form():
+    """Enquiry form, rendered once per page inside #qmodal.
+
+    Styling reuses the .fg / .fg2 / .mbtn classes that were already in theme.css
+    from the form this site had before 2026-11-18. The access key is injected by
+    js(); with no key configured the submit simply fails and the fallback email
+    line is what the buyer sees, so the page never lies about having sent it.
+    """
+    return f"""<div class="modal" id="qmodal"><div class="mbox">
+<button class="mclose" type="button" onclick="closeQuoteForm()">&times;</button>
+<h3>Request a Wholesale Quote</h3>
+<p class="prod-line" id="qfor">TPE floor liners, all-weather mats and cargo liners - factory-direct FOB pricing.</p>
+<form id="qform" onsubmit="return sendQuote(event)" novalidate>
+<div class="fg2">
+<div class="fg"><label for="qName">Name *</label><input id="qName" name="name" type="text" autocomplete="name" required></div>
+<div class="fg"><label for="qCompany">Company</label><input id="qCompany" name="company" type="text" autocomplete="organization"></div>
+</div>
+<div class="fg2">
+<div class="fg"><label for="qEmail">Email *</label><input id="qEmail" name="email" type="email" autocomplete="email" required></div>
+<div class="fg"><label for="qPhone">Phone / WhatsApp</label><input id="qPhone" name="phone" type="tel" autocomplete="tel"></div>
+</div>
+<div class="fg2">
+<div class="fg"><label for="qCountry">Country</label><input id="qCountry" name="country" type="text" autocomplete="country-name"></div>
+<div class="fg"><label for="qVehicle">Vehicle / model</label><input id="qVehicle" name="vehicle" type="text" placeholder="e.g. Toyota Hilux 2019"></div>
+</div>
+<div class="fg"><label for="qQty">Quantity</label><input id="qQty" name="quantity" type="text" placeholder="e.g. 300 sets, or one 20ft container"></div>
+<div class="fg"><label for="qMsg">What do you need?</label><textarea id="qMsg" name="message" rows="4" placeholder="Vehicle list, target market, samples, OEM branding..."></textarea></div>
+<input type="hidden" id="qProduct" name="product" value="">
+<button class="mbtn" type="submit" id="qSend">Send Enquiry</button>
+<p class="prod-line" id="qStatus" role="status" aria-live="polite" style="margin-top:12px"></p>
+<noscript><p class="prod-line">This form needs JavaScript. Email {SITE.get('email','')} or message us on WhatsApp +{WA} instead.</p></noscript>
+</form>
+</div></div>"""
+
+
 def footer():
     cat_links = "".join(f'<a href="/{c["id"]}/">{c["name"]}</a>' for c in CATEGORIES)
     if VEHICLES:
@@ -468,13 +583,14 @@ def footer():
 <div><a href="/" class="logo">{logo()}</a><p style="color:var(--t3);font-size:.84rem;margin-top:12px">{SITE['tagline']}. OEM/ODM welcome, worldwide shipping.</p></div>
 <div><h5>Categories</h5>{cat_links}</div>
 <div><h5>Shop by Vehicle</h5>{veh_links}</div>
-<div><h5>Contact</h5><a href="https://wa.me/{WA}" target="_blank" rel="noopener">WhatsApp: +{WA}</a>{contact}<a href="javascript:void(0)" data-em="yale|zzcbtech.com">Request a quote</a> <a href="javascript:void(0)" onclick="openContact()">Payment details</a></div>
-</div>
-<div class="copy">&copy; {YEAR} {BRAND} ({DOMAIN}). All rights reserved. TPE floor liners, all-weather mats and cargo liners direct from the factory.</div>
-</div></footer>
-<script>var currentOrderProduct='';</script>
-{quote_modal()}
-<script>{js()}</script>
+<div><h5>Contact</h5><a href="https://wa.me/{WA}" target="_blank" rel="noopener">WhatsApp: +{WA}</a>{contact}<a href="javascript:void(0)" onclick="openQuote(this)">Request a quote</a> <a href="javascript:void(0)" onclick="openContact()">Payment details</a></div>
+ </div>
+ <div class="copy">&copy; {YEAR} {BRAND} ({DOMAIN}). All rights reserved. TPE floor liners, all-weather mats and cargo liners direct from the factory.</div>
+ </div></footer>
+ <script>var currentOrderProduct='';</script>
+ {quote_modal()}
+ {quote_form()}
+ <script>{js()}</script>
 </body></html>"""
 
 
@@ -655,7 +771,7 @@ def finder_block():
 <div><label>Year</label><select id="fYear"></select></div>
 <div><label>Make</label><select id="fMake"></select></div>
 <div><label>Model</label><select id="fModel"></select></div>
-<div><a class="btn btn-p" href="javascript:void(0)" data-em="yale|zzcbtech.com">Get Quote</a></div>
+<div><a class="btn btn-p" href="javascript:void(0)" onclick="openQuote(this)">Get Quote</a></div>
 </div>
 <p class="finder-note" style="margin-top:14px">Not in the list? Send us the make, model and year - we check the tooling and come back with price and sample lead time. <a href="javascript:void(0)" data-em="yale|zzcbtech.com" style="color:var(--accent)">Request your vehicle</a></p>
 <p class="finder-note" id="fStatus"></p>
@@ -772,7 +888,7 @@ def index_html():
 <h1>3D TPE Car Floor Liners - <span>Factory Direct</span>, Custom Fit</h1>
 <p class="lede">We mould TPE floor liners, all-weather mats and cargo liners for specific vehicles - not universal rubber sheets. Tell us the year, make and model and we quote from existing tooling.</p>
 <div class="hp-cta"><a href="#finder" class="btn btn-p">Find Mats for My Car</a>
-<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-o">Get Wholesale Quote</a>
+<a href="javascript:void(0)" onclick="openQuote(this)" class="btn btn-o">Get Wholesale Quote</a>
 <a href="https://wa.me/{WA}" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a></div>
 </div>
 {hero_shot}
@@ -807,7 +923,7 @@ def index_html():
 <section id="contact" class="cta"><div class="wrap">
 <h2>Sourcing TPE Car Mats?</h2>
 <p>Factory-direct FOB pricing, low MOQ, samples before bulk. Send your vehicle list and target market.</p>
-<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-p">Get Wholesale Quote</a>
+<a href="javascript:void(0)" onclick="openQuote(this)" class="btn btn-p">Get Wholesale Quote</a>
 <a href="https://wa.me/{WA}" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp +{WA}</a>
 </div></section>
 <script>{finder_js()}</script>
@@ -888,7 +1004,7 @@ def category_html(cid):
 <section id="contact" class="cta"><div class="wrap">
 <h2>Need Bulk Pricing for {c["name"]}?</h2>
 <p>Send your vehicle list and target market - we quote from existing tooling and suggest the SKUs that move in your country.</p>
-<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-p">Get Wholesale Quote</a>
+<a href="javascript:void(0)" onclick="openQuote(this)" data-product="{c["name"]}" class="btn btn-p">Get Wholesale Quote</a>
 <a href="https://wa.me/{WA}" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp +{WA}</a>
 </div></section>
 {footer()}"""
@@ -975,7 +1091,7 @@ def product_page(p):
 <div class="pd-moq">{p["moq"]} &middot; FOB China &middot; Worldwide shipping</div>
 <p class="pd-desc">{p["desc"]}</p>
 <div class="cta-row">
-<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-p">Get Wholesale Quote</a>
+<a href="javascript:void(0)" onclick="openQuote(this)" data-product="{p["name"]}" class="btn btn-p">Get Wholesale Quote</a>
 <a href="https://wa.me/{WA}?text={p["slug"].replace("-", "%20")}%20inquiry" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp Inquiry</a>
 </div>
 {fit_html}
@@ -1329,7 +1445,7 @@ def vehicle_page(v):
 <section id="contact" class="cta"><div class="wrap">
 <h2>{vname(v)} Floor Liners - Wholesale</h2>
 <p>Samples before bulk, OEM branding, container consolidation. Send your quantity and market.</p>
-<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-p">Get Wholesale Quote</a>
+<a href="javascript:void(0)" onclick="openQuote(this)" data-product="{vname(v)}" class="btn btn-p">Get Wholesale Quote</a>
 <a href="https://wa.me/{WA}" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp +{WA}</a>
 </div></section>
 {footer()}"""
@@ -1381,7 +1497,7 @@ def vehicle_index():
 <section id="contact" class="cta"><div class="wrap">
 <h2>Don't See Your Car?</h2>
 <p>Send the make, model and year. We check the tooling list and reply with FOB pricing, MOQ and sample lead time - or tell you straight away if it is not something we can make.</p>
-<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-p">Request Your Vehicle</a>
+<a href="javascript:void(0)" onclick="openQuote(this)" class="btn btn-p">Request Your Vehicle</a>
 <a href="https://wa.me/{WA}" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp +{WA}</a>
 </div></section>
 {footer()}"""
@@ -1430,7 +1546,7 @@ def article_page(a):
 <section id="contact" class="cta"><div class="wrap">
 <h2>Need a Quote for TPE Mats?</h2>
 <p>Send your vehicle list, quantity and target market.</p>
-<a href="javascript:void(0)" data-em="yale|zzcbtech.com" class="btn btn-p">Get Wholesale Quote</a>
+<a href="javascript:void(0)" onclick="openQuote(this)" class="btn btn-p">Get Wholesale Quote</a>
 </div></section>
 {footer()}"""
     return shell(title, desc, canonical, a.get("img", ""), body, ld)
@@ -1662,7 +1778,7 @@ def main():
           f"{sum(len(v['products']) for v in vehicles_payload())} linked product cards")
     sitemap_urls = sitemap_xml().count("<url>")
     print(f"sitemap.xml        : {sitemap_urls} URLs")
-    missing = [k for k in ("email", "formspree", "ga4", "clarity") if not SITE.get(k)]
+    missing = [k for k in ("email", "web3forms", "ga4", "clarity") if not SITE.get(k)]
     if missing:
         print("PLACEHOLDER config still empty (generator skipped them): " + ", ".join(missing))
     if not PRODUCTS:

@@ -161,8 +161,13 @@ check("only this site's GA4 id is injected",
       (f"gtag/js?id={pd.SITE['ga4']}" in home) if pd.SITE.get("ga4") else ("googletagmanager" not in home))
 check("only this site's Clarity id is injected",
       (f'"clarity","script","{pd.SITE["clarity"]}"' in home) if pd.SITE.get("clarity") else ("clarity.ms" not in home))
-check("no formspree endpoint while formspree is unconfigured",
-      ("formspree.io" not in home) if not pd.SITE.get("formspree") else True)
+check("no dead formspree endpoint in the markup", "formspree.io" not in home)
+check("quote form is rendered on the page", 'id="qmodal"' in home and 'id="qform"' in home)
+check("quote form posts to the site's own Web3Forms key",
+      ("access_key" in home) and (pd.SITE["web3forms"] in home) if pd.SITE.get("web3forms")
+      else ("access_key" not in home))
+check("every quote CTA opens the form instead of a mailto",
+      home.count('onclick="openQuote(this)"') >= 5, home.count('onclick="openQuote(this)"'))
 SIBLING_IDS = ("G-5J9VBPKTB4", "xtrv7vr8dn", "xeeynyba")   # BHT's GA4, Clarity, Formspree
 leaked = [i for i in SIBLING_IDS if i in home]
 check("no sibling site's analytics/form id leaked in", not leaked, leaked)
@@ -246,10 +251,14 @@ if js_bad is None:
     print("  SKIP  node not found - inline JS syntax check did not run")
 else:
     check("every inline <script> passes node --check", not js_bad, js_bad[:2])
-# submitQuote/openQuote belonged to the Formspree inquiry form, retired 2026-11
-# (commit 55abc7e2). What must exist now is the mail-draft CTA assembly.
-check("quote modal handlers are defined in the emitted JS",
-      all(f"function {fn}" in home2 for fn in ("openContact", "closeQuote", "fillEmail")))
+# openQuote/sendQuote drive the enquiry form that replaced the Formspree one
+# (the old Formspree branch had been a no-op since 2026-11-18, so the site went
+# live with no form at all). fillEmail still assembles the fallback mail link.
+check("form and quote modal handlers are defined in the emitted JS",
+      all(f"function {fn}" in home2 for fn in
+          ("openContact", "closeQuote", "fillEmail", "openQuote", "closeQuoteForm", "sendQuote")))
+check("the submitted payload carries the access key, not a stale form id",
+      "access_key" in home2 and "mvkgzrqr" not in home2)
 
 types = {}
 for root, _dirs, files in os.walk(sample):

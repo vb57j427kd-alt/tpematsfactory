@@ -24,15 +24,19 @@ SITE = {
     "tagline": "3D TPE Car Floor Liners Direct from the Factory",
     "whatsapp": "8618669693290",
 
-    # Switched 2026-11-18 at the owner's instruction: TMF inquiries now go to the
-    # mahjongbest.com mailbox. Only the DOMAIN side is verified from here (MX
-    # 5/10/15 mx1-3.qiye.aliyun.com resolves publicly); whether the individual
-    # mailbox accepts mail was NOT proven on this machine, unlike the previous
-    # address, which had two test messages actually arrive on 2026-09-20.
-    # Note mahjongbest.com currently publishes TWO SPF records (-all and ~all),
-    # so receivers may treat its sender policy as ambiguous.
+    # Switched 2026-12-04 at the owner's instruction: every site now publishes the
+    # same address, yale@zzcbtech.com (domain MX 5/10/15 mx1-3.qiye.aliyun.com,
+    # the company's own Aliyun enterprise mailbox).
+    #
+    # The old formspree id (mvkgzrqr) is deliberately gone, not just unused: the
+    # JS template stopped carrying its __FORMSPREE__ placeholder when the quote
+    # form was pulled out on 2026-11-18, so the generator emitted nothing and the
+    # site shipped with no form at all - every quote button was a bare mailto that
+    # does nothing on a phone. Enquiries now post to Web3Forms through the key
+    # below; it is bound to yale@zzcbtech.com and is safe in public HTML because
+    # it can only send to that one inbox.
     "email": "yale@zzcbtech.com",
-    "formspree": "mvkgzrqr",  # form Wholesale Quote Request, verified 2026-09-20; test POST returned HTTP 200
+    "web3forms": "1f288a87-5323-4269-b34a-0590364db981",  # zzcbtech Contact Form, recipient verified 2026-12-04
     "ga4": "G-QH57L3C2J0",    # created 2026-09-20, dedicated to this site
     "clarity": "yl2mwy2l99",  # created 2026-09-20, dedicated to this site
 
