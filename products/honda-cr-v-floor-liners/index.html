@@ -380,7 +380,9 @@ footer{background:var(--dark);color:var(--on-dark-2);padding:68px 0 30px}
   .trust div b{font-size:1.3rem}
   .specs td{padding:9px 11px;font-size:.82rem}
   .tbl .specs{min-width:380px}
-  .hero{padding:64px 0 52px}
+  /* 2026-12-04: the dark hero used to eat the whole first screen on phones
+     (64/52 + 1.7rem h1), so the white content started below the fold. */
+  .hero{padding:40px 0 36px}
   .hero h1{font-size:1.7rem}
   section{padding:52px 0}
   .cta{padding:64px 20px}
