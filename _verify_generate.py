@@ -210,7 +210,7 @@ check("brand is quoted inside the emitted JS (no bare identifier)", "+TPE Mats F
 check("product page has Vehicle Fitment block", "Vehicle Fitment" in ph)
 check("product page fitment shows years", "2017-2026" in ph)
 check("product page links back to vehicle page", "/shop-by-vehicle/honda/cr-v/" in ph)
-check("product page has both CTAs", "openQuote(" in ph and "wa.me" in ph)
+check("product page has both CTAs", "data-em=" in ph and "wa.me" in ph)
 check("sitemap vehicle URL at 0.9", "<priority>0.9</priority>" in sm)
 sm2 = read(os.path.join(sample, "sitemap.xml"))
 check("sitemap contains vehicle URL", "/shop-by-vehicle/honda/cr-v/" in sm2)
@@ -246,8 +246,10 @@ if js_bad is None:
     print("  SKIP  node not found - inline JS syntax check did not run")
 else:
     check("every inline <script> passes node --check", not js_bad, js_bad[:2])
+# submitQuote/openQuote belonged to the Formspree inquiry form, retired 2026-11
+# (commit 55abc7e2). What must exist now is the mail-draft CTA assembly.
 check("quote modal handlers are defined in the emitted JS",
-      all(f"function {fn}" in home2 for fn in ("openQuote", "closeQuote", "submitQuote")))
+      all(f"function {fn}" in home2 for fn in ("openContact", "closeQuote", "fillEmail")))
 
 types = {}
 for root, _dirs, files in os.walk(sample):

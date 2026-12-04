@@ -1,0 +1,119 @@
+/* ---------------------------------------------------------------------------
+   Homepage-only styles. Loaded into index.html only (generate.py reads this
+   file and appends it after theme.css in the inlined <style>), so every other
+   page still ships theme.css untouched and byte-identical.
+
+   Why this file exists: the homepage needed a different composition from the
+   inner pages - a product-led hero, a fitment band directly under it, category
+   tiles with photography. Doing that by overriding .hero / .feats globally
+   would have changed 1322 other pages.
+   --------------------------------------------------------------------------- */
+
+/* ------------------------------------------------------------- hero (light) */
+/* 2026-12-04: was a dark, text-only band with the whole right half empty and
+   the stat row inside it, which pushed every white section below the phone
+   fold. Now: white canvas, copy left, full product set right. */
+body.home .hp-hero{background:var(--bg);border-bottom:1px solid var(--line);padding:52px 0 58px}
+.hp-in{display:grid;grid-template-columns:1.06fr .94fr;gap:54px;align-items:center}
+.hp-copy .eyebrow{display:flex;align-items:center;gap:9px;color:var(--accent);font-size:.8rem;font-weight:500;margin:0 0 16px}
+.hp-copy .eyebrow::before{content:'';width:20px;height:1px;background:var(--accent);display:block;flex:none}
+.hp-hero h1{font-size:2.32rem;line-height:1.14;font-weight:500;color:var(--ink);margin:0 0 18px;max-width:560px}
+.hp-hero h1 span{font-weight:600}
+.hp-hero .lede{color:var(--ink2);font-size:1rem;line-height:1.76;max-width:505px;margin:0 0 26px}
+.hp-cta{display:flex;gap:10px;flex-wrap:wrap}
+/* capped at 500px: the image alone was setting the hero height to 661px, which
+   pushed the dark fitment band just past a 900px first screen */
+.hp-shot{margin:0 auto;display:flex;align-items:center;justify-content:center;width:100%;max-width:500px}
+.hp-shot img{width:100%;height:auto;display:block}
+
+/* ------------------------------------------------------------- fact strip -- */
+.strip{background:var(--bg);border-bottom:1px solid var(--line)}
+.strip-in{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip-in div{padding:22px 0 22px 26px;border-left:1px solid var(--line)}
+.strip-in div:first-child{border-left:0;padding-left:0}
+.strip-in b{display:block;font-size:1.3rem;font-weight:500;color:var(--ink);line-height:1.2}
+.strip-in span{display:block;font-size:.75rem;color:var(--ink3);margin-top:4px}
+
+/* ------------------------------------------------------- fitment band (dark) */
+/* The vehicle finder is the conversion tool, so it now sits directly under the
+   hero on the one dark band of the page - what every reference in DESIGN.md
+   does. Light panel on dark = the focal point. */
+body.home .finder-band{background:var(--dark);padding:50px 0;border-bottom:0}
+.fb-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:22px;flex-wrap:wrap}
+.fb-head h2{font-size:1.5rem;font-weight:500;color:#fff;margin:0 0 6px}
+.fb-head p{color:rgba(255,255,255,.62);font-size:.88rem;margin:0;max-width:640px}
+.fb-head a{color:rgba(255,255,255,.62);font-size:.84rem;white-space:nowrap}
+.fb-head a:hover{color:#fff}
+.finder-band .finder{background:var(--bg);border:0;padding:24px}
+
+/* --------------------------------------------------------- category tiles -- */
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.cat-card{display:block;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:border-color .18s}
+.cat-card:hover{border-color:var(--ink)}
+.cat-img{aspect-ratio:4/3;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cat-img img{width:100%;height:100%;object-fit:contain;padding:12px;display:block}
+.cat-body{padding:15px 17px 17px}
+.cat-body h3{font-size:.93rem;font-weight:500;color:var(--ink);margin:0 0 6px}
+.cat-body p{font-size:.81rem;color:var(--ink3);line-height:1.6;margin:0 0 11px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cat-body span{font-size:.79rem;color:var(--accent)}
+
+/* ------------------------------------------------------ vehicle index rows -- */
+/* Was 8 bordered cards on a grey band (699px of database dump). Now a hairline
+   index: same links, a third of the height, reads as navigation. */
+.mk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.mk{display:block;background:var(--bg);padding:12px 15px;transition:background-color .18s}
+.mk:hover{background:var(--surface)}
+.mk b{display:block;font-size:.86rem;font-weight:500;color:var(--ink);line-height:1.35}
+.mk span{display:block;font-size:.75rem;color:var(--ink3);margin-top:2px}
+
+/* ------------------------------------------------------------- home rhythm -- */
+body.home section{padding:72px 0}
+body.home .sec-head{margin-bottom:28px}
+body.home #oem .feats{grid-template-columns:repeat(4,1fr)}
+body.home .cta{padding:66px 24px}
+
+/* -------------------------------------------------------------- responsive -- */
+@media(max-width:1060px){
+  .hp-in{gap:34px}
+  .hp-hero h1{font-size:2rem}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:900px){
+  body.home .hp-hero{padding:36px 0 40px}
+  .hp-in{grid-template-columns:1fr;gap:26px}
+  .hp-copy .eyebrow{margin-bottom:12px}
+  .hp-hero h1{max-width:none}
+  .hp-hero .lede{max-width:none}
+  .hp-shot{max-width:430px;margin:0 auto;width:100%}
+  .strip-in{grid-template-columns:repeat(2,1fr)}
+  .strip-in div{padding:16px 0 16px 18px}
+  .strip-in div:nth-child(odd){border-left:0;padding-left:0}
+  .strip-in div:nth-child(n+3){border-top:1px solid var(--line)}
+  body.home .finder-band{padding:38px 0}
+  .fb-head{margin-bottom:18px}
+  .finder-band .finder{padding:18px}
+  .mk-grid{grid-template-columns:repeat(2,1fr)}
+  body.home #oem .feats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+  body.home .hp-hero{padding:26px 0 32px}
+  .hp-hero h1{font-size:1.6rem;line-height:1.2;margin-bottom:14px}
+  .hp-hero .lede{font-size:.94rem;line-height:1.7;margin-bottom:20px}
+  /* one per row: at 156px "Get Wholesale Quote" broke over two lines and the
+     two-up row looked uneven, so the three CTAs stack instead */
+  .hp-cta{display:grid;grid-template-columns:1fr;gap:8px}
+  .hp-cta .btn{padding:11px 14px;font-size:.87rem;text-align:center}
+  .hp-shot{max-width:290px}
+  .strip-in b{font-size:1.15rem}
+  body.home section{padding:44px 0}
+  body.home .sec-head{margin-bottom:20px}
+  .cat-grid{gap:12px}
+  .cat-body{padding:11px 12px 13px}
+  .cat-body h3{font-size:.84rem;line-height:1.35}
+  .cat-body p{-webkit-line-clamp:2;font-size:.76rem;margin-bottom:8px}
+  .cat-body span{font-size:.74rem}
+  .cat-img img{padding:8px}
+  .mk{padding:10px 12px}
+  body.home #oem .feats{grid-template-columns:1fr}
+  body.home .cta{padding:56px 20px}
+}

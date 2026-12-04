@@ -125,10 +125,10 @@ Single family: **Inter** `400/500/600/700` (Oswald removed — one fewer network
   WhatsApp conversion matters more than the visual system, reverting this one rule
   (`.btn-wa` in `theme.css`) is a one-line change — flagged as a business trade-off,
   not a design one.
-- **The vehicle finder was restyled in place, not moved.** All four references put
-  fitment selection in a dark band directly under the nav; ours still sits further
-  down the page. Moving it is the single highest-value remaining structural change but
-  requires a section reorder, which was explicitly out of scope for this pass.
+- **The vehicle finder now sits in the dark band directly under the hero** (see §10).
+  It used to sit far down the page; all four references put fitment selection in a dark
+  band near the top, and this pass moved it there. The nav → hero → fact strip → dark
+  finder order is the reference order.
 - **Footer is dark**, though TuxMat's is light. Deliberate: it brackets the light
   content between the dark hero and the dark CTA band.
 
@@ -175,6 +175,49 @@ undefined. Run it after any token rename.
 ## 9. Rebuilding
 
 ```
-python generate.py          # regenerates all 99 pages + sitemap
-python _verify_generate.py  # 40+ structural assertions, must print ALL CHECKS PASSED
+python generate.py          # regenerates all 1323 pages + sitemap (2026-12: 1323, not 99)
+python _verify_generate.py  # structural assertions, must print ALL CHECKS PASSED
 ```
+
+## 10. The homepage layer — `home.css`
+
+The homepage is the only page with a bespoke layout. Rather than override `.hero`,
+`.grid`, `.feats` globally — which would have reflowed 1322 other pages — the homepage
+changes live in their own stylesheet, `home.css`, injected into `index.html` alone:
+
+```
+generate.py       HOME_CSS = open("home.css").read()   # empty string if absent
+                  head(..., extra_css="") -> <style>{CSS}{extra_css}</style>
+                  index_html()  ->  shell(..., extra_css=HOME_CSS)
+```
+
+Every rule is scoped under `body.home` or a `.hp-*` class that only the homepage emits,
+so the layer cannot reach another page. Verified after each build: across **2191** HTML
+files exactly **1** (`index.html`) contains any of `hp-hero / hp-in / hp-shot /
+finder-band / mk-grid / cat-grid`.
+
+What the layer changes, and why each was needed:
+
+| Change | Reason |
+|---|---|
+| white two-column hero (copy left, product photo right) | the old hero was a full-width dark block with the right half empty; a dark band directly under a dark nav read as one 600px slab |
+| `.hp-shot{max-width:500px}` | uncapped, the 800×800 photo alone set the hero to 661px and pushed the dark finder just past a 900px first screen |
+| 4-column fact strip with hairline separators | the old stat row lived *inside* the hero, so every scroll started on a number rather than on a claim |
+| finder moved into the page's single dark band | reference order (see §6); it is also the one section that must be reachable without scrolling far |
+| 4 category tiles, each with a real product photo | the old tiles were text-only, so the first imagery on the site arrived 1400px down |
+| 8-row hairline vehicle index instead of 8 bordered cards | 699px of boxes became 386px, and 8 vehicles still fit |
+| `section{padding:72px}` for `body.home` only | 92px is right for long-form pages, but it left 5712px of scroll for a page that is a menu |
+
+Measured at **1440×900** and **375×812** in a real browser, not read off the CSS:
+`scrollWidth === clientWidth` at both widths (1425/1425, 375/375); hero 611px desktop,
+822px mobile; the dark finder band begins at y=780 desktop, so it is inside the first
+screen. Total `scrollHeight` fell 6404 → 5712 desktop and 12338 → 10818 mobile.
+
+Two traps worth keeping:
+
+- `HOME_CSS` is read at **import** time, like `CSS`. Editing `home.css` without
+  rebuilding ships the old sheet. For a CSS-only tweak, `index_html()` is pure, so
+  `import generate; generate.write_file("index.html", generate.index_html())` is enough —
+  no need to rewrite 1323 pages.
+- `home.css` is homepage-only by *construction*. If a rule is ever written for something
+  other than a `.hp-*` / `body.home` selector, the leak check above is what catches it.

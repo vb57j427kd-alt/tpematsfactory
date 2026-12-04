@@ -47,6 +47,15 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "theme.css"),
           encoding="utf-8") as _theme:
     CSS = _theme.read().strip()
 
+# Homepage-only layer. Kept in its own file so the composition of index.html can
+# change without touching theme.css, which is inlined into all 1323 pages. Empty
+# string when the file is absent, so a checkout without it still builds.
+_home_css_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "home.css")
+HOME_CSS = ""
+if os.path.isfile(_home_css_path):
+    with open(_home_css_path, encoding="utf-8") as _home:
+        HOME_CSS = "\n" + _home.read().strip()
+
 
 JS = """
 function openContact(){var m=document.getElementById('modal');if(m)m.classList.add('open')}
@@ -235,7 +244,7 @@ def og_image(rel):
     return (URL.rstrip("/") + rel) if os.path.isfile(path) else ""
 
 
-def head(title, desc, canonical, ogimg, ld="", schema_title=None):
+def head(title, desc, canonical, ogimg, ld="", schema_title=None, extra_css=""):
     if ogimg:
         og_img = (f'<meta property="og:image" content="{ogimg}">\n'
                   f'<meta name="twitter:image" content="{ogimg}">')
@@ -266,7 +275,7 @@ def head(title, desc, canonical, ogimg, ld="", schema_title=None):
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 {analytics()}
 {ld}
-<style>{CSS}</style>
+<style>{CSS}{extra_css}</style>
 </head>
 """
 
@@ -447,8 +456,8 @@ def footer():
 </body></html>"""
 
 
-def shell(title, desc, canonical, ogimg, body, ld=""):
-    return head(title, desc, canonical, ogimg, ld) + body
+def shell(title, desc, canonical, ogimg, body, ld="", extra_css=""):
+    return head(title, desc, canonical, ogimg, ld, extra_css=extra_css) + body
 
 
 def product_card(p):
@@ -651,17 +660,52 @@ def tpe_table():
 def index_html():
     nv = len(VEHICLES)
     np_ = len(PRODUCTS)
-    stats = [(str(nv) if nv else "New", "Vehicle Models Covered"),
+
+    # --- hero visual -------------------------------------------------------
+    # A front+rear 3D set on a white backdrop, so the first screen shows the
+    # product instead of only a paragraph. Checked against the repo at build
+    # time: a missing file degrades to a text-only hero, never a broken image.
+    hero_img = "/images/volvo-xc90-floor-liners.jpg"
+    hero_shot = ""
+    if img_exists(hero_img):
+        hero_shot = ('<figure class="hp-shot">'
+                     + picture(hero_img,
+                               "3D TPE floor liner set moulded to one vehicle floor pan",
+                               800, 800, loading="eager")
+                     + '</figure>')
+
+    # --- fact strip --------------------------------------------------------
+    facts = [(str(nv) if nv else "New", "Vehicle Models Covered"),
              (str(np_) if np_ else "Soon", "Products Online"),
              ("4", "Mat Categories"),
              ("LHD / RHD", "Tooling Options")]
-    stats_html = "".join(f'<div><b>{n}</b><span>{l}</span></div>' for n, l in stats)
+    facts_html = "".join(f"<div><b>{n}</b><span>{l}</span></div>" for n, l in facts)
 
-    cat_cards = "".join(
-        f'<a href="/{c["id"]}/" class="feat"><h4>{c["name"]}</h4><p>{c["blurb"]}</p>'
-        f'<span style="color:var(--accent);font-size:.85rem;display:block;margin-top:10px">Browse &rarr;</span></a>'
-        for c in CATEGORIES)
+    # --- category tiles ----------------------------------------------------
+    # One real photo per category, picked per category rather than "first
+    # listing in the file", so the trunk tile actually shows a cargo liner.
+    cat_photo = {
+        "floor-liners": "/images/xpeng-g3-floor-liners.jpg",
+        "all-weather-mats": "/images/toyota-corolla-all-weather-mats-3.jpg",
+        "trunk-mats": "/images/toyota-corolla-trunk-mats-2.jpg",
+        "double-layer-mats": "/images/volkswagen-tiguan-double-layer-mats.jpg",
+    }
+    per_cat = {}
+    for p in PRODUCTS:
+        per_cat[p["cat"]] = per_cat.get(p["cat"], 0) + 1
+    tiles = []
+    for c in CATEGORIES:
+        ph = cat_photo.get(c["id"], "")
+        shot = ""
+        if ph and img_exists(ph):
+            shot = f'<div class="cat-img">{picture(ph, c["name"] + " sample", 800, 800)}</div>'
+        n = per_cat.get(c["id"], 0)
+        tiles.append(f'<a href="/{c["id"]}/" class="cat-card">{shot}'
+                     f'<div class="cat-body"><h3>{c["name"]}</h3><p>{c["blurb"]}</p>'
+                     f'<span>{n} products &middot; Browse &rarr;</span></div></a>')
+    cat_cards = "".join(tiles)
 
+    # --- featured products -------------------------------------------------
     if PRODUCTS:
         cards = "".join(product_card(p) for p in PRODUCTS[:9])
         best = f'<div class="grid">{cards}</div>'
@@ -673,55 +717,58 @@ def index_html():
                 'existing tooling right away.</div>')
         best_more = ""
 
+    # --- vehicle index (hairline rows, not a card per vehicle) -------------
     if VEHICLES:
-        vcards = "".join(vehicle_card(v) for v in sorted(VEHICLES, key=lambda x: (x["make"], x["model"]))[:12])
-        veh_sec = f"""<section id="vehicles" style="background:var(--bg2)"><div class="wrap">
-<div class="sec-head"><div><span class="tag">Fitment Index</span><h2>Vehicle Coverage</h2></div><a href="/shop-by-vehicle/">All vehicles &rarr;</a></div>
-<div class="vgrid">{vcards}</div></div></section>"""
+        vs = sorted(VEHICLES, key=lambda x: (x["make"], x["model"]))[:8]
+        rows = []
+        for v in vs:
+            n = len(products_for_vehicle(v))
+            yrs = v["years"] or "year range on request"
+            tag = f'{n} mat{"s" if n != 1 else ""}'
+            rows.append(f'<a class="mk" href="{vurl(v)}"><b>{v["make"]}</b>'
+                        f'<span>{v["model"]} &middot; {yrs} &middot; {tag}</span></a>')
+        veh_sec = (f'<section id="vehicles"><div class="wrap">\n'
+                   f'<div class="sec-head"><div><span class="tag">Fitment Index</span>'
+                   f'<h2>Vehicle Coverage</h2></div>'
+                   f'<a href="/shop-by-vehicle/">All vehicles &rarr;</a></div>\n'
+                   f'<div class="mk-grid">{"".join(rows)}</div></div></section>')
     else:
-        veh_sec = """<section id="vehicles" style="background:var(--bg2)"><div class="wrap">
-<div class="sec-head"><div><span class="tag">Fitment Index</span><h2>Vehicle Coverage</h2></div><a href="/shop-by-vehicle/">Vehicle index &rarr;</a></div>
-<div class="empty"><b>The mould coverage list is being compiled.</b> Send us the make, model and year you need and our engineer checks the tooling list the same day - if we already have the mould we quote FOB price and sample lead time immediately.</div>
-</div></section>"""
+        veh_sec = ('<section id="vehicles"><div class="wrap">\n'
+                   '<div class="sec-head"><div><span class="tag">Fitment Index</span>'
+                   '<h2>Vehicle Coverage</h2></div>'
+                   '<a href="/shop-by-vehicle/">Vehicle index &rarr;</a></div>\n'
+                   '<div class="empty"><b>The mould coverage list is being compiled.</b> Send us the make, '
+                   'model and year you need and our engineer checks the tooling list the same day - if we '
+                   'already have the mould we quote FOB price and sample lead time immediately.</div>\n'
+                   '</div></section>')
 
-    cert_sec = ""
-    certs = SITE.get("certificates") or []
-    if certs:
-        chips = "".join(f'<div class="feat"><h4>{c}</h4><p>Report available on request.</p></div>' for c in certs)
-        cert_sec = f'<section id="trust"><div class="wrap"><div class="sec-head"><div><span class="tag">Compliance</span><h2>Testing &amp; Certificates</h2></div></div><div class="feats">{chips}</div></div></section>'
-
-    feats = [
-        ("Odourless TPE", "No plasticiser, so no smell in a hot car - the complaint buyers raise most often about cheap PVC mats."),
-        ("Laser-Measured Fit", "Each liner is moulded to a measured floor pan: raised edges, OE fixing points and anti-slip nibs."),
-        ("OEM / ODM", "Your brand on the mat, your packaging, your colour - tooling and artwork handled in-house."),
-        ("Low MOQ", "Start with a sample order and scale the SKUs that sell in your market."),
-        ("Container Consolidation", "Mix liners, mats and cargo liners into one container with one set of documents."),
-        ("Reply Within 24h", "Fitment questions, FOB pricing and sample lead times answered on WhatsApp or email."),
-    ]
-    feat_html = "".join(f'<div class="feat"><h4>{t}</h4><p>{d}</p></div>' for t, d in feats)
-
-    body = f"""<body>
+    body = f"""<body class="home">
 {nav()}
-<header class="hero"><div class="wrap">
+<header class="hp-hero"><div class="wrap hp-in">
+<div class="hp-copy">
+<p class="eyebrow">TPE floor liners &middot; OEM / ODM &middot; Factory direct</p>
 <h1>3D TPE Car Floor Liners - <span>Factory Direct</span>, Custom Fit</h1>
-<p>We mould TPE floor liners, all-weather mats and cargo liners for specific vehicles - not universal rubber sheets. Tell us the year, make and model and we quote from existing tooling.</p>
-<div class="cta-row"><a href="#finder" class="btn btn-p">Find Mats for My Car</a>
+<p class="lede">We mould TPE floor liners, all-weather mats and cargo liners for specific vehicles - not universal rubber sheets. Tell us the year, make and model and we quote from existing tooling.</p>
+<div class="hp-cta"><a href="#finder" class="btn btn-p">Find Mats for My Car</a>
 <a href="javascript:void(0)" data-em="yale|mahjongbest.com" class="btn btn-o">Get Wholesale Quote</a>
 <a href="https://wa.me/{WA}" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a></div>
-<div class="trust">{stats_html}</div>
+</div>
+{hero_shot}
 </div></header>
-<section id="finder"><div class="wrap">
-<div class="sec-head"><div><span class="tag">Fitment Finder</span><h2>Find Mats for Your Car</h2>
-<p style="color:var(--t3);font-size:.88rem;margin-top:6px">Pick year, make and model - we show every TPE mat we can mould for that vehicle.</p></div><a href="/shop-by-vehicle/">Browse all vehicles &rarr;</a></div>
+<div class="strip"><div class="wrap strip-in">{facts_html}</div></div>
+<section id="finder" class="finder-band"><div class="wrap">
+<div class="fb-head"><div><h2>Find mats for your car</h2>
+<p>Pick year, make and model - we show every TPE mat we can mould for that vehicle.</p></div>
+<a href="/shop-by-vehicle/">Browse all vehicles &rarr;</a></div>
 {finder_block()}
 </div></section>
-<section id="cats" style="background:var(--bg2)"><div class="wrap">
-<div class="sec-head"><h2>Product Categories</h2></div>
-<div class="feats">{cat_cards}</div></div></section>
-{veh_sec}
+<section id="cats"><div class="wrap">
+<div class="sec-head"><h2>Product Categories</h2><a href="/shop-by-vehicle/">Shop by vehicle &rarr;</a></div>
+<div class="cat-grid">{cat_cards}</div></div></section>
 <section id="bestsellers"><div class="wrap">
 <div class="sec-head"><div><span class="tag">Catalogue</span><h2>Featured TPE Liners</h2></div></div>
 {best}{best_more}</div></section>
+{veh_sec}
 <section id="why-tpe" style="background:var(--bg2)"><div class="wrap">
 <div class="sec-head"><div><span class="tag">Material</span><h2>Why TPE - Not PVC or Rubber</h2></div></div>
 {tpe_table()}</div></section>
@@ -735,7 +782,6 @@ def index_html():
 </div>
 <p style="color:var(--t2);margin-top:22px;font-size:.92rem">Send us your specification or a photo of the vehicle floor - our engineer replies with tooling status, FOB price and sample lead time. <a href="https://wa.me/{WA}" style="color:var(--accent)" target="_blank" rel="noopener">Start on WhatsApp</a>.</p>
 </div></section>
-{cert_sec}
 <section id="contact" class="cta"><div class="wrap">
 <h2>Sourcing TPE Car Mats?</h2>
 <p>Factory-direct FOB pricing, low MOQ, samples before bulk. Send your vehicle list and target market.</p>
@@ -748,7 +794,8 @@ def index_html():
     title = f"TPE Car Floor Liners Factory - 3D Custom Fit Liners, Mats & Cargo Liners | {BRAND}"
     desc = ("Factory-direct 3D TPE car floor liners, all-weather mats and cargo liners moulded for specific "
             "vehicles. Odourless TPE, OEM/ODM, low MOQ, worldwide shipping.")
-    return shell(title, desc, URL, og_image("/images/og-default.jpg"), body, ld_script(ld_org()))
+    return shell(title, desc, URL, og_image("/images/og-default.jpg"), body,
+                 ld_script(ld_org()), extra_css=HOME_CSS)
 
 
 # ---------------------------------------------------------------------------
