@@ -523,19 +523,19 @@ function closeQuote(){var m=document.getElementById('modal');if(m)m.classList.re
          var hid=document.getElementById('qProduct');if(hid)hid.value='';
          if(b){b.textContent='Sent - thank you'}
          if(s){
-           s.innerHTML='Enquiry sent. We reply within 24 hours on working days. To add photos or a vehicle list, email <a href="javascript:void(0)" data-em="yale|zzcbtech.com" data-lbl="Email {e}" style="color:var(--accent)">Email us</a> or send it on WhatsApp.';
+           s.innerHTML='Enquiry sent. We reply within 24 hours on working days. To add photos or a vehicle list, email <a href="javascript:void(0)" data-em="yale|zzcbtech.com" data-lbl="{e}" style="color:var(--accent)">Email us</a> or send it on WhatsApp.';
            if(typeof fillEmail==='function')fillEmail();
          }
          setTimeout(closeQuoteForm,9000);
        }else{
          if(b){b.disabled=false;b.textContent='Send Enquiry'}
-         if(s)s.innerHTML='That did not go through. Please try again, or email <a href="javascript:void(0)" data-em="yale|zzcbtech.com" data-lbl="Email {e}" style="color:var(--accent)">Email us</a>.';
+         if(s)s.innerHTML='That did not go through. Please try again, or email <a href="javascript:void(0)" data-em="yale|zzcbtech.com" data-lbl="{e}" style="color:var(--accent)">Email us</a>.';
          if(typeof fillEmail==='function')fillEmail();
        }
      })
      .catch(function(){
        if(b){b.disabled=false;b.textContent='Send Enquiry'}
-       if(s)s.innerHTML='No connection to the form service. Please email <a href="javascript:void(0)" data-em="yale|zzcbtech.com" data-lbl="Email {e}" style="color:var(--accent)">Email us</a> instead.';
+       if(s)s.innerHTML='No connection to the form service. Please email <a href="javascript:void(0)" data-em="yale|zzcbtech.com" data-lbl="{e}" style="color:var(--accent)">Email us</a> instead.';
        if(typeof fillEmail==='function')fillEmail();
      });
    return false;
