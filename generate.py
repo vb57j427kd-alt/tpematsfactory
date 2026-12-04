@@ -315,12 +315,34 @@ def vname(v):
     return " ".join(f'{v.get("make", "")} {v.get("model", "")}'.split())
 
 
+def drop_trailing_years(name, years):
+    """Same rule as tools/emit_site_data.py:drop_trailing_years (kept in sync by
+    hand - generate.py must not import from tools/).
+
+    The catalogue's model field often already carries the years, in a form the
+    old substring guard could not see: 'A4L / 2017 / 2023' (mdisp join) or
+    'CR V 2017 2022' (parser kept the tokens) against years='2017-2022'. So 38
+    vehicle pages rendered 'Audi A4L / 2017 / 2023 2017-2023' in <title> and
+    <h1>. Display only - v['model'] is untouched because vurl() slugifies it."""
+    y = (years or "").strip()
+    if not y:
+        return name
+    n = " ".join(str(name or "").split())
+    if n.lower().endswith(y.lower()):
+        return n[: len(n) - len(y)].rstrip(" -/")
+    ynums = re.findall(r"(?:19|20)\d{2}", y)
+    toks = re.split(r"\s*[/]\s*|\s+", n)
+    if ynums and len(toks) > len(ynums) and toks[-len(ynums):] == ynums:
+        return " ".join(toks[: -len(ynums)]).rstrip(" -/")
+    return n
+
+
 def vfull(v):
     """'Make Model Years' - years omitted when unknown, and also when the model
     string already carries them ('Territory Destroyer 2019-2023' + years
     '2019-2023' used to render as '... 2019-2023 2019-2023' in H1 and title)."""
-    name = vname(v)
     years = (v.get("years") or "").strip()
+    name = drop_trailing_years(vname(v), years)
     if years and years.lower() in name.lower():
         years = ""
     return " ".join(f"{name} {years}".split())

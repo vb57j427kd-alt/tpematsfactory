@@ -74,7 +74,7 @@ CATEGORIES = [
 ]
 
 # ---------------------------------------------------------------------------
-# PRODUCTS (879)
+# PRODUCTS (888)
 # ---------------------------------------------------------------------------
 PRODUCTS = [
  {
@@ -239,7 +239,7 @@ PRODUCTS = [
  {
   "slug": "audi-a4l-2017-2023-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Audi A4L / 2017 / 2023 2017-2023",
+  "name": "TPE Floor Liners for Audi A4L 2017-2023",
   "badge": "3D Fit",
   "price": "$12-20/piece",
   "moq": "MOQ 10 pieces",
@@ -397,7 +397,7 @@ PRODUCTS = [
  {
   "slug": "audi-a6l-2019-2023-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Audi A6L / 2019 / 2023 2019-2023",
+  "name": "TPE Floor Liners for Audi A6L 2019-2023",
   "badge": "All-Season",
   "price": "$12-20/piece",
   "moq": "MOQ 10 pieces",
@@ -3666,7 +3666,7 @@ PRODUCTS = [
  {
   "slug": "bmw-x1-2012-2015-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Bmw X1 / 2012 / 2015 2012-2015",
+  "name": "TPE Floor Liners for Bmw X1 2012-2015",
   "badge": "All-Season",
   "price": "$25-28/set",
   "moq": "MOQ 1 set",
@@ -7165,7 +7165,7 @@ PRODUCTS = [
  {
   "slug": "changan-uni-t-2023-2026-floor-liners-2",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Changan UNI T 2023 2026 2023-2026",
+  "name": "TPE Floor Liners for Changan UNI T 2023-2026",
   "badge": "OEM Ready",
   "price": "$18-20/set",
   "moq": "MOQ 1 set",
@@ -10144,7 +10144,7 @@ PRODUCTS = [
  {
   "slug": "chevrolet-blazer-2020-2025-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Chevrolet Blazer 2020 2025 2020-2025",
+  "name": "TPE Floor Liners for Chevrolet Blazer 2020-2025",
   "badge": "Low MOQ",
   "price": "$14-18/set",
   "moq": "MOQ 10 sets",
@@ -10192,7 +10192,7 @@ PRODUCTS = [
  {
   "slug": "chevrolet-blazer-2020-2025-floor-liners-2",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Chevrolet Blazer 2020 2025 2020-2025 (2)",
+  "name": "TPE Floor Liners for Chevrolet Blazer 2020-2025 (2)",
   "badge": "Custom Fit",
   "price": "$14-18/set",
   "moq": "MOQ 10 sets",
@@ -11099,7 +11099,7 @@ PRODUCTS = [
  {
   "slug": "chevrolet-malibu-2016-2021-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Chevrolet Malibu 2016 2021 2016-2021",
+  "name": "TPE Floor Liners for Chevrolet Malibu 2016-2021",
   "badge": "Custom Fit",
   "price": "$12-20/piece",
   "moq": "MOQ 10 pieces",
@@ -11152,7 +11152,7 @@ PRODUCTS = [
  {
   "slug": "chevrolet-silverado-2019-2024-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Chevrolet Silverado 2019 2024 2019-2024",
+  "name": "TPE Floor Liners for Chevrolet Silverado 2019-2024",
   "badge": "Custom Fit",
   "price": "$12-20/piece",
   "moq": "MOQ 10 pieces",
@@ -13703,7 +13703,7 @@ PRODUCTS = [
  {
   "slug": "ford-escape-explorer-2020-2026-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Ford Escape Explorer 2020 2026 2020-2026",
+  "name": "TPE Floor Liners for Ford Escape Explorer 2020-2026",
   "badge": "Custom Fit",
   "price": "$18-20/set",
   "moq": "MOQ 1 set",
@@ -13862,7 +13862,7 @@ PRODUCTS = [
  {
   "slug": "ford-f-150-2021-2026-trunk-mats",
   "cat": "trunk-mats",
-  "name": "TPE Cargo Liner for Ford F 150 2021 2026 2021-2026",
+  "name": "TPE Cargo Liner for Ford F 150 2021-2026",
   "badge": "All-Season",
   "price": "$18-20/set",
   "moq": "MOQ 1 set",
@@ -13919,7 +13919,7 @@ PRODUCTS = [
  {
   "slug": "ford-f-150-2021-2026-all-weather-mats",
   "cat": "all-weather-mats",
-  "name": "All-Weather TPE Floor Mats for Ford F 150 2021 2026 2021-2026",
+  "name": "All-Weather TPE Floor Mats for Ford F 150 2021-2026",
   "badge": "All-Season",
   "price": "$15-20/set",
   "moq": "MOQ 10 sets",
@@ -18302,7 +18302,7 @@ PRODUCTS = [
  {
   "slug": "haval-h6-2021-2024-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Haval H6 / 2021 / 2024 2021-2024",
+  "name": "TPE Floor Liners for Haval H6 2021-2024",
   "badge": "All-Season",
   "price": "$17/piece",
   "moq": "MOQ 10 pieces",
@@ -19550,9 +19550,57 @@ PRODUCTS = [
   ]
  },
  {
-  "slug": "honda-cr-v-double-layer-mats-5",
+  "slug": "honda-cr-v-double-layer-mats-4",
   "cat": "double-layer-mats",
   "name": "Double-Layer TPE Car Mats for Honda CR V (4)",
+  "badge": "Custom Fit",
+  "price": "$23-26/set",
+  "moq": "MOQ 1 set",
+  "img": "/images/honda-cr-v-double-layer-mats-4.jpg",
+  "src": "https://www.alibaba.com/product-detail/TPE-Car-Mat-Carpet-Double-Layer_1601734402928.html",
+  "fitment": {
+   "make": "Honda",
+   "model": "CR V",
+   "years": "",
+   "body": "",
+   "hand": "",
+   "positions": []
+  },
+  "desc": "Custom-fit double-layer TPE car mats for the Honda CR V. Set size is quoted per model. Coverage is built with a detachable double-layer construction, and a base tray with a detachable top layer that lifts out for hosing down. The top layer lifts out, so the base stays in place while the upper mat is hosed down. No plasticiser in the TPE compound means no chemical smell in a hot cabin; the material is halogen-free and recyclable. Water does not soak in, so a rinse and a wipe is normally enough to bring it back. Minimum order 1 set. Listed at $23-26/set. Confirm your model year when ordering and we will check the mould. FOB China pricing, worldwide shipping.",
+  "specs": [
+   [
+    "Material",
+    "TPE (Thermoplastic Elastomer), odourless"
+   ],
+   [
+    "Fitment",
+    "Honda CR V - confirm year with us"
+   ],
+   [
+    "Coverage",
+    "Detachable two-layer construction"
+   ],
+   [
+    "MOQ",
+    "1 set"
+   ]
+  ],
+  "points": [
+   "Moulded to fit Honda CR V",
+   "Odourless and halogen-free TPE",
+   "Mud and slush rinse straight off",
+   "From 1 set for trial orders"
+  ],
+  "related": [
+   "byd-dolphin-double-layer-mats",
+   "byd-song-double-layer-mats",
+   "byd-song-double-layer-mats-2"
+  ]
+ },
+ {
+  "slug": "honda-cr-v-double-layer-mats-5",
+  "cat": "double-layer-mats",
+  "name": "Double-Layer TPE Car Mats for Honda CR V (5)",
   "badge": "Custom Fit",
   "price": "$23-26/set",
   "moq": "MOQ 1 set",
@@ -19600,7 +19648,7 @@ PRODUCTS = [
  {
   "slug": "honda-cr-v-double-layer-mats-6",
   "cat": "double-layer-mats",
-  "name": "Double-Layer TPE Car Mats for Honda CR V (5)",
+  "name": "Double-Layer TPE Car Mats for Honda CR V (6)",
   "badge": "Low MOQ",
   "price": "$23-26/set",
   "moq": "MOQ 1 set",
@@ -19648,7 +19696,7 @@ PRODUCTS = [
  {
   "slug": "honda-cr-v-double-layer-mats-7",
   "cat": "double-layer-mats",
-  "name": "Double-Layer TPE Car Mats for Honda CR V (6)",
+  "name": "Double-Layer TPE Car Mats for Honda CR V (7)",
   "badge": "All-Season",
   "price": "$23-26/set",
   "moq": "MOQ 1 set",
@@ -19683,6 +19731,54 @@ PRODUCTS = [
   ],
   "points": [
    "Moulded to fit Honda CR-V",
+   "TPE compound that stays flexible in the cold",
+   "Hose down and wipe to clean",
+   "From 1 set for trial orders"
+  ],
+  "related": [
+   "byd-dolphin-double-layer-mats",
+   "byd-song-double-layer-mats",
+   "byd-song-double-layer-mats-2"
+  ]
+ },
+ {
+  "slug": "honda-cr-v-double-layer-mats-9",
+  "cat": "double-layer-mats",
+  "name": "Double-Layer TPE Car Mats for Honda CR V (8)",
+  "badge": "OEM Ready",
+  "price": "$23-26/set",
+  "moq": "MOQ 1 set",
+  "img": "/images/honda-cr-v-double-layer-mats-9.jpg",
+  "src": "https://www.alibaba.com/product-detail/TPE-Car-Mat-Carpet-Double-Layer_1601714789866.html",
+  "fitment": {
+   "make": "Honda",
+   "model": "CR V",
+   "years": "",
+   "body": "",
+   "hand": "",
+   "positions": []
+  },
+  "desc": "Custom-fit detachable double-layer TPE mats for the Honda CR V. Set composition is confirmed on the quotation. Coverage is built with a detachable double-layer construction, and a base tray with a detachable top layer that lifts out for hosing down. The top layer lifts out, so the base stays in place while the upper mat is hosed down. No plasticiser in the TPE compound means no chemical smell in a hot cabin; the material is halogen-free and recyclable. Water does not soak in, so a rinse and a wipe is normally enough to bring it back. Minimum order 1 set. Listed at $23-26/set. Confirm your model year when ordering and we will check the mould. FOB China pricing, worldwide shipping.",
+  "specs": [
+   [
+    "Material",
+    "TPE (Thermoplastic Elastomer), odourless"
+   ],
+   [
+    "Fitment",
+    "Honda CR V - confirm year with us"
+   ],
+   [
+    "Coverage",
+    "Detachable two-layer construction"
+   ],
+   [
+    "MOQ",
+    "1 set"
+   ]
+  ],
+  "points": [
+   "Moulded to fit Honda CR V",
    "TPE compound that stays flexible in the cold",
    "Hose down and wipe to clean",
    "From 1 set for trial orders"
@@ -19744,7 +19840,7 @@ PRODUCTS = [
  {
   "slug": "honda-cr-v-2017-2022-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Honda CR V 2017 2022 2017-2022",
+  "name": "TPE Floor Liners for Honda CR V 2017-2022",
   "badge": "Custom Fit",
   "price": "$12-20/piece",
   "moq": "MOQ 10 pieces",
@@ -19797,7 +19893,7 @@ PRODUCTS = [
  {
   "slug": "honda-cr-v-2023-2026-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Honda CR V 2023 2026 2023-2026",
+  "name": "TPE Floor Liners for Honda CR V 2023-2026",
   "badge": "Custom Fit",
   "price": "$15-20/set",
   "moq": "MOQ 1 set",
@@ -20384,7 +20480,7 @@ PRODUCTS = [
  {
   "slug": "honda-crv-2012-2016-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Honda CRV 2012 2016 2012-2016",
+  "name": "TPE Floor Liners for Honda CRV 2012-2016",
   "badge": "Custom Fit",
   "price": "$13-25/set",
   "moq": "MOQ 10 sets",
@@ -21022,7 +21118,7 @@ PRODUCTS = [
  {
   "slug": "honda-civic-2012-2016-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Honda Civic 2012 2016 2012-2016",
+  "name": "TPE Floor Liners for Honda Civic 2012-2016",
   "badge": "Low MOQ",
   "price": "$25-28/set",
   "moq": "MOQ 1 set",
@@ -24443,7 +24539,7 @@ PRODUCTS = [
  {
   "slug": "jeep-cherokee-liberty-kk-2008-2012-trunk-mats",
   "cat": "trunk-mats",
-  "name": "TPE Cargo Liner for Jeep Cherokee Liberty KK 2008 2012 2008-2012",
+  "name": "TPE Cargo Liner for Jeep Cherokee Liberty KK 2008-2012",
   "badge": "3D Fit",
   "price": "$12-20/set",
   "moq": "MOQ 1 set",
@@ -25357,7 +25453,7 @@ PRODUCTS = [
  {
   "slug": "kia-niro-2023-2025-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Kia NIRO 2023 2025 2023-2025",
+  "name": "TPE Floor Liners for Kia NIRO 2023-2025",
   "badge": "Low MOQ",
   "price": "$14-16/set",
   "moq": "MOQ 10 sets",
@@ -25982,7 +26078,7 @@ PRODUCTS = [
  {
   "slug": "kia-sportage-2017-2022-trunk-mats",
   "cat": "trunk-mats",
-  "name": "TPE Cargo Liner for Kia Sportage 2017 2022 2017-2022",
+  "name": "TPE Cargo Liner for Kia Sportage 2017-2022",
   "badge": "3D Fit",
   "price": "$21-23/set",
   "moq": "MOQ 1 set",
@@ -26035,7 +26131,7 @@ PRODUCTS = [
  {
   "slug": "kia-sportage-2025-2026-all-weather-mats",
   "cat": "all-weather-mats",
-  "name": "All-Weather TPE Floor Mats for Kia Sportage 2025 2026 2025-2026",
+  "name": "All-Weather TPE Floor Mats for Kia Sportage 2025-2026",
   "badge": "Custom Fit",
   "price": "$12-20/set",
   "moq": "MOQ 1 set",
@@ -26410,7 +26506,7 @@ PRODUCTS = [
  {
   "slug": "luxeed-r7-2024-2026-trunk-mats",
   "cat": "trunk-mats",
-  "name": "TPE Cargo Liner for Luxeed R7 / 2024 / 2026 2024-2026",
+  "name": "TPE Cargo Liner for Luxeed R7 2024-2026",
   "badge": "Low MOQ",
   "price": "$18-20/set",
   "moq": "MOQ 1 set",
@@ -26463,7 +26559,7 @@ PRODUCTS = [
  {
   "slug": "luxeed-r7-r9-2024-2026-all-weather-mats",
   "cat": "all-weather-mats",
-  "name": "All-Weather TPE Floor Mats for Luxeed R7 / R9 / 2024 / 2026 2024-2026",
+  "name": "All-Weather TPE Floor Mats for Luxeed R7 R9 2024-2026",
   "badge": "Custom Fit",
   "price": "$18-20/set",
   "moq": "MOQ 10 sets",
@@ -28455,7 +28551,7 @@ PRODUCTS = [
  {
   "slug": "mazda-cx-2013-2024-trunk-mats",
   "cat": "trunk-mats",
-  "name": "TPE Cargo Liner for Mazda CX 2013 2024 2013-2024",
+  "name": "TPE Cargo Liner for Mazda CX 2013-2024",
   "badge": "All-Season",
   "price": "$9-13/piece",
   "moq": "MOQ 1 piece",
@@ -28512,7 +28608,7 @@ PRODUCTS = [
  {
   "slug": "mazda-cx-90-2024-2025-trunk-mats",
   "cat": "trunk-mats",
-  "name": "TPE Cargo Liner for Mazda CX 90 2024 2025 2024-2025",
+  "name": "TPE Cargo Liner for Mazda CX 90 2024-2025",
   "badge": "All-Season",
   "price": "$18-25/set",
   "moq": "MOQ 10 sets",
@@ -28608,6 +28704,58 @@ PRODUCTS = [
    "byd-song-trunk-mats",
    "byd-seal-06-trunk-mats",
    "byd-sealion-trunk-mats"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-c-class-lwb-2014-2021-floor-liners",
+  "cat": "floor-liners",
+  "name": "TPE Floor Liners for Mercedes-Benz C Class LWB 2014-2021",
+  "badge": "Low MOQ",
+  "price": "$12-20/piece",
+  "moq": "MOQ 10 pieces",
+  "img": "/images/mercedes-benz-c-class-lwb-2014-2021-floor-liners.jpg",
+  "src": "https://www.alibaba.com/product-detail/Tapetes-Para-Mercedes-Benz-C-Class_1602022786394.html",
+  "fitment": {
+   "make": "Mercedes-Benz",
+   "model": "C Class LWB 2014 2021",
+   "years": "2014-2021",
+   "body": "",
+   "hand": "",
+   "positions": []
+  },
+  "desc": "Custom-fit TPE floor liners for the Mercedes-Benz C Class LWB 2014 2021 (2014-2021). Sets are made up per vehicle. TPE is odourless and halogen-free, does not soak up water, and keeps its shape in freezing temperatures. Water does not soak in, so a rinse and a wipe is normally enough to bring it back. Minimum order 10 pieces. Listed at $12-20/piece. FOB China pricing, worldwide shipping.",
+  "specs": [
+   [
+    "Material",
+    "TPE (Thermoplastic Elastomer), odourless"
+   ],
+   [
+    "Fitment",
+    "Mercedes-Benz C Class LWB 2014 2021 (2014-2021)"
+   ],
+   [
+    "Coverage",
+    "3D full coverage, high side walls"
+   ],
+   [
+    "MOQ",
+    "10 pieces"
+   ],
+   [
+    "Tooling / model no.",
+    "Mercedes-Benz GLA 2021+-S18"
+   ]
+  ],
+  "points": [
+   "Moulded to fit Mercedes-Benz C Class LWB 2014 2021 (2014-2021)",
+   "TPE compound that stays flexible in the cold",
+   "Hose down and wipe to clean",
+   "From 10 pieces for trial orders"
+  ],
+  "related": [
+   "audi-a3l-floor-liners",
+   "audi-a4-floor-liners",
+   "audi-a4-floor-liners-2"
   ]
  },
  {
@@ -28828,7 +28976,7 @@ PRODUCTS = [
  {
   "slug": "mercedes-benz-e-class-w214-2024-2026-trunk-mats",
   "cat": "trunk-mats",
-  "name": "TPE Cargo Liner for Mercedes-Benz E Class W214 2024 2026 2024-2026",
+  "name": "TPE Cargo Liner for Mercedes-Benz E Class W214 2024-2026",
   "badge": "OEM Ready",
   "price": "$14-18/piece",
   "moq": "MOQ 10 pieces",
@@ -29622,7 +29770,7 @@ PRODUCTS = [
  {
   "slug": "mercedes-benz-e300l-2024-2026-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Mercedes-Benz E300L / 2024 / 2026 2024-2026",
+  "name": "TPE Floor Liners for Mercedes-Benz E300L 2024-2026",
   "badge": "Custom Fit",
   "price": "$20-23/set",
   "moq": "MOQ 1 set",
@@ -29677,6 +29825,58 @@ PRODUCTS = [
   ]
  },
  {
+  "slug": "mercedes-benz-e300l-sport-floor-liners",
+  "cat": "floor-liners",
+  "name": "TPE Floor Liners for Mercedes-Benz E300L Sport 2024",
+  "badge": "Low MOQ",
+  "price": "$12-20/piece",
+  "moq": "MOQ 10 pieces",
+  "img": "/images/mercedes-benz-e300l-sport-floor-liners.jpg",
+  "src": "https://www.alibaba.com/product-detail/Custom-TPE-Floor-Mats-for-Mercedes_1602022758526.html",
+  "fitment": {
+   "make": "Mercedes-Benz",
+   "model": "E300L Sport",
+   "years": "2024",
+   "body": "",
+   "hand": "",
+   "positions": []
+  },
+  "desc": "Custom-fit TPE floor liners for the Mercedes-Benz E300L Sport (2024). Set size is quoted per model. Coverage is built with anti-slip backing, and raised side walls and a deep channel that holds slush, grit and spilled drinks away from the carpet. TPE is odourless and halogen-free, does not soak up water, and keeps its shape in freezing temperatures. A quick rinse is usually all the cleaning it needs. Minimum order 10 pieces. Listed at $12-20/piece. FOB China pricing, worldwide shipping.",
+  "specs": [
+   [
+    "Material",
+    "TPE (Thermoplastic Elastomer), odourless"
+   ],
+   [
+    "Fitment",
+    "Mercedes-Benz E300L Sport (2024)"
+   ],
+   [
+    "Coverage",
+    "3D full coverage, high side walls"
+   ],
+   [
+    "MOQ",
+    "10 pieces"
+   ],
+   [
+    "Tooling / model no.",
+    "Mercedes-Benz GLA 2021+-S18"
+   ]
+  ],
+  "points": [
+   "Moulded to fit Mercedes-Benz E300L Sport (2024)",
+   "TPE compound that stays flexible in the cold",
+   "Rinse clean rather than scrubbing",
+   "From 10 pieces for trial orders"
+  ],
+  "related": [
+   "audi-a3l-floor-liners",
+   "audi-a4-floor-liners",
+   "audi-a4-floor-liners-2"
+  ]
+ },
+ {
   "slug": "mercedes-benz-gla-floor-liners",
   "cat": "floor-liners",
   "name": "TPE Floor Liners for Mercedes-Benz GLA 2021",
@@ -29720,6 +29920,58 @@ PRODUCTS = [
    "Moulded to fit Mercedes-Benz GLA (2021)",
    "TPE compound that stays flexible in the cold",
    "Rinse clean rather than scrubbing",
+   "From 10 pieces for trial orders"
+  ],
+  "related": [
+   "audi-a3l-floor-liners",
+   "audi-a4-floor-liners",
+   "audi-a4-floor-liners-2"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-gla-floor-liners-2",
+  "cat": "floor-liners",
+  "name": "TPE Floor Liners for Mercedes-Benz GLA 2017",
+  "badge": "3D Fit",
+  "price": "$12-20/piece",
+  "moq": "MOQ 10 pieces",
+  "img": "/images/mercedes-benz-gla-floor-liners-2.jpg",
+  "src": "https://www.alibaba.com/product-detail/Waterproof-Car-Floor-Mats-for-Mercedes_1602022779439.html",
+  "fitment": {
+   "make": "Mercedes-Benz",
+   "model": "GLA",
+   "years": "2017",
+   "body": "",
+   "hand": "",
+   "positions": []
+  },
+  "desc": "Custom-fit 3D TPE floor liners for the Mercedes-Benz GLA (2017). Set size is quoted per model. Coverage is built with a laser-measured three-dimensional form, and raised side walls and a deep channel that holds slush, grit and spilled drinks away from the carpet. The TPE compound is odourless, halogen-free and recyclable, and it stays flexible in cold weather instead of cracking. A quick rinse is usually all the cleaning it needs. Minimum order 10 pieces. Listed at $12-20/piece. FOB China pricing, worldwide shipping.",
+  "specs": [
+   [
+    "Material",
+    "TPE (Thermoplastic Elastomer), odourless"
+   ],
+   [
+    "Fitment",
+    "Mercedes-Benz GLA (2017)"
+   ],
+   [
+    "Coverage",
+    "3D full coverage, high side walls"
+   ],
+   [
+    "MOQ",
+    "10 pieces"
+   ],
+   [
+    "Tooling / model no.",
+    "Mercedes-Benz GLA 2021+-S18"
+   ]
+  ],
+  "points": [
+   "Moulded to fit Mercedes-Benz GLA (2017)",
+   "Odourless and halogen-free TPE",
+   "Mud and slush rinse straight off",
    "From 10 pieces for trial orders"
   ],
   "related": [
@@ -29824,6 +30076,162 @@ PRODUCTS = [
   "points": [
    "Moulded to fit Mercedes-Benz GLE (2019)",
    "Odourless TPE, no plasticiser",
+   "Mud and slush rinse straight off",
+   "From 10 pieces for trial orders"
+  ],
+  "related": [
+   "audi-a3l-floor-liners",
+   "audi-a4-floor-liners",
+   "audi-a4-floor-liners-2"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-gle-floor-liners-2",
+  "cat": "floor-liners",
+  "name": "TPE Floor Liners for Mercedes-Benz GLE 2020",
+  "badge": "OEM Ready",
+  "price": "$12-20/piece",
+  "moq": "MOQ 10 pieces",
+  "img": "/images/mercedes-benz-gle-floor-liners-2.jpg",
+  "src": "https://www.alibaba.com/product-detail/All-Weather-Car-Floor-Mats-for_1602022707951.html",
+  "fitment": {
+   "make": "Mercedes-Benz",
+   "model": "GLE",
+   "years": "2020",
+   "body": "",
+   "hand": "",
+   "positions": []
+  },
+  "desc": "Custom-fit moulded TPE floor liners for the Mercedes-Benz GLE (2020). Set composition is confirmed on the quotation. Coverage is built with a laser-measured three-dimensional form, and raised side walls and a deep channel that holds slush, grit and spilled drinks away from the carpet. The TPE compound carries no plasticiser, so it does not smell in a hot cabin, and it stays flexible in cold weather rather than going brittle. A quick rinse is usually all the cleaning it needs. Minimum order 10 pieces. Listed at $12-20/piece. FOB China pricing, worldwide shipping.",
+  "specs": [
+   [
+    "Material",
+    "TPE (Thermoplastic Elastomer), odourless"
+   ],
+   [
+    "Fitment",
+    "Mercedes-Benz GLE (2020)"
+   ],
+   [
+    "Coverage",
+    "3D full coverage, high side walls"
+   ],
+   [
+    "MOQ",
+    "10 pieces"
+   ],
+   [
+    "Tooling / model no.",
+    "Mercedes-Benz GLA 2021+-S18"
+   ]
+  ],
+  "points": [
+   "Moulded to fit Mercedes-Benz GLE (2020)",
+   "Odourless TPE, no plasticiser",
+   "Rinse clean rather than scrubbing",
+   "From 10 pieces for trial orders"
+  ],
+  "related": [
+   "audi-a3l-floor-liners",
+   "audi-a4-floor-liners",
+   "audi-a4-floor-liners-2"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-gle-floor-liners-3",
+  "cat": "floor-liners",
+  "name": "TPE Floor Liners for Mercedes-Benz GLE 2024",
+  "badge": "All-Season",
+  "price": "$12-20/piece",
+  "moq": "MOQ 10 pieces",
+  "img": "/images/mercedes-benz-gle-floor-liners-3.jpg",
+  "src": "https://www.alibaba.com/product-detail/5D-TPE-Car-Mats-for-Mercedes_1602022845022.html",
+  "fitment": {
+   "make": "Mercedes-Benz",
+   "model": "GLE",
+   "years": "2024",
+   "body": "",
+   "hand": "",
+   "positions": []
+  },
+  "desc": "Custom-fit TPE floor liners for the Mercedes-Benz GLE (2024). Set size is quoted per model. Coverage is built with anti-slip backing, and raised side walls and a deep channel that holds slush, grit and spilled drinks away from the carpet. The TPE compound carries no plasticiser, so it does not smell in a hot cabin, and it stays flexible in cold weather rather than going brittle. Water does not soak in, so a rinse and a wipe is normally enough to bring it back. Minimum order 10 pieces. Listed at $12-20/piece. FOB China pricing, worldwide shipping.",
+  "specs": [
+   [
+    "Material",
+    "TPE (Thermoplastic Elastomer), odourless"
+   ],
+   [
+    "Fitment",
+    "Mercedes-Benz GLE (2024)"
+   ],
+   [
+    "Coverage",
+    "3D full coverage, high side walls"
+   ],
+   [
+    "MOQ",
+    "10 pieces"
+   ],
+   [
+    "Tooling / model no.",
+    "Mercedes-Benz GLA 2021+-S18"
+   ]
+  ],
+  "points": [
+   "Moulded to fit Mercedes-Benz GLE (2024)",
+   "TPE compound that stays flexible in the cold",
+   "Hose down and wipe to clean",
+   "From 10 pieces for trial orders"
+  ],
+  "related": [
+   "audi-a3l-floor-liners",
+   "audi-a4-floor-liners",
+   "audi-a4-floor-liners-2"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-glk-floor-liners",
+  "cat": "floor-liners",
+  "name": "TPE Floor Liners for Mercedes-Benz GLK 2014",
+  "badge": "3D Fit",
+  "price": "$12-20/piece",
+  "moq": "MOQ 10 pieces",
+  "img": "/images/mercedes-benz-glk-floor-liners.jpg",
+  "src": "https://www.alibaba.com/product-detail/Alfombras-Para-Auto-Mercedes-Benz-GLK_1602022825171.html",
+  "fitment": {
+   "make": "Mercedes-Benz",
+   "model": "GLK",
+   "years": "2014",
+   "body": "",
+   "hand": "",
+   "positions": []
+  },
+  "desc": "Custom-fit TPE floor liners for the Mercedes-Benz GLK (2014). Sets are made up per vehicle. No plasticiser in the TPE compound means no chemical smell in a hot cabin; the material is halogen-free and recyclable. Water does not soak in, so a rinse and a wipe is normally enough to bring it back. Minimum order 10 pieces. Listed at $12-20/piece. FOB China pricing, worldwide shipping.",
+  "specs": [
+   [
+    "Material",
+    "TPE (Thermoplastic Elastomer), odourless"
+   ],
+   [
+    "Fitment",
+    "Mercedes-Benz GLK (2014)"
+   ],
+   [
+    "Coverage",
+    "3D full coverage, high side walls"
+   ],
+   [
+    "MOQ",
+    "10 pieces"
+   ],
+   [
+    "Tooling / model no.",
+    "Mercedes-Benz GLA 2021+-S18"
+   ]
+  ],
+  "points": [
+   "Moulded to fit Mercedes-Benz GLK (2014)",
+   "Odourless and halogen-free TPE",
    "Mud and slush rinse straight off",
    "From 10 pieces for trial orders"
   ],
@@ -31392,7 +31800,7 @@ PRODUCTS = [
  {
   "slug": "mitsubishi-outlander-2011-2023-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Mitsubishi OUTLANDER 2011 2023 2011-2023",
+  "name": "TPE Floor Liners for Mitsubishi OUTLANDER 2011-2023",
   "badge": "OEM Ready",
   "price": "$10-25/set",
   "moq": "MOQ 1 set",
@@ -31440,7 +31848,7 @@ PRODUCTS = [
  {
   "slug": "mitsubishi-outlander-2011-2023-floor-liners-2",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Mitsubishi OUTLANDER 2011 2023 2011-2023 (2)",
+  "name": "TPE Floor Liners for Mitsubishi OUTLANDER 2011-2023 (2)",
   "badge": "All-Season",
   "price": "$23-27/set",
   "moq": "MOQ 5 sets",
@@ -32440,7 +32848,7 @@ PRODUCTS = [
  {
   "slug": "nissan-altima-2019-2023-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Nissan Altima 2019 2023 2019-2023",
+  "name": "TPE Floor Liners for Nissan Altima 2019-2023",
   "badge": "Custom Fit",
   "price": "$12-20/piece",
   "moq": "MOQ 10 pieces",
@@ -33129,7 +33537,7 @@ PRODUCTS = [
  {
   "slug": "nissan-x-trail-rogue-2021-2023-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Nissan X TRAIL Rogue 2021 2023 2021-2023",
+  "name": "TPE Floor Liners for Nissan X TRAIL Rogue 2021-2023",
   "badge": "3D Fit",
   "price": "$10-25/set",
   "moq": "MOQ 1 set",
@@ -33548,7 +33956,7 @@ PRODUCTS = [
  {
   "slug": "nissan-x-trail-2014-2021-trunk-mats",
   "cat": "trunk-mats",
-  "name": "TPE Cargo Liner for Nissan X Trail 2014 2021 2014-2021",
+  "name": "TPE Cargo Liner for Nissan X Trail 2014-2021",
   "badge": "Low MOQ",
   "price": "$20-25/set",
   "moq": "MOQ 10 sets",
@@ -33601,7 +34009,7 @@ PRODUCTS = [
  {
   "slug": "nissan-x-trail-2014-2021-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Nissan X Trail 2014 2021 2014-2021",
+  "name": "TPE Floor Liners for Nissan X Trail 2014-2021",
   "badge": "All-Season",
   "price": "$20-25/set",
   "moq": "MOQ 10 sets",
@@ -33654,7 +34062,7 @@ PRODUCTS = [
  {
   "slug": "nissan-x-trail-2014-2021-floor-liners-2",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Nissan X Trail 2014 2021 2014-2021 - TPE CAR MAT+CARPET",
+  "name": "TPE Floor Liners for Nissan X Trail 2014-2021 - TPE CAR MAT+CARPET",
   "badge": "Custom Fit",
   "price": "$20-25/set",
   "moq": "MOQ 10 sets",
@@ -33707,7 +34115,7 @@ PRODUCTS = [
  {
   "slug": "nissan-x-trail-2014-2021-floor-liners-3",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Nissan X Trail 2014 2021 2014-2021 - TPE CAR MAT+CARPET (2)",
+  "name": "TPE Floor Liners for Nissan X Trail 2014-2021 - TPE CAR MAT+CARPET (2)",
   "badge": "Low MOQ",
   "price": "$20-25/set",
   "moq": "MOQ 10 sets",
@@ -33764,7 +34172,7 @@ PRODUCTS = [
  {
   "slug": "nissan-x-trail-2014-2021-floor-liners-4",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Nissan X Trail 2014 2021 2014-2021 - TPE CAR MAT+CARPET (3)",
+  "name": "TPE Floor Liners for Nissan X Trail 2014-2021 - TPE CAR MAT+CARPET (3)",
   "badge": "Low MOQ",
   "price": "$20-25/set",
   "moq": "MOQ 10 sets",
@@ -33817,7 +34225,7 @@ PRODUCTS = [
  {
   "slug": "nissan-x-trail-2014-2021-floor-liners-5",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Nissan X Trail 2014 2021 2014-2021 - TPE CAR MAT+CARPET (4)",
+  "name": "TPE Floor Liners for Nissan X Trail 2014-2021 - TPE CAR MAT+CARPET (4)",
   "badge": "Custom Fit",
   "price": "$20-25/set",
   "moq": "MOQ 10 sets",
@@ -35742,7 +36150,7 @@ PRODUCTS = [
  {
   "slug": "subaru-outback-2015-2025-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Subaru Outback 2015 2025 2015-2025",
+  "name": "TPE Floor Liners for Subaru Outback 2015-2025",
   "badge": "Custom Fit",
   "price": "$14-18/set",
   "moq": "MOQ 10 sets",
@@ -36242,7 +36650,7 @@ PRODUCTS = [
  {
   "slug": "suzuki-vitara-2015-2024-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Suzuki Vitara 2015 2024 2015-2024",
+  "name": "TPE Floor Liners for Suzuki Vitara 2015-2024",
   "badge": "Custom Fit",
   "price": "$14-18/set",
   "moq": "MOQ 10 sets",
@@ -37973,7 +38381,7 @@ PRODUCTS = [
  {
   "slug": "toyota-camry-2012-2016-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Toyota Camry 2012 2016 2012-2016",
+  "name": "TPE Floor Liners for Toyota Camry 2012-2016",
   "badge": "Custom Fit",
   "price": "$12-20/piece",
   "moq": "MOQ 10 pieces",
@@ -38026,7 +38434,7 @@ PRODUCTS = [
  {
   "slug": "toyota-camry-2012-2016-floor-liners-2",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Toyota Camry 2012 2016 2012-2016 - Toyota Camry 2012-2016",
+  "name": "TPE Floor Liners for Toyota Camry 2012-2016 - Toyota Camry 2012-2016",
   "badge": "Custom Fit",
   "price": "$12-20/piece",
   "moq": "MOQ 10 pieces",
@@ -38079,7 +38487,7 @@ PRODUCTS = [
  {
   "slug": "toyota-camry-2016-2023-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Toyota Camry 2016 2023 2016-2023",
+  "name": "TPE Floor Liners for Toyota Camry 2016-2023",
   "badge": "3D Fit",
   "price": "$12-20/piece",
   "moq": "MOQ 10 pieces",
@@ -40122,7 +40530,7 @@ PRODUCTS = [
  {
   "slug": "toyota-crown-sportcross-2023-2026-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Toyota Crown SportCross 2023 2026 2023-2026",
+  "name": "TPE Floor Liners for Toyota Crown SportCross 2023-2026",
   "badge": "3D Fit",
   "price": "$18-20/set",
   "moq": "MOQ 1 set",
@@ -40380,6 +40788,54 @@ PRODUCTS = [
    "Odourless and halogen-free TPE",
    "Mud and slush rinse straight off",
    "From 10 pieces for trial orders"
+  ],
+  "related": [
+   "audi-a3l-floor-liners",
+   "audi-a4-floor-liners",
+   "audi-a4-floor-liners-2"
+  ]
+ },
+ {
+  "slug": "toyota-highlander-2016-2021-floor-liners",
+  "cat": "floor-liners",
+  "name": "TPE Floor Liners for Toyota Highlander 2016-2021",
+  "badge": "Low MOQ",
+  "price": "$12-20/piece",
+  "moq": "MOQ 4 pieces",
+  "img": "/images/toyota-highlander-2016-2021-floor-liners.jpg",
+  "src": "https://www.alibaba.com/product-detail/TPE-Car-Floor-Liner-Set-Waterproof_1602023056867.html",
+  "fitment": {
+   "make": "Toyota",
+   "model": "Highlander 2016 2021",
+   "years": "2016-2021",
+   "body": "",
+   "hand": "",
+   "positions": []
+  },
+  "desc": "Custom-fit moulded TPE floor liners for the Toyota Highlander 2016 2021 (2016-2021). Set size is quoted per model. The TPE compound carries no plasticiser, so it does not smell in a hot cabin, and it stays flexible in cold weather rather than going brittle. A quick rinse is usually all the cleaning it needs. Minimum order 4 pieces. Listed at $12-20/piece. FOB China pricing, worldwide shipping.",
+  "specs": [
+   [
+    "Material",
+    "TPE (Thermoplastic Elastomer), odourless"
+   ],
+   [
+    "Fitment",
+    "Toyota Highlander 2016 2021 (2016-2021)"
+   ],
+   [
+    "Coverage",
+    "3D full coverage, high side walls"
+   ],
+   [
+    "MOQ",
+    "4 pieces"
+   ]
+  ],
+  "points": [
+   "Moulded to fit Toyota Highlander 2016 2021 (2016-2021)",
+   "TPE compound that stays flexible in the cold",
+   "Mud and slush rinse straight off",
+   "From 4 pieces for trial orders"
   ],
   "related": [
    "audi-a3l-floor-liners",
@@ -42572,7 +43028,7 @@ PRODUCTS = [
  {
   "slug": "toyota-tundra-crewmax-2014-2021-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Toyota Tundra CrewMax 2014 2021 2014-2021",
+  "name": "TPE Floor Liners for Toyota Tundra CrewMax 2014-2021",
   "badge": "Low MOQ",
   "price": "$12-20/piece",
   "moq": "MOQ 10 pieces",
@@ -43389,7 +43845,7 @@ PRODUCTS = [
  {
   "slug": "volkswagen-golf-vi-2010-2013-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Volkswagen Golf VI 2010 2013 2010-2013",
+  "name": "TPE Floor Liners for Volkswagen Golf VI 2010-2013",
   "badge": "OEM Ready",
   "price": "$18-28/set",
   "moq": "MOQ 5 sets",
@@ -44405,7 +44861,7 @@ PRODUCTS = [
  {
   "slug": "volkswagen-touran-2016-2025-double-layer-mats",
   "cat": "double-layer-mats",
-  "name": "Double-Layer TPE Car Mats for Volkswagen Touran 2016 2025 2016-2025",
+  "name": "Double-Layer TPE Car Mats for Volkswagen Touran 2016-2025",
   "badge": "Low MOQ",
   "price": "$16-26/set",
   "moq": "MOQ 5 sets",
@@ -46694,7 +47150,7 @@ PRODUCTS = [
 ]
 
 # ---------------------------------------------------------------------------
-# VEHICLES (425) - built from listing titles only
+# VEHICLES (429) - built from listing titles only
 # ---------------------------------------------------------------------------
 VEHICLES = [
  {
@@ -48990,9 +49446,11 @@ VEHICLES = [
    "honda-cr-v-floor-liners-4",
    "honda-cr-v-double-layer-mats-3",
    "honda-cr-v-floor-liners-5",
+   "honda-cr-v-double-layer-mats-4",
    "honda-cr-v-double-layer-mats-5",
    "honda-cr-v-double-layer-mats-6",
    "honda-cr-v-double-layer-mats-7",
+   "honda-cr-v-double-layer-mats-9",
    "honda-cr-v-floor-liners-6",
    "honda-cr-v-floor-liners"
   ],
@@ -50055,6 +50513,18 @@ VEHICLES = [
  },
  {
   "make": "Mercedes-Benz",
+  "model": "C Class LWB 2014 2021",
+  "years": "2014-2021",
+  "body": "",
+  "hand": "",
+  "products": [
+   "mercedes-benz-c-class-lwb-2014-2021-floor-liners"
+  ],
+  "slug": "mercedes-benz-c-class-lwb-2014-2021",
+  "years_source": "listing_title"
+ },
+ {
+  "make": "Mercedes-Benz",
   "model": "C260L",
   "years": "",
   "body": "Sedan",
@@ -50218,12 +50688,25 @@ VEHICLES = [
  },
  {
   "make": "Mercedes-Benz",
+  "model": "E300L Sport",
+  "years": "2024",
+  "body": "",
+  "hand": "",
+  "products": [
+   "mercedes-benz-e300l-sport-floor-liners"
+  ],
+  "slug": "mercedes-benz-e300l-sport",
+  "years_source": "listing_title"
+ },
+ {
+  "make": "Mercedes-Benz",
   "model": "GLA",
   "years": "2021",
   "body": "",
   "hand": "",
   "products": [
-   "mercedes-benz-gla-floor-liners"
+   "mercedes-benz-gla-floor-liners",
+   "mercedes-benz-gla-floor-liners-2"
   ],
   "slug": "mercedes-benz-gla",
   "years_source": "listing_title"
@@ -50247,9 +50730,23 @@ VEHICLES = [
   "body": "",
   "hand": "",
   "products": [
-   "mercedes-benz-gle-floor-liners"
+   "mercedes-benz-gle-floor-liners",
+   "mercedes-benz-gle-floor-liners-2",
+   "mercedes-benz-gle-floor-liners-3"
   ],
   "slug": "mercedes-benz-gle",
+  "years_source": "listing_title"
+ },
+ {
+  "make": "Mercedes-Benz",
+  "model": "GLK",
+  "years": "2014",
+  "body": "",
+  "hand": "",
+  "products": [
+   "mercedes-benz-glk-floor-liners"
+  ],
+  "slug": "mercedes-benz-glk",
   "years_source": "listing_title"
  },
  {
@@ -51489,6 +51986,18 @@ VEHICLES = [
    "toyota-highlander-floor-liners"
   ],
   "slug": "toyota-highlander",
+  "years_source": "listing_title"
+ },
+ {
+  "make": "Toyota",
+  "model": "Highlander 2016 2021",
+  "years": "2016-2021",
+  "body": "",
+  "hand": "",
+  "products": [
+   "toyota-highlander-2016-2021-floor-liners"
+  ],
+  "slug": "toyota-highlander-2016-2021",
   "years_source": "listing_title"
  },
  {
