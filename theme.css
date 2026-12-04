@@ -355,8 +355,13 @@ footer{background:var(--dark);color:var(--on-dark-2);padding:68px 0 30px}
   .tbl .specs{min-width:380px}
   /* 2026-12-04: the dark hero used to eat the whole first screen on phones
      (64/52 + 1.7rem h1), so the white content started below the fold. */
-  .hero{padding:40px 0 36px}
-  .hero h1{font-size:1.7rem}
-  section{padding:52px 0}
-  .cta{padding:64px 20px}
-}
+   .hero{padding:40px 0 36px}
+   .hero h1{font-size:1.7rem}
+   section{padding:52px 0}
+   .cta{padding:64px 20px}
+   /* 2026-12-04: the enquiry form is two-up on desktop. At 375px each column
+      was ~136px, so an email address could not be read back while typing.
+      .fg already carries the 14px gap, hence gap:0. */
+   .fg2{grid-template-columns:1fr;gap:0}
+   .mbox{padding:24px 20px}
+ }
