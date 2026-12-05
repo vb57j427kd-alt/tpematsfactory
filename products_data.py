@@ -78,7 +78,7 @@ CATEGORIES = [
 ]
 
 # ---------------------------------------------------------------------------
-# PRODUCTS (888)
+# PRODUCTS (882)
 # ---------------------------------------------------------------------------
 PRODUCTS = [
  {
@@ -3617,7 +3617,7 @@ PRODUCTS = [
  {
   "slug": "bmw-7series-selling-flooring-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Bmw 7series Selling Flooring",
+  "name": "TPE Floor Liners for Bmw 7series",
   "badge": "OEM Ready",
   "price": "$21-25/set",
   "moq": "MOQ 1 set",
@@ -3625,7 +3625,7 @@ PRODUCTS = [
   "src": "https://www.alibaba.com/product-detail/Custom-Wholesale-3D-TPE-Car-Mats_1601669862269.html",
   "fitment": {
    "make": "Bmw",
-   "model": "7series Selling Flooring",
+   "model": "7series",
    "years": "",
    "body": "",
    "hand": "",
@@ -3639,7 +3639,7 @@ PRODUCTS = [
    ],
    [
     "Fitment",
-    "Bmw 7series Selling Flooring - confirm year with us"
+    "Bmw 7series - confirm year with us"
    ],
    [
     "Coverage",
@@ -6629,59 +6629,6 @@ PRODUCTS = [
    "Tooling reference TPE CAR MAT+CARPET",
    "TPE compound that stays flexible in the cold",
    "Mud and slush rinse straight off",
-   "From 10 sets for trial orders"
-  ],
-  "related": [
-   "byd-song-trunk-mats",
-   "byd-seal-06-trunk-mats",
-   "byd-sealion-trunk-mats"
-  ]
- },
- {
-  "slug": "changan-lamore-edge-trunk-mats",
-  "cat": "trunk-mats",
-  "name": "TPE Cargo Liner for Changan Lamore Edge",
-  "badge": "Custom Fit",
-  "price": "$20-25/set",
-  "moq": "MOQ 10 sets",
-  "img": "/images/changan-lamore-edge-trunk-mats.jpg",
-  "src": "https://www.alibaba.com/product-detail/Walt-Custom-Tailored-Foot-Pad-Trunk_1601876911984.html",
-  "fitment": {
-   "make": "Changan",
-   "model": "Lamore Edge",
-   "years": "",
-   "body": "",
-   "hand": "",
-   "positions": []
-  },
-  "desc": "Custom-fit TPE cargo liners for the Changan Lamore Edge Wrapped. The TPE compound carries no plasticiser, so it does not smell in a hot cabin, and it stays flexible in cold weather rather than going brittle. Mud and spills rinse straight off rather than soaking into the material. Minimum order 10 sets. Listed at $20-25/set. Confirm your model year when ordering and we will check the mould. FOB China pricing, worldwide shipping. Cargo liners can be consolidated with floor liners and mats into one container with one set of documents. A first-article sample can be arranged before mass production. OEM and ODM orders can carry your brand mark, colour and packaging, subject to a tooling check and sample approval.",
-  "specs": [
-   [
-    "Material",
-    "TPE (Thermoplastic Elastomer), odourless"
-   ],
-   [
-    "Fitment",
-    "Changan Lamore Edge - confirm year with us"
-   ],
-   [
-    "Coverage",
-    "Cargo-area coverage, raised lip"
-   ],
-   [
-    "MOQ",
-    "10 sets"
-   ],
-   [
-    "Tooling / model no.",
-    "TPE CAR MAT+CARPET"
-   ]
-  ],
-  "points": [
-   "Moulded to fit Changan Lamore Edge Wrapped",
-   "Tooling reference TPE CAR MAT+CARPET",
-   "Odourless and halogen-free TPE",
-   "Hose down and wipe to clean",
    "From 10 sets for trial orders"
   ],
   "related": [
@@ -11572,59 +11519,6 @@ PRODUCTS = [
   ]
  },
  {
-  "slug": "deepal-a07-edge-trunk-mats",
-  "cat": "trunk-mats",
-  "name": "TPE Cargo Liner for Deepal A07 Edge",
-  "badge": "All-Season",
-  "price": "$20-25/set",
-  "moq": "MOQ 10 sets",
-  "img": "/images/deepal-a07-edge-trunk-mats.jpg",
-  "src": "https://www.alibaba.com/product-detail/Walt-Custom-Tailored-Foot-Pad-Trunk_1601875259289.html",
-  "fitment": {
-   "make": "Deepal",
-   "model": "A07 Edge",
-   "years": "",
-   "body": "",
-   "hand": "",
-   "positions": []
-  },
-  "desc": "Custom-fit TPE cargo liners for the Deepal A07 Edge Wrap Shock. No plasticiser in the TPE compound means no chemical smell in a hot cabin; the material is halogen-free and recyclable. Mud and spills rinse straight off rather than soaking into the material. Minimum order 10 sets. Listed at $20-25/set. Confirm your model year when ordering and we will check the mould. FOB China pricing, worldwide shipping. A first-article sample can be arranged before mass production. OEM and ODM orders can carry your brand mark, colour and packaging, subject to a tooling check and sample approval. Both left- and right-hand drive versions can be tooled, so tell us which side the driver sits on.",
-  "specs": [
-   [
-    "Material",
-    "TPE (Thermoplastic Elastomer), odourless"
-   ],
-   [
-    "Fitment",
-    "Deepal A07 Edge - confirm year with us"
-   ],
-   [
-    "Coverage",
-    "Cargo-area coverage, raised lip"
-   ],
-   [
-    "MOQ",
-    "10 sets"
-   ],
-   [
-    "Tooling / model no.",
-    "TPE CAR MAT+CARPET"
-   ]
-  ],
-  "points": [
-   "Moulded to fit Deepal A07 Edge Wrap Shock",
-   "Tooling reference TPE CAR MAT+CARPET",
-   "Odourless and halogen-free TPE",
-   "Mud and slush rinse straight off",
-   "From 10 sets for trial orders"
-  ],
-  "related": [
-   "byd-song-trunk-mats",
-   "byd-seal-06-trunk-mats",
-   "byd-sealion-trunk-mats"
-  ]
- },
- {
   "slug": "deepal-a07-fit-trunk-mats",
   "cat": "trunk-mats",
   "name": "TPE Cargo Liner for Deepal A07 Fit",
@@ -16361,59 +16255,6 @@ PRODUCTS = [
    "Moulded to fit Geely Galaxy L6 Scratch Proof",
    "Tooling reference TPE CAR MAT+CARPET",
    "TPE compound that stays flexible in the cold",
-   "Hose down and wipe to clean",
-   "From 10 sets for trial orders"
-  ],
-  "related": [
-   "byd-song-trunk-mats",
-   "byd-seal-06-trunk-mats",
-   "byd-sealion-trunk-mats"
-  ]
- },
- {
-  "slug": "geely-galaxy-l6-edge-trunk-mats",
-  "cat": "trunk-mats",
-  "name": "TPE Cargo Liner for Geely Galaxy L6 Edge",
-  "badge": "3D Fit",
-  "price": "$20-25/set",
-  "moq": "MOQ 10 sets",
-  "img": "/images/geely-galaxy-l6-edge-trunk-mats.jpg",
-  "src": "https://www.alibaba.com/product-detail/Walt-Custom-Tailored-Foot-Pad-Trunk_1601879234517.html",
-  "fitment": {
-   "make": "Geely",
-   "model": "Galaxy L6 Edge",
-   "years": "",
-   "body": "",
-   "hand": "",
-   "positions": []
-  },
-  "desc": "Custom-fit TPE cargo liners for the Geely Galaxy L6 Edge Wrap. The TPE compound carries no plasticiser, so it does not smell in a hot cabin, and it stays flexible in cold weather rather than going brittle. A quick rinse is usually all the cleaning it needs. Minimum order 10 sets. Listed at $20-25/set. Confirm your model year when ordering and we will check the mould. FOB China pricing, worldwide shipping. A first-article sample can be arranged before mass production. OEM and ODM orders can carry your brand mark, colour and packaging, subject to a tooling check and sample approval.",
-  "specs": [
-   [
-    "Material",
-    "TPE (Thermoplastic Elastomer), odourless"
-   ],
-   [
-    "Fitment",
-    "Geely Galaxy L6 Edge - confirm year with us"
-   ],
-   [
-    "Coverage",
-    "Cargo-area coverage, raised lip"
-   ],
-   [
-    "MOQ",
-    "10 sets"
-   ],
-   [
-    "Tooling / model no.",
-    "TPE CAR MAT+CARPET"
-   ]
-  ],
-  "points": [
-   "Moulded to fit Geely Galaxy L6 Edge Wrap",
-   "Tooling reference TPE CAR MAT+CARPET",
-   "Odourless and halogen-free TPE",
    "Hose down and wipe to clean",
    "From 10 sets for trial orders"
   ],
@@ -22320,112 +22161,6 @@ PRODUCTS = [
   ]
  },
  {
-  "slug": "hyundai-elantra-edge-trunk-mats",
-  "cat": "trunk-mats",
-  "name": "TPE Cargo Liner for Hyundai Elantra Edge",
-  "badge": "Low MOQ",
-  "price": "$8-20/set",
-  "moq": "MOQ 10 sets",
-  "img": "/images/hyundai-elantra-edge-trunk-mats.jpg",
-  "src": "https://www.alibaba.com/product-detail/Walt-Custom-Tailored-Foot-Pad-Trunk_1601891773673.html",
-  "fitment": {
-   "make": "Hyundai",
-   "model": "Elantra Edge",
-   "years": "",
-   "body": "",
-   "hand": "",
-   "positions": []
-  },
-  "desc": "Custom-fit TPE cargo liners for the Hyundai Elantra Edge Wrap Shock. No plasticiser in the TPE compound means no chemical smell in a hot cabin; the material is halogen-free and recyclable. A quick rinse is usually all the cleaning it needs. Minimum order 10 sets. Listed at $8-20/set. Confirm your model year when ordering and we will check the mould. FOB China pricing, worldwide shipping. A first-article sample can be arranged before mass production. OEM and ODM orders can carry your brand mark, colour and packaging, subject to a tooling check and sample approval. Both left- and right-hand drive versions can be tooled, so tell us which side the driver sits on.",
-  "specs": [
-   [
-    "Material",
-    "TPE (Thermoplastic Elastomer), odourless"
-   ],
-   [
-    "Fitment",
-    "Hyundai Elantra Edge - confirm year with us"
-   ],
-   [
-    "Coverage",
-    "Cargo-area coverage, raised lip"
-   ],
-   [
-    "MOQ",
-    "10 sets"
-   ],
-   [
-    "Tooling / model no.",
-    "TPE CAR MAT+CARPET"
-   ]
-  ],
-  "points": [
-   "Moulded to fit Hyundai Elantra Edge Wrap Shock",
-   "Tooling reference TPE CAR MAT+CARPET",
-   "Odourless and halogen-free TPE",
-   "Mud and slush rinse straight off",
-   "From 10 sets for trial orders"
-  ],
-  "related": [
-   "byd-song-trunk-mats",
-   "byd-seal-06-trunk-mats",
-   "byd-sealion-trunk-mats"
-  ]
- },
- {
-  "slug": "hyundai-elantra-edge-guard-trunk-mats",
-  "cat": "trunk-mats",
-  "name": "TPE Cargo Liner for Hyundai Elantra Edge Guard",
-  "badge": "Custom Fit",
-  "price": "$8-20/set",
-  "moq": "MOQ 10 sets",
-  "img": "/images/hyundai-elantra-edge-guard-trunk-mats.jpg",
-  "src": "https://www.alibaba.com/product-detail/Walt-Custom-Tailored-Foot-Pad-Trunk_1601891920023.html",
-  "fitment": {
-   "make": "Hyundai",
-   "model": "Elantra Edge Guard",
-   "years": "",
-   "body": "",
-   "hand": "",
-   "positions": []
-  },
-  "desc": "Custom-fit TPE cargo liners for the Hyundai Elantra Surround Edge Guard. Coverage is built with a wear-resistant surface, and raised edges that keep loose cargo and wet gear off the trim. TPE is odourless and halogen-free, does not soak up water, and keeps its shape in freezing temperatures. A quick rinse is usually all the cleaning it needs. Minimum order 10 sets. Listed at $8-20/set. Confirm your model year when ordering and we will check the mould. FOB China pricing, worldwide shipping. Both left- and right-hand drive versions can be tooled, so tell us which side the driver sits on. A first-article sample can be arranged before mass production.",
-  "specs": [
-   [
-    "Material",
-    "TPE (Thermoplastic Elastomer), odourless"
-   ],
-   [
-    "Fitment",
-    "Hyundai Elantra Edge Guard - confirm year with us"
-   ],
-   [
-    "Coverage",
-    "Cargo-area coverage, raised lip"
-   ],
-   [
-    "MOQ",
-    "10 sets"
-   ],
-   [
-    "Tooling / model no.",
-    "TPE CAR MAT+CARPET"
-   ]
-  ],
-  "points": [
-   "Moulded to fit Hyundai Elantra Surround Edge Guard",
-   "Tooling reference TPE CAR MAT+CARPET",
-   "Odourless and halogen-free TPE",
-   "Rinse clean rather than scrubbing",
-   "From 10 sets for trial orders"
-  ],
-  "related": [
-   "byd-song-trunk-mats",
-   "byd-seal-06-trunk-mats",
-   "byd-sealion-trunk-mats"
-  ]
- },
- {
   "slug": "hyundai-elantra-fit-trunk-mats",
   "cat": "trunk-mats",
   "name": "TPE Cargo Liner for Hyundai Elantra Fit",
@@ -27562,59 +27297,6 @@ PRODUCTS = [
    "Tooling reference TPE CAR MAT+CARPET",
    "TPE compound that stays flexible in the cold",
    "Hose down and wipe to clean",
-   "From 10 sets for trial orders"
-  ],
-  "related": [
-   "byd-song-trunk-mats",
-   "byd-seal-06-trunk-mats",
-   "byd-sealion-trunk-mats"
-  ]
- },
- {
-  "slug": "mg-hs-edge-trunk-mats",
-  "cat": "trunk-mats",
-  "name": "TPE Cargo Liner for MG HS Edge",
-  "badge": "All-Season",
-  "price": "$8-20/set",
-  "moq": "MOQ 10 sets",
-  "img": "/images/mg-hs-edge-trunk-mats.jpg",
-  "src": "https://www.alibaba.com/product-detail/Walt-Custom-Tailored-Foot-Pad-Trunk_1601894022730.html",
-  "fitment": {
-   "make": "MG",
-   "model": "HS Edge",
-   "years": "",
-   "body": "",
-   "hand": "",
-   "positions": []
-  },
-  "desc": "Custom-fit TPE cargo liners for the MG HS Edge Wrap Shock. No plasticiser in the TPE compound means no chemical smell in a hot cabin; the material is halogen-free and recyclable. Mud and spills rinse straight off rather than soaking into the material. Minimum order 10 sets. Listed at $8-20/set. Confirm your model year when ordering and we will check the mould. FOB China pricing, worldwide shipping. OEM and ODM orders can carry your brand mark, colour and packaging, subject to a tooling check and sample approval. Both left- and right-hand drive versions can be tooled, so tell us which side the driver sits on.",
-  "specs": [
-   [
-    "Material",
-    "TPE (Thermoplastic Elastomer), odourless"
-   ],
-   [
-    "Fitment",
-    "MG HS Edge - confirm year with us"
-   ],
-   [
-    "Coverage",
-    "Cargo-area coverage, raised lip"
-   ],
-   [
-    "MOQ",
-    "10 sets"
-   ],
-   [
-    "Tooling / model no.",
-    "TPE CAR MAT+CARPET"
-   ]
-  ],
-  "points": [
-   "Moulded to fit MG HS Edge Wrap Shock",
-   "Tooling reference TPE CAR MAT+CARPET",
-   "TPE compound that stays flexible in the cold",
-   "Mud and slush rinse straight off",
    "From 10 sets for trial orders"
   ],
   "related": [
@@ -34608,7 +34290,7 @@ PRODUCTS = [
  {
   "slug": "nissan-x-trail-snow-mud-proof-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Nissan X-Trail Snow Mud Proof",
+  "name": "TPE Floor Liners for Nissan X-Trail",
   "badge": "3D Fit",
   "price": "$20-23/set",
   "moq": "MOQ 1 set",
@@ -34616,7 +34298,7 @@ PRODUCTS = [
   "src": "https://www.alibaba.com/product-detail/Durable-3D-5D-Full-Coverage-TPE_1601873127252.html",
   "fitment": {
    "make": "Nissan",
-   "model": "X-Trail Snow Mud Proof",
+   "model": "X-Trail",
    "years": "",
    "body": "",
    "hand": "",
@@ -34630,7 +34312,7 @@ PRODUCTS = [
    ],
    [
     "Fitment",
-    "Nissan X-Trail Snow Mud Proof - confirm year with us"
+    "Nissan X-Trail - confirm year with us"
    ],
    [
     "Coverage",
@@ -40644,7 +40326,7 @@ PRODUCTS = [
  {
   "slug": "toyota-fortuner-prado-raised-edge-floor-liners",
   "cat": "floor-liners",
-  "name": "TPE Floor Liners for Toyota Fortuner Prado Raised Edge",
+  "name": "TPE Floor Liners for Toyota Fortuner Prado",
   "badge": "Custom Fit",
   "price": "$22-24/set",
   "moq": "MOQ 10 sets",
@@ -40652,7 +40334,7 @@ PRODUCTS = [
   "src": "https://www.alibaba.com/product-detail/5D-Eco-TPE-Car-Mats-Custom_1601878932692.html",
   "fitment": {
    "make": "Toyota",
-   "model": "Fortuner Prado Raised Edge",
+   "model": "Fortuner Prado",
    "years": "",
    "body": "",
    "hand": "",
@@ -40666,7 +40348,7 @@ PRODUCTS = [
    ],
    [
     "Fitment",
-    "Toyota Fortuner Prado Raised Edge - confirm year with us"
+    "Toyota Fortuner Prado - confirm year with us"
    ],
    [
     "Coverage",
@@ -47154,7 +46836,7 @@ PRODUCTS = [
 ]
 
 # ---------------------------------------------------------------------------
-# VEHICLES (429) - built from listing titles only
+# VEHICLES (422) - built from listing titles only
 # ---------------------------------------------------------------------------
 VEHICLES = [
  {
@@ -47268,14 +46950,14 @@ VEHICLES = [
  },
  {
   "make": "Bmw",
-  "model": "7series Selling Flooring",
+  "model": "7series",
   "years": "",
   "body": "",
   "hand": "",
   "products": [
    "bmw-7series-selling-flooring-floor-liners"
   ],
-  "slug": "bmw-7series-selling-flooring",
+  "slug": "bmw-7series",
   "years_source": ""
  },
  {
@@ -47916,18 +47598,6 @@ VEHICLES = [
  },
  {
   "make": "Changan",
-  "model": "Lamore Edge",
-  "years": "",
-  "body": "",
-  "hand": "",
-  "products": [
-   "changan-lamore-edge-trunk-mats"
-  ],
-  "slug": "changan-lamore-edge",
-  "years_source": ""
- },
- {
-  "make": "Changan",
   "model": "Lamore Fit",
   "years": "",
   "body": "",
@@ -48332,18 +48002,6 @@ VEHICLES = [
    "deepal-a07-trunk-mats-5"
   ],
   "slug": "deepal-a07",
-  "years_source": ""
- },
- {
-  "make": "Deepal",
-  "model": "A07 Edge",
-  "years": "",
-  "body": "",
-  "hand": "",
-  "products": [
-   "deepal-a07-edge-trunk-mats"
-  ],
-  "slug": "deepal-a07-edge",
   "years_source": ""
  },
  {
@@ -49036,18 +48694,6 @@ VEHICLES = [
  },
  {
   "make": "Geely",
-  "model": "Galaxy L6 Edge",
-  "years": "",
-  "body": "",
-  "hand": "",
-  "products": [
-   "geely-galaxy-l6-edge-trunk-mats"
-  ],
-  "slug": "geely-galaxy-l6-edge",
-  "years_source": ""
- },
- {
-  "make": "Geely",
   "model": "Galaxy Starship",
   "years": "2025",
   "body": "Suv",
@@ -49645,30 +49291,6 @@ VEHICLES = [
    "hyundai-elantra-avante-cn7-trunk-mats"
   ],
   "slug": "hyundai-elantra-avante-cn7",
-  "years_source": ""
- },
- {
-  "make": "Hyundai",
-  "model": "Elantra Edge",
-  "years": "",
-  "body": "",
-  "hand": "",
-  "products": [
-   "hyundai-elantra-edge-trunk-mats"
-  ],
-  "slug": "hyundai-elantra-edge",
-  "years_source": ""
- },
- {
-  "make": "Hyundai",
-  "model": "Elantra Edge Guard",
-  "years": "",
-  "body": "",
-  "hand": "",
-  "products": [
-   "hyundai-elantra-edge-guard-trunk-mats"
-  ],
-  "slug": "hyundai-elantra-edge-guard",
   "years_source": ""
  },
  {
@@ -50790,18 +50412,6 @@ VEHICLES = [
  },
  {
   "make": "MG",
-  "model": "HS Edge",
-  "years": "",
-  "body": "",
-  "hand": "",
-  "products": [
-   "mg-hs-edge-trunk-mats"
-  ],
-  "slug": "mg-hs-edge",
-  "years_source": ""
- },
- {
-  "make": "MG",
   "model": "HS Fit",
   "years": "",
   "body": "",
@@ -51201,7 +50811,8 @@ VEHICLES = [
    "nissan-x-trail-trunk-mats-3",
    "nissan-x-trail-trunk-mats-4",
    "nissan-x-trail-trunk-mats-5",
-   "nissan-x-trail-floor-liners"
+   "nissan-x-trail-floor-liners",
+   "nissan-x-trail-snow-mud-proof-floor-liners"
   ],
   "slug": "nissan-x-trail",
   "years_source": "listing_title"
@@ -51273,19 +50884,6 @@ VEHICLES = [
   ],
   "slug": "nissan-x-trail-t32",
   "years_source": ""
- },
- {
-  "make": "Nissan",
-  "model": "X-Trail Snow Mud Proof",
-  "years": "2021-present",
-  "body": "",
-  "hand": "",
-  "products": [
-   "nissan-x-trail-snow-mud-proof-floor-liners"
-  ],
-  "slug": "nissan-x-trail-snow-mud-proof",
-  "years_source": "model_generation",
-  "years_note": "T33 generation. 'Snow Mud Proof' is trim wording, not part of the model name."
  },
  {
   "make": "Onvo",
@@ -51969,16 +51567,15 @@ VEHICLES = [
  },
  {
   "make": "Toyota",
-  "model": "Fortuner Prado Raised Edge",
-  "years": "2015-present",
+  "model": "Fortuner Prado",
+  "years": "",
   "body": "",
   "hand": "",
   "products": [
    "toyota-fortuner-prado-raised-edge-floor-liners"
   ],
-  "slug": "toyota-fortuner-prado-raised-edge",
-  "years_source": "model_generation",
-  "years_note": "AN160, 2nd generation. 'Raised Edge' is product wording, not a model name."
+  "slug": "toyota-fortuner-prado",
+  "years_source": ""
  },
  {
   "make": "Toyota",
@@ -52767,6 +52364,17 @@ def _norm(x):
     return " ".join(str(x or "").strip().lower().split())
 
 
+# Vehicle comparison key: _norm, with hyphens and underscores treated as spaces.
+# A product's fitment model and the vehicle's display model can differ only in
+# hyphenation while being the SAME vehicle - slugify() maps "X-Trail" and
+# "X Trail" to the same URL, so the two records already share one vehicle page.
+# Comparing the raw strings then fails to find it, and the product page renders
+# without its "See all mats for ..." link. Measured on 2026-12-05: CR-V,
+# UNI-T 2023-2026 and X-Trail (the last one after the model-name cleanup).
+def _vnorm(x):
+    return _norm(str(x or "").replace("-", " ").replace("_", " "))
+
+
 def products_for_vehicle(v):
     wanted = set(v.get("products") or [])
     if wanted:
@@ -52776,7 +52384,7 @@ def products_for_vehicle(v):
     out = []
     for p in PRODUCTS:
         f = p.get("fitment") or {}
-        if _norm(f.get("make")) == _norm(v.get("make")) and _norm(f.get("model")) == _norm(v.get("model")):
+        if _vnorm(f.get("make")) == _vnorm(v.get("make")) and _vnorm(f.get("model")) == _vnorm(v.get("model")):
             out.append(p)
     return out
 
@@ -52784,7 +52392,7 @@ def products_for_vehicle(v):
 def vehicles_for_product(p):
     f = p.get("fitment") or {}
     return [v for v in VEHICLES
-            if _norm(v.get("make")) == _norm(f.get("make")) and _norm(v.get("model")) == _norm(f.get("model"))]
+            if _vnorm(v.get("make")) == _vnorm(f.get("make")) and _vnorm(v.get("model")) == _vnorm(f.get("model"))]
 
 
 def category_name(cid):

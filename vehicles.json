@@ -219,17 +219,17 @@
   ]
  },
  {
-  "slug": "bmw-7series-selling-flooring",
+  "slug": "bmw-7series",
   "make": "Bmw",
-  "model": "7series Selling Flooring",
+  "model": "7series",
   "years": "",
   "body": "",
   "hand": "",
-  "url": "/shop-by-vehicle/bmw/7series-selling-flooring/",
+  "url": "/shop-by-vehicle/bmw/7series/",
   "products": [
    {
     "slug": "bmw-7series-selling-flooring-floor-liners",
-    "name": "TPE Floor Liners for Bmw 7series Selling Flooring",
+    "name": "TPE Floor Liners for Bmw 7series",
     "price": "$21-25/set",
     "moq": "MOQ 1 set",
     "img": "/images/bmw-7series-selling-flooring-floor-liners.jpg",
@@ -2054,29 +2054,6 @@
   ]
  },
  {
-  "slug": "changan-lamore-edge",
-  "make": "Changan",
-  "model": "Lamore Edge",
-  "years": "",
-  "body": "",
-  "hand": "",
-  "url": "/shop-by-vehicle/changan/lamore-edge/",
-  "products": [
-   {
-    "slug": "changan-lamore-edge-trunk-mats",
-    "name": "TPE Cargo Liner for Changan Lamore Edge",
-    "price": "$20-25/set",
-    "moq": "MOQ 10 sets",
-    "img": "/images/changan-lamore-edge-trunk-mats.jpg",
-    "badge": "Custom Fit",
-    "desc": "Custom-fit TPE cargo liners for the Changan Lamore Edge Wrapped. The TPE compound carries no plastic...",
-    "imgc": "/images/changan-lamore-edge-trunk-mats-card.jpg",
-    "imgw": "/images/changan-lamore-edge-trunk-mats-card.webp",
-    "url": "/products/changan-lamore-edge-trunk-mats/"
-   }
-  ]
- },
- {
   "slug": "changan-lamore-fit",
   "make": "Changan",
   "model": "Lamore Fit",
@@ -3460,29 +3437,6 @@
     "imgc": "/images/deepal-a07-trunk-mats-5-card.jpg",
     "imgw": "/images/deepal-a07-trunk-mats-5-card.webp",
     "url": "/products/deepal-a07-trunk-mats-5/"
-   }
-  ]
- },
- {
-  "slug": "deepal-a07-edge",
-  "make": "Deepal",
-  "model": "A07 Edge",
-  "years": "",
-  "body": "",
-  "hand": "",
-  "url": "/shop-by-vehicle/deepal/a07-edge/",
-  "products": [
-   {
-    "slug": "deepal-a07-edge-trunk-mats",
-    "name": "TPE Cargo Liner for Deepal A07 Edge",
-    "price": "$20-25/set",
-    "moq": "MOQ 10 sets",
-    "img": "/images/deepal-a07-edge-trunk-mats.jpg",
-    "badge": "All-Season",
-    "desc": "Custom-fit TPE cargo liners for the Deepal A07 Edge Wrap Shock. No plasticiser in the TPE compound m...",
-    "imgc": "/images/deepal-a07-edge-trunk-mats-card.jpg",
-    "imgw": "/images/deepal-a07-edge-trunk-mats-card.webp",
-    "url": "/products/deepal-a07-edge-trunk-mats/"
    }
   ]
  },
@@ -5084,29 +5038,6 @@
     "imgc": "/images/geely-galaxy-l6-trunk-mats-6-card.jpg",
     "imgw": "/images/geely-galaxy-l6-trunk-mats-6-card.webp",
     "url": "/products/geely-galaxy-l6-trunk-mats-6/"
-   }
-  ]
- },
- {
-  "slug": "geely-galaxy-l6-edge",
-  "make": "Geely",
-  "model": "Galaxy L6 Edge",
-  "years": "",
-  "body": "",
-  "hand": "",
-  "url": "/shop-by-vehicle/geely/galaxy-l6-edge/",
-  "products": [
-   {
-    "slug": "geely-galaxy-l6-edge-trunk-mats",
-    "name": "TPE Cargo Liner for Geely Galaxy L6 Edge",
-    "price": "$20-25/set",
-    "moq": "MOQ 10 sets",
-    "img": "/images/geely-galaxy-l6-edge-trunk-mats.jpg",
-    "badge": "3D Fit",
-    "desc": "Custom-fit TPE cargo liners for the Geely Galaxy L6 Edge Wrap. The TPE compound carries no plasticis...",
-    "imgc": "/images/geely-galaxy-l6-edge-trunk-mats-card.jpg",
-    "imgw": "/images/geely-galaxy-l6-edge-trunk-mats-card.webp",
-    "url": "/products/geely-galaxy-l6-edge-trunk-mats/"
    }
   ]
  },
@@ -6995,52 +6926,6 @@
     "imgc": "/images/hyundai-elantra-avante-cn7-trunk-mats-card.jpg",
     "imgw": "/images/hyundai-elantra-avante-cn7-trunk-mats-card.webp",
     "url": "/products/hyundai-elantra-avante-cn7-trunk-mats/"
-   }
-  ]
- },
- {
-  "slug": "hyundai-elantra-edge",
-  "make": "Hyundai",
-  "model": "Elantra Edge",
-  "years": "",
-  "body": "",
-  "hand": "",
-  "url": "/shop-by-vehicle/hyundai/elantra-edge/",
-  "products": [
-   {
-    "slug": "hyundai-elantra-edge-trunk-mats",
-    "name": "TPE Cargo Liner for Hyundai Elantra Edge",
-    "price": "$8-20/set",
-    "moq": "MOQ 10 sets",
-    "img": "/images/hyundai-elantra-edge-trunk-mats.jpg",
-    "badge": "Low MOQ",
-    "desc": "Custom-fit TPE cargo liners for the Hyundai Elantra Edge Wrap Shock. No plasticiser in the TPE compo...",
-    "imgc": "/images/hyundai-elantra-edge-trunk-mats-card.jpg",
-    "imgw": "/images/hyundai-elantra-edge-trunk-mats-card.webp",
-    "url": "/products/hyundai-elantra-edge-trunk-mats/"
-   }
-  ]
- },
- {
-  "slug": "hyundai-elantra-edge-guard",
-  "make": "Hyundai",
-  "model": "Elantra Edge Guard",
-  "years": "",
-  "body": "",
-  "hand": "",
-  "url": "/shop-by-vehicle/hyundai/elantra-edge-guard/",
-  "products": [
-   {
-    "slug": "hyundai-elantra-edge-guard-trunk-mats",
-    "name": "TPE Cargo Liner for Hyundai Elantra Edge Guard",
-    "price": "$8-20/set",
-    "moq": "MOQ 10 sets",
-    "img": "/images/hyundai-elantra-edge-guard-trunk-mats.jpg",
-    "badge": "Custom Fit",
-    "desc": "Custom-fit TPE cargo liners for the Hyundai Elantra Surround Edge Guard. Coverage is built with a we...",
-    "imgc": "/images/hyundai-elantra-edge-guard-trunk-mats-card.jpg",
-    "imgw": "/images/hyundai-elantra-edge-guard-trunk-mats-card.webp",
-    "url": "/products/hyundai-elantra-edge-guard-trunk-mats/"
    }
   ]
  },
@@ -9680,29 +9565,6 @@
   ]
  },
  {
-  "slug": "mg-hs-edge",
-  "make": "MG",
-  "model": "HS Edge",
-  "years": "",
-  "body": "",
-  "hand": "",
-  "url": "/shop-by-vehicle/mg/hs-edge/",
-  "products": [
-   {
-    "slug": "mg-hs-edge-trunk-mats",
-    "name": "TPE Cargo Liner for MG HS Edge",
-    "price": "$8-20/set",
-    "moq": "MOQ 10 sets",
-    "img": "/images/mg-hs-edge-trunk-mats.jpg",
-    "badge": "All-Season",
-    "desc": "Custom-fit TPE cargo liners for the MG HS Edge Wrap Shock. No plasticiser in the TPE compound means ...",
-    "imgc": "/images/mg-hs-edge-trunk-mats-card.jpg",
-    "imgw": "/images/mg-hs-edge-trunk-mats-card.webp",
-    "url": "/products/mg-hs-edge-trunk-mats/"
-   }
-  ]
- },
- {
   "slug": "mg-hs-fit",
   "make": "MG",
   "model": "HS Fit",
@@ -10929,6 +10791,18 @@
     "imgc": "/images/nissan-x-trail-floor-liners-card.jpg",
     "imgw": "/images/nissan-x-trail-floor-liners-card.webp",
     "url": "/products/nissan-x-trail-floor-liners/"
+   },
+   {
+    "slug": "nissan-x-trail-snow-mud-proof-floor-liners",
+    "name": "TPE Floor Liners for Nissan X-Trail",
+    "price": "$20-23/set",
+    "moq": "MOQ 1 set",
+    "img": "/images/nissan-x-trail-snow-mud-proof-floor-liners.jpg",
+    "badge": "3D Fit",
+    "desc": "Durable TPE floor liner moulded for the Nissan X-Trail, with full-coverage 3D and 5D walls and a sur...",
+    "imgc": "/images/nissan-x-trail-snow-mud-proof-floor-liners-card.jpg",
+    "imgw": "/images/nissan-x-trail-snow-mud-proof-floor-liners-card.webp",
+    "url": "/products/nissan-x-trail-snow-mud-proof-floor-liners/"
    }
   ]
  },
@@ -11140,29 +11014,6 @@
     "imgc": "/images/nissan-x-trail-t32-double-layer-mats-3-card.jpg",
     "imgw": "/images/nissan-x-trail-t32-double-layer-mats-3-card.webp",
     "url": "/products/nissan-x-trail-t32-double-layer-mats-3/"
-   }
-  ]
- },
- {
-  "slug": "nissan-x-trail-snow-mud-proof",
-  "make": "Nissan",
-  "model": "X-Trail Snow Mud Proof",
-  "years": "2021-present",
-  "body": "",
-  "hand": "",
-  "url": "/shop-by-vehicle/nissan/x-trail-snow-mud-proof/",
-  "products": [
-   {
-    "slug": "nissan-x-trail-snow-mud-proof-floor-liners",
-    "name": "TPE Floor Liners for Nissan X-Trail Snow Mud Proof",
-    "price": "$20-23/set",
-    "moq": "MOQ 1 set",
-    "img": "/images/nissan-x-trail-snow-mud-proof-floor-liners.jpg",
-    "badge": "3D Fit",
-    "desc": "Durable TPE floor liner moulded for the Nissan X-Trail, with full-coverage 3D and 5D walls and a sur...",
-    "imgc": "/images/nissan-x-trail-snow-mud-proof-floor-liners-card.jpg",
-    "imgw": "/images/nissan-x-trail-snow-mud-proof-floor-liners-card.webp",
-    "url": "/products/nissan-x-trail-snow-mud-proof-floor-liners/"
    }
   ]
  },
@@ -13144,17 +12995,17 @@
   ]
  },
  {
-  "slug": "toyota-fortuner-prado-raised-edge",
+  "slug": "toyota-fortuner-prado",
   "make": "Toyota",
-  "model": "Fortuner Prado Raised Edge",
-  "years": "2015-present",
+  "model": "Fortuner Prado",
+  "years": "",
   "body": "",
   "hand": "",
-  "url": "/shop-by-vehicle/toyota/fortuner-prado-raised-edge/",
+  "url": "/shop-by-vehicle/toyota/fortuner-prado/",
   "products": [
    {
     "slug": "toyota-fortuner-prado-raised-edge-floor-liners",
-    "name": "TPE Floor Liners for Toyota Fortuner Prado Raised Edge",
+    "name": "TPE Floor Liners for Toyota Fortuner Prado",
     "price": "$22-24/set",
     "moq": "MOQ 10 sets",
     "img": "/images/toyota-fortuner-prado-raised-edge-floor-liners.jpg",
