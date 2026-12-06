@@ -1338,6 +1338,51 @@ VEHICLE_GEO = {
                 "years, so if your Accord is a different one, send the year and the mould "
                 "is checked before the order is confirmed."),
      },
+    # 2026-12-06 GEO batch (same round-robin: single-listing vehicle pages, slug
+    # order, start = (339 * 3) % 296 -> 129). All three pages are cargo-liner
+    # listings whose model names end in a descriptor lifted from the supplier
+    # title, so each definition says what that word refers to instead of
+    # presenting it as a factory trim.
+    "hyundai-elantra-liquid": {
+        "definition": (
+            "This page carries one cargo-area liner listing for the Hyundai Elantra, and "
+            "the word 'Liquid' in its model name is not a Hyundai trim: it is the "
+            "descriptor from the supplier's own listing title (Dust Proof Liquid Block), "
+            "which says what the mat is made to block rather than naming a variant of the "
+            "car."),
+        "qa": ("Is 'Elantra Liquid' a Hyundai trim level?",
+               "No. It is the model name this catalogue entry carries, taken from a "
+               "listing that pairs the Elantra with a Dust Proof Liquid Block "
+               "description. The page states no year range, no body type and no "
+               "positions, so send the model year and body style and the mould is "
+               "checked against them before the order is confirmed."),
+    },
+    "hyundai-elantra-rain": {
+        "definition": (
+            "This page carries one cargo-area liner listing for the Hyundai Elantra, and "
+            "'Rain' in its model name comes from the supplier's listing title (Rain Mud "
+            "Resistant Anti Spill Pad), so it describes what the liner is made to keep off "
+            "the load floor rather than naming a separate Elantra model."),
+        "qa": ("What does 'Rain' in this listing name refer to?",
+               "The supplier's description of the mat, not a vehicle variant: its title "
+               "calls the product a rain, mud resistant and anti-spill pad. The liner "
+               "itself is a TPE cargo-area cover with a raised lip, and no model year is "
+               "stated for it, so the year and body style are confirmed against the "
+               "mould before an order is placed."),
+    },
+    "hyundai-elantra-sedan-3-5mm": {
+        "definition": (
+            "This page carries one cargo-area liner for the Hyundai Elantra sedan, and the "
+            "'Sedan 3.5mm' in its model name records two facts about the product - the "
+            "body style it is cut for and the material thickness - rather than naming an "
+            "Elantra trim; no model year is stated for it."),
+        "qa": ("What does the 3.5 mm in this listing's name refer to?",
+               "Material thickness. The listing is cut at 3.5 mm, and the spec table on "
+               "this page lists that thickness next to the body type it is moulded for, "
+               "a sedan. It is the only listing here, with a one-set minimum, and the "
+               "page states no model year, so the year is confirmed against the mould "
+               "before ordering."),
+    },
  }
 
 
