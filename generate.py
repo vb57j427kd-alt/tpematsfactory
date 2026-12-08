@@ -1383,6 +1383,49 @@ VEHICLE_GEO = {
                "page states no model year, so the year is confirmed against the mould "
                "before ordering."),
     },
+    # 2026-12-08 GEO batch (same round-robin: single-listing vehicle pages, slug
+    # order, start = (341 * 3) % 296 -> 165). Every claim below is read off the
+    # catalogue entry and the listing text that renders on the page itself.
+    "hyundai-tucson-sonata-tucson-venue": {
+        "definition": (
+            "This page is a multi-model entry: the model name it carries lists three "
+            "Hyundai vehicles - Tucson, Sonata and Venue, with Tucson named twice - and a "
+            "single floor-liner listing sits under all of them, so fitment is confirmed "
+            "per vehicle instead of being taken from the page title."),
+        "qa": ("Which Hyundai models does this page cover?",
+               "Tucson, Sonata and Venue; Tucson appears twice in the model name, so the "
+               "combined string covers three vehicles rather than four. One set is listed "
+               "under that name, and its listing text says the set composition is "
+               "confirmed on the quotation. No model year, body type or drive side is "
+               "recorded for the entry, so send those for the vehicle you actually drive "
+               "and the mould is checked before the order is confirmed."),
+    },
+    "hyundai-tuscon": {
+        "definition": (
+            "This page is the Hyundai entry the catalogue spells 'Tuscon'; that spelling "
+            "is kept exactly as stored rather than corrected, and the entry carries one "
+            "4-piece TPE floor-liner set with no model year or body type recorded "
+            "against it."),
+        "qa": ("Why is this model spelled 'Tuscon' on the page?",
+               "Because that is how the model name is stored in the catalogue, and the "
+               "page repeats it; the name also drives the vehicle URL, so it is not "
+               "edited here. The listing describes the product as a 4-piece set and "
+               "states no model year, body type or drive side, so send the model name as "
+               "it appears on your vehicle along with the year, and the mould is checked "
+               "before an order is confirmed."),
+    },
+    "hyundai-veloster": {
+        "definition": (
+            "This page covers the Hyundai Veloster with one moulded 3D TPE floor-liner "
+            "listing: the set is made up per vehicle, and no model year, body type or "
+            "position count is recorded against it in the catalogue."),
+        "qa": ("Does this page state a model year for the Veloster?",
+               "No. The catalogue records no year range, body type or drive side for this "
+               "entry, and its single listing is priced at $25-28/set from one set. Send "
+               "the model year and body style of your car and the mould is checked "
+               "against them before the order is confirmed."),
+    },
+
  }
 
 
