@@ -645,7 +645,7 @@ def ld_collection(name, desc, canonical):
                        "name": name, "description": desc, "url": canonical}, ensure_ascii=False)
 
 
-PRICE_RE = re.compile(r"^\s*\$?\s*([0-9]+(?:\.[0-9]+)?)\s*(?:-\s*([0-9]+(?:\.[0-9]+)?))?\s*/\s*[A-Za-z]+\s*$")
+PRICE_RE = re.compile(r"^\s*\$?\s*([0-9]+(?:\.[0-9]+)?)\s*(?:-\s*([0-9]+(?:\.[0-9]+)?))?\s*/\s*([A-Za-z]+)\s*$")
 
 
 def ld_offers(price, canonical):
@@ -670,6 +670,36 @@ def ld_offers(price, canonical):
         off = {"@type": "Offer", "price": low}
     off.update(base)
     return off
+
+
+def price_unit(price):
+    """The unit the listing is quoted in - 'set', 'piece', 'bag' - or ''."""
+    m = PRICE_RE.match(price or "")
+    return (m.group(3) or "").lower() if m else ""
+
+
+def unit_note(price):
+    """State the unit beside the number, not only in the suffix.
+
+    2026-12-09: the catalogue quotes 686 of 882 listings per set and 195 per
+    piece. A buyer skimming "$19.90-49.80/piece" reads it as a set price, and one
+    inbound enquiry rejected a USD 69/set quotation on exactly that reading ("I
+    noticed ... approximately USD 20 per set"). The suffix is too easy to lose, so
+    the unit is repeated here in words, and nothing about set composition or the
+    set price is asserted that the listing itself does not state.
+    """
+    u = price_unit(price)
+    if u.startswith("pie"):
+        return ('<div class="pd-unit">Quoted <b>per piece</b>, not per set, and the MOQ is '
+                'counted in pieces. A set is cut to the vehicle, so the number of pieces in a '
+                'set depends on the model - the quotation states the set composition and the '
+                'set price.</div>')
+    if u.startswith("set"):
+        return ('<div class="pd-unit">Quoted <b>per set</b> for the vehicle named above, and '
+                'the MOQ is counted in sets. Set composition is confirmed on the quotation.</div>')
+    if u.startswith("bag"):
+        return '<div class="pd-unit">Quoted <b>per bag</b>, and the MOQ is counted in bags.</div>'
+    return ""
 
 
 def ld_product(p, canonical):
@@ -946,30 +976,57 @@ def category_stats(cid):
     """Numbers printed on a category page are counted from the listings shown on
     that same page, so a catalogue change can never leave a stale figure in the
     copy. Placeholders available to tools/category_copy.json: {{LISTINGS}},
-    {{MODELS}}, {{PRICE_LOW}}, {{PRICE_HIGH}}, {{MOQ10}}, {{MOQ1}}."""
+    {{MODELS}}, {{PRICE_LOW}}, {{PRICE_HIGH}}, {{MOQ10}}, {{MOQ1}}, plus the
+    per-unit split {{N_SET}}, {{PRICE_SET_LOW}}, {{PRICE_SET_HIGH}}, {{N_PIECE}},
+    {{PRICE_PIECE_LOW}}, {{PRICE_PIECE_HIGH}}.
+
+    2026-12-09: the catalogue quotes 686 of 882 listings per set and 195 per
+    piece, and every category mixes the two. A single min/max across the category
+    therefore prints a range whose floor and ceiling are in different units -
+    floor liners read "$8 - $49.80" where the ceiling is a per-piece figure and
+    the median listing is per-set (max $35). The per-unit figures are what the
+    copy now uses; PRICE_LOW/PRICE_HIGH stay for compatibility only.
+    """
     items = [p for p in PRODUCTS if p["cat"] == cid]
     models, low, high = set(), [], []
+    units = {}
     for p in items:
         f = p.get("fitment") or {}
         if f.get("make") and f.get("model"):
             models.add((f["make"], f["model"]))
         m = PRICE_RE.match(p.get("price") or "")
         if m:
-            low.append(float(m.group(1)))
-            high.append(float(m.group(2) or m.group(1)))
+            lo = float(m.group(1))
+            hi = float(m.group(2) or m.group(1))
+            low.append(lo)
+            high.append(hi)
+            d = units.setdefault((m.group(3) or "").lower(), {"low": [], "high": [], "n": 0})
+            d["low"].append(lo)
+            d["high"].append(hi)
+            d["n"] += 1
 
     def money(x):
         return f"${x:.2f}" if x != int(x) else f"${int(x)}"
 
     moq = [p.get("moq", "") for p in items]
-    return {
+    out = {
         "LISTINGS": str(len(items)),
         "MODELS": str(len(models)),
         "PRICE_LOW": money(min(low)) if low else "",
         "PRICE_HIGH": money(max(high)) if high else "",
         "MOQ10": str(sum(1 for x in moq if x.strip().lower().startswith("moq 10 set"))),
         "MOQ1": str(sum(1 for x in moq if x.strip().lower().startswith("moq 1 set"))),
+        "N_SET": "0", "PRICE_SET_LOW": "", "PRICE_SET_HIGH": "",
+        "N_PIECE": "0", "PRICE_PIECE_LOW": "", "PRICE_PIECE_HIGH": "",
     }
+    for unit, key in (("set", "SET"), ("piece", "PIECE")):
+        d = units.get(unit)
+        if not d:
+            continue
+        out["N_" + key] = str(d["n"])
+        out["PRICE_" + key + "_LOW"] = money(min(d["low"]))
+        out["PRICE_" + key + "_HIGH"] = money(max(d["high"]))
+    return out
 
 
 def category_html(cid):
@@ -1090,6 +1147,7 @@ def product_page(p):
 <div class="pd-info">
 <h1>{p["name"]}</h1>
 <div class="pd-price">{p["price"]}</div>
+{unit_note(p["price"])}
 <div class="pd-moq">{p["moq"]} &middot; FOB China &middot; Worldwide shipping</div>
 <p class="pd-desc">{p["desc"]}</p>
 <div class="cta-row">
