@@ -337,7 +337,9 @@ def head(title, desc, canonical, ogimg, ld="", schema_title=None, extra_css=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- one family only: hierarchy comes from weight and size, never from colour -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all';this.onload=null">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
 {analytics()}
 {ld}
 <style>{CSS}{extra_css}</style>
@@ -585,7 +587,7 @@ def footer():
 <div><h5>Shop by Vehicle</h5>{veh_links}</div>
 <div><h5>Contact</h5><a href="https://wa.me/{WA}" target="_blank" rel="noopener">WhatsApp: +{WA}</a>{contact}<a href="javascript:void(0)" onclick="openQuote(this)">Request a quote</a> <a href="javascript:void(0)" onclick="openContact()">Payment details</a></div>
  </div>
- <div class="copy">&copy; {YEAR} {BRAND} ({DOMAIN}). All rights reserved. TPE floor liners, all-weather mats and cargo liners direct from the factory.</div>
+ <div class="copy"><a href="/privacy/" style="color:var(--t3);text-decoration:underline">Privacy &amp; cookies</a> &middot; &copy; {YEAR} {BRAND} ({DOMAIN}). All rights reserved. TPE floor liners, all-weather mats and cargo liners direct from the factory.</div>
  </div></footer>
  <script>var currentOrderProduct='';</script>
  {quote_modal()}
@@ -1781,7 +1783,8 @@ def write_file(rel, text):
 def sitemap_xml():
     today = datetime.now().strftime("%Y-%m-%d")
     rows = [(URL, "1.0", "daily"), (URL + "shop-by-vehicle/", "0.9", "weekly"),
-            (URL + "site-map/", "0.4", "monthly")]
+            (URL + "site-map/", "0.4", "monthly"),
+            (URL + "privacy/", "0.3", "yearly")]
     for c in CATEGORIES:
         rows.append((f'{URL}{c["id"]}/', "0.9", "daily"))
     for v in VEHICLES:                       # vehicle pages rank above product pages
@@ -1861,6 +1864,52 @@ def llms_txt():
     return "\n".join(L) + "\n"
 
 
+def privacy_html():
+    """Privacy and cookie notice. Written against what this site actually loads:
+    GA4, Microsoft Clarity, the Web3Forms-backed quote form and WhatsApp click-to-chat."""
+    updated = datetime.now().strftime("%d %B %Y")
+    canonical = URL + "privacy/"
+    title = f"Privacy & Cookie Notice | {BRAND}"
+    desc = ("How TPE Mats Factory collects, uses and stores enquiry data, and which "
+            "analytics and cookie tools this site loads.")[:158]
+    body = f"""<body>
+{nav()}
+{breadcrumb([("Home", "/"), ("Privacy", "")])}
+<section><div class="wrap" style="max-width:860px">
+<div class="sec-head"><div><span class="tag">Legal</span><h1>Privacy &amp; Cookie Notice</h1>
+<p style="color:var(--t3);margin-top:8px">Last updated: {updated}</p></div></div>
+
+<h2 style="font-size:1.2rem;margin:28px 0 10px">1. Who we are</h2>
+<p style="color:var(--t2)">{BRAND} ({DOMAIN}) manufactures and exports TPE floor liners, all-weather mats and cargo liners for importers, distributors and private-label brands. For any question about this notice or about data we hold, write to <a href="mailto:{SITE['email']}" style="color:var(--accent)">{SITE['email']}</a>.</p>
+
+<h2 style="font-size:1.2rem;margin:28px 0 10px">2. What we collect</h2>
+<p style="color:var(--t2)">(a) What you submit through the quote form: name, email, country, the vehicle or product you are asking about and your message. (b) What you send us over email or WhatsApp. (c) Technical data recorded automatically when a page loads: approximate location derived from IP address, device and browser type, referring source, pages viewed and on-page interaction such as clicks and scroll depth.</p>
+
+<h2 style="font-size:1.2rem;margin:28px 0 10px">3. Cookies and analytics</h2>
+<p style="color:var(--t2)">This site runs no advertising, affiliate or retargeting cookies. It loads two analytics tools: Google Analytics 4, which reports aggregate traffic and acquisition, and Microsoft Clarity, which records anonymised session replay and heatmaps so fitment and layout problems can be found and fixed. Both set first-party cookies and are provided by their vendors under their own privacy terms. You can block or delete these cookies in your browser settings without losing access to any part of the site; Google also publishes an opt-out browser add-on for Analytics.</p>
+
+<h2 style="font-size:1.2rem;margin:28px 0 10px">4. Who processes data for us</h2>
+<p style="color:var(--t2)">Quote form submissions are relayed by Web3Forms so the enquiry reaches our inbox, and WhatsApp messages are handled by Meta. Those providers process the data on our instructions in order to deliver and answer your enquiry. We do not sell, rent or trade contact data, and we do not pass enquiries to other factories or traders.</p>
+
+<h2 style="font-size:1.2rem;margin:28px 0 10px">5. How we use it</h2>
+<p style="color:var(--t2)">To answer enquiries and issue quotations, to confirm vehicle fitment, to prepare and fulfil orders, to keep the commercial and shipping records an export business is required to keep, and to understand which pages help buyers so they can be improved. We do not use your data for automated decision-making or profiling.</p>
+
+<h2 style="font-size:1.2rem;margin:28px 0 10px">6. How long we keep it</h2>
+<p style="color:var(--t2)">Enquiry records are kept while a commercial relationship is active and for as long as record-keeping obligations require. Analytics data is retained for the default retention period of each analytics tool. You can ask us to delete an enquiry record at any time and we will remove it, unless it belongs to a completed transaction we are required to document.</p>
+
+<h2 style="font-size:1.2rem;margin:28px 0 10px">7. Your rights</h2>
+<p style="color:var(--t2)">Write to <a href="mailto:{SITE['email']}" style="color:var(--accent)">{SITE['email']}</a> to request a copy of the data we hold about you, to have it corrected, or to have it deleted. We reply within 30 days.</p>
+
+<h2 style="font-size:1.2rem;margin:28px 0 10px">8. Payments</h2>
+<p style="color:var(--t2)">No payment is taken on this website. Orders are settled by bank transfer against a proforma invoice, so card details are never collected here.</p>
+
+<h2 style="font-size:1.2rem;margin:28px 0 10px">9. Changes</h2>
+<p style="color:var(--t2)">If what the site loads or how enquiries are handled changes, this notice is updated and the date at the top changes with it.</p>
+</div></section>
+{footer()}"""
+    return shell(title, desc, canonical, "", body)
+
+
 def main():
     made = []
     check_unique_vehicle_urls()
@@ -1891,6 +1940,7 @@ def main():
     write_file("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n")
     write_file("sitemap.xml", sitemap_xml())
     write_file("llms.txt", llms_txt())
+    made.append(write_file("privacy/index.html", privacy_html()))
     write_file("404.html", not_found())
     write_file("images/README.txt", images_note())
 
