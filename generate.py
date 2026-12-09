@@ -1425,6 +1425,44 @@ VEHICLE_GEO = {
                "the model year and body style of your car and the mould is checked "
                "against them before the order is confirmed."),
     },
+    # 2026-12-09 GEO batch (round-robin: single-listing vehicle pages, slug order,
+    # start = (342 * 3) % 296 -> 138). Every claim is read off the catalogue entry
+    # and the listing text that renders on the page itself.
+    "im-ls72025": {
+        "definition": (
+            "The IM LS72025 is a vehicle entry in this catalogue that carries one TPE "
+            "floor-liner listing; no model year, body type or drive side is recorded "
+            "against it, so the set size is quoted per model rather than fixed by the "
+            "page."),
+        "qa": ("Is this liner listed per set or per piece?",
+               "Per set. The listing is priced at $13-22/set with a minimum order of 10 "
+               "sets, and it states that set size is quoted per model - so how many "
+               "pieces the set contains is confirmed on the quotation rather than "
+               "stated on the page."),
+    },
+    "isuzu-dmax": {
+        "definition": (
+            "The Isuzu DMax is a vehicle entry in this catalogue with a single moulded "
+            "3D TPE floor-liner listing and no recorded model year, body type or drive "
+            "side, so fitment is checked against the mould instead of a year range "
+            "printed on the page."),
+        "qa": ("Can a single set be ordered as a trial?",
+               "Yes. The minimum order on this listing is 1 set, so a trial can be "
+               "placed at that quantity; a first-article sample can also be arranged "
+               "before mass production, and the set composition is confirmed on the "
+               "quotation."),
+    },
+    "jac-js4": {
+        "definition": (
+            "The JAC JS4 is a vehicle entry in this catalogue whose single TPE "
+            "floor-liner listing is priced by the piece rather than by the set, with no "
+            "model year, body type or drive side recorded against it."),
+        "qa": ("Is this listed per piece or per set?",
+               "Per piece. The listing is priced at $8-20/piece with a minimum of 10 "
+               "pieces, and it states that set composition is confirmed on the "
+               "quotation - so the number of pieces a full set contains is settled per "
+               "order, not on the page."),
+    },
 
  }
 
