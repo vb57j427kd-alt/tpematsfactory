@@ -1523,6 +1523,42 @@ VEHICLE_GEO = {
                "quotation - so the number of pieces a full set contains is settled per "
                "order, not on the page."),
     },
+    # 2026-12-10 GEO batch (round-robin: single-listing vehicle pages, slug order,
+    # start = (343 * 3) % 296 -> 141). Facts below are read off the catalogue entry
+    # and the one listing that renders on each page; nothing is inferred.
+    "jac-js8": {
+        "definition": (
+            "The JAC JS8 entry in this catalogue is a cargo liner rather than a footwell "
+            "mat: its one listing is a TPE boot liner shaped to the truck load floor, and "
+            "the entry records a Truck body with no model year or drive side."),
+        "qa": ("Is the JAC JS8 liner a footwell mat or a cargo liner?",
+               "A cargo liner. Its one listing sits in the Trunk Mats & Cargo Liners "
+               "category and is shaped for the truck load floor, priced at $18-20/set with "
+               "a minimum order of 1 set - the page carries no footwell mat for this "
+               "model."),
+    },
+    "jac-refine": {
+        "definition": (
+            "The JAC Refine page carries one 3D TPE floor-liner listing, built from a laser-measured three-dimensional pattern with raised "
+            "side walls and a deep channel, and recorded as an MPV body with no model year "
+            "or drive side."),
+        "qa": ("Is the JAC Refine liner moulded or a flat mat?",
+               "Moulded. The single listing on this page is built from a laser-measured "
+               "three-dimensional form with raised side walls and a deep channel that holds "
+               "slush, grit and spilled drinks away from the carpet, and is priced at "
+               "$14-18/set with a minimum of 10 sets."),
+    },
+    "jac-refine-m3-m4-m5": {
+        "definition": (
+            "This page is a multi-model listing: one 3D TPE floor-liner set is sold under "
+            "three Refine names - M3, M4 and M5 - with anti-slip backing and no model year recorded, so fitment is confirmed per "
+            "variant rather than taken from the page title."),
+        "qa": ("Does one set cover the Refine M3, M4 and M5 alike?",
+               "The page sells one set under three model names - M3, M4 and M5 - and "
+               "records the body as MPV with no model year, so the variant is confirmed "
+               "before the order is placed. The listing is priced at $14-18/set with a "
+               "minimum of 10 sets."),
+    },
 
  }
 
