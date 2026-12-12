@@ -1559,6 +1559,47 @@ VEHICLE_GEO = {
                "before the order is placed. The listing is priced at $14-18/set with a "
                "minimum of 10 sets."),
     },
+    # 2026-12-12 GEO batch (round-robin: single-listing vehicle pages, slug order,
+    # start = (345 * 3) % 296 -> 147). Facts below are read off the catalogue entry
+    # and the one listing that renders on each page; nothing is inferred.
+    "jac-ytterby": {
+        "definition": (
+            "The JAC YTTERBY page is a floor-liner page: its one listing is a moulded "
+            "3D TPE set for the YTTERBY footwells, laser-measured with raised side walls, "
+            "and the catalogue records no model year, body type or drive side for the "
+            "model."),
+        "qa": ("Is the JAC YTTERBY liner priced per set or per piece?",
+               "Per set. The one listing on this page is quoted at $15-20/set with a "
+               "minimum of 10 sets, and it states that set size is quoted per model - so "
+               "how many pieces make up a set is settled on the quotation rather than on "
+               "the page."),
+    },
+    "jeep-cherokee-liberty": {
+        "definition": (
+            "The Jeep Cherokee Liberty page carries one 3.5 mm 3D TPE floor-liner "
+            "listing with no generation code and no drive side recorded, and its tooling "
+            "reference is recorded simply as Cherokee Liberty - one of three Cherokee "
+            "Liberty pages on this site, each carrying a single listing."),
+        "qa": ("Does this Cherokee Liberty page state a generation code or a drive side?",
+               "No. The model is recorded as Cherokee Liberty with no year range, body "
+               "type or drive side, and the listing states that both left- and right-hand "
+               "drive versions can be tooled, so the driver's side is confirmed when the "
+               "order is placed. It is priced at $18-22/set with a minimum of 1 set, "
+               "against $18-23/set on the KJ KK page."),
+    },
+    "jeep-cherokee-liberty-kj-kk": {
+        "definition": (
+            "The Jeep Cherokee Liberty KJ KK page carries a separate floor-liner listing "
+            "from the plain Cherokee Liberty page: it names the KJ and KK generation "
+            "codes, records left-hand drive, and shares the same recorded tooling "
+            "reference, Cherokee Liberty."),
+        "qa": ("Is this the same liner as the other Jeep Cherokee Liberty pages?",
+               "No. This is a separate listing: it names the KJ and KK codes and records "
+               "LHD at $18-23/set with a minimum of 1 set, while the plain Cherokee "
+               "Liberty page states no generation code or drive side at $18-22/set. A "
+               "third page covers a Cherokee Liberty KK 2008-2012 cargo liner in the "
+               "Trunk Mats & Cargo Liners category."),
+    },
 
  }
 
