@@ -1600,6 +1600,52 @@ VEHICLE_GEO = {
                "third page covers a Cherokee Liberty KK 2008-2012 cargo liner in the "
                "Trunk Mats & Cargo Liners category."),
     },
+    # 2026-12-14 GEO batch (round-robin: single-listing vehicle pages, slug order,
+    # start = (347 * 3) % 296 -> 153). Facts below are read off the catalogue entry
+    # and the one listing that renders on each page; nothing is inferred.
+    "jetour-traveller": {
+        "definition": (
+            "The Jetour Traveller page carries exactly one listing, and that listing is a "
+            "cargo liner rather than a floor-liner set: a moulded TPE liner for the cargo "
+            "area with a raised lip, recorded under the tooling reference Jetour "
+            "Traveller, while the catalogue records no model year, body type or drive "
+            "side for the model."),
+        "qa": ("Does this Jetour Traveller page cover floor liners or a cargo liner?",
+               "A cargo liner. The page's single listing sits in the Trunk Mats & Cargo "
+               "Liners category and states cargo-area coverage with a raised lip, at "
+               "$16-18/set with a minimum of 1 set. This model has no floor-liner listing "
+               "in the catalogue, so floor coverage for a Traveller is quoted separately "
+               "and the exact year is confirmed against the mould before the order."),
+    },
+    "jetour-traveller-t2": {
+        "definition": (
+            "The Jetour Traveller T2 page carries one cargo-liner listing - a "
+            "laser-measured 3D TPE liner with a raised lip, sold under the tooling "
+            "reference W Jetour - and the catalogue records no model year, body type or "
+            "drive side for the model."),
+        "qa": ("Is the Traveller T2 the same vehicle page as the T2 Traveller?",
+               "No. They are two separate catalogue entries with one listing each. This "
+               "page is recorded as Traveller T2, its listing carries the tooling "
+               "reference W Jetour at $16-18/set with a minimum of 10 sets, and it states "
+               "that both left- and right-hand drive versions can be tooled. The T2 "
+               "Traveller entry records body type Suv and a tooling reference that reads "
+               "TPE Car Mats, at $16-18/set with a minimum of 1 set. Send the exact model "
+               "and year and the mould is checked before the order is confirmed."),
+    },
+    "jetour-x90": {
+        "definition": (
+            "The Jetour X90 page carries one floor-liner listing: a 3D TPE set with full "
+            "coverage and high side walls, quoted per piece rather than per set, on a "
+            "tooling reference recorded as Jetour X90 PLUS while the model itself is "
+            "recorded as X90 with no year range."),
+        "qa": ("Is the Jetour X90 liner priced per piece or per set?",
+               "Per piece. The one listing on this page is quoted at $12-20/piece with a "
+               "minimum of 10 pieces, unlike the two Jetour Traveller pages, which are "
+               "quoted per set. That listing also states that both left- and right-hand "
+               "drive versions can be tooled, while the catalogue records no drive side "
+               "for this entry, so the driver's side is confirmed when the order is "
+               "placed."),
+    },
 
  }
 
