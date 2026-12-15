@@ -33,6 +33,7 @@ Custom-fit TPE car mats: 3D moulded floor liners, cargo liners and all-weather m
 - [Tooling Rows: 210 Values Behind 738 Listings](https://tpematsfactory.com/blog/car-mat-tooling-values-738-listings-210-strings/): 738 listings print a tooling or model number, but the values resolve to 210 strings: 141 appear once and 14 product phrases cover 371 listings.
 - [OEM and ODM Branding: What 435 Listings State](https://tpematsfactory.com/blog/oem-odm-branding-what-435-listings-state/): 435 of 882 listings state an OEM or ODM option: brand mark, colour and packaging, subject to tooling and sample approval. 447 state none.
 - [857 Listings Name a Model, 25 Wait for Yours](https://tpematsfactory.com/blog/857-listings-name-a-model-25-wait-for-yours/): 857 of 882 listings name a vehicle model and 25 are made to order with none. Of the 857, 716 still ask you to confirm the year before quoting.
+- [Car Mat Set Composition: 89 of 882 Print a Count](https://tpematsfactory.com/blog/car-mat-set-composition-89-listings-state-a-piece-count/): 89 of 882 listings state how many pieces make a set: 69 three-piece, 14 three-or-five, 4 four-piece, 2 five-piece. 633 leave it to the model or the quote.
 
 ## Reference
 
