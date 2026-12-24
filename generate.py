@@ -1681,6 +1681,39 @@ VEHICLE_GEO = {
                "on this page. The catalogue records 2017-2022 for the entry, matching the "
                "page's year field."),
     },
+    # 2026-12-24 GEO batch (round-robin: single-listing vehicle pages, slug order,
+    # start = (357 * 3) % 296 = 183). Facts below come from each page's one
+    # catalogue listing and the fields rendered on that page.
+    "mazda-cx3-cx5-cx30": {
+        "definition": (
+            "The Mazda CX3 / CX5 / CX30 page carries one TPE cargo-liner listing: a "
+            "laser-measured, moulded tray with raised edges for the cargo area, quoted at "
+            "$15-25/set with a one-set minimum."),
+        "qa": ("Which Mazda models does this cargo liner listing name?",
+               "Mazda CX3, CX5 and CX30. The catalogue stores those three model names under "
+               "one cargo-liner listing, and its fitment field says to confirm the model year "
+               "when ordering; no year range is recorded on this page."),
+    },
+    "mercedes-benz-c-class-lwb-2014-2021": {
+        "definition": (
+            "The Mercedes-Benz C Class LWB 2014-2021 page carries one TPE floor-liner "
+            "listing for the 2014-2021 year range, moulded for the vehicle and quoted at "
+            "$12-20/piece with a 10-piece minimum."),
+        "qa": ("Is the Mercedes-Benz C Class LWB listing priced per piece or per set?",
+               "Per piece. The single listing reads $12-20/piece with a minimum order of 10 "
+               "pieces, and its fitment field records the Mercedes-Benz C Class LWB 2014-2021 "
+               "year range. The tooling / model number field reads Mercedes-Benz GLA 2021+-S18."),
+    },
+    "mercedes-benz-c260l": {
+        "definition": (
+            "The Mercedes-Benz C260L page carries one custom-fit TPE floor-liner listing "
+            "for a sedan with LHD recorded in the fitment fields, quoted at $16-20/set "
+            "with a one-set minimum."),
+        "qa": ("Does the Mercedes-Benz C260L page state a drive side and body type?",
+               "Yes. The page records LHD as the drive side and Sedan as the body type. It "
+               "does not record a model year for this entry, so confirm the year when ordering "
+               "and the mould is checked against it."),
+    },
 
   }
 
