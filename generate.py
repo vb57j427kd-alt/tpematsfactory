@@ -68,6 +68,7 @@ function closeQuote(){var m=document.getElementById('modal');if(m)m.classList.re
    var hid=document.getElementById('qProduct'),line=document.getElementById('qfor');
    if(hid)hid.value=p||'';
    if(line)line.textContent=p?('Enquiring about: '+p):'TPE floor liners, all-weather mats and cargo liners - factory-direct FOB pricing.';
+   if(typeof gtag==='function')gtag('event','form_start',{form_id:'quote_form',page_location:location.href});
    m.classList.add('open');
    var n=document.getElementById('qName');
    if(n)setTimeout(function(){n.focus()},60);
@@ -96,6 +97,7 @@ function closeQuote(){var m=document.getElementById('modal');if(m)m.classList.re
      .then(function(r){return r.json()})
      .then(function(d){
        if(d&&d.success){
+         if(typeof gtag==='function')gtag('event','generate_lead',{method:'quote_form',page_location:location.href});
          f.reset();
          var hid=document.getElementById('qProduct');if(hid)hid.value='';
          if(b){b.textContent='Sent - thank you'}
@@ -2032,6 +2034,7 @@ def write_file(rel, text):
 def sitemap_xml():
     today = datetime.now().strftime("%Y-%m-%d")
     rows = [(URL, "1.0", "daily"), (URL + "shop-by-vehicle/", "0.9", "weekly"),
+            (URL + "get-quote/", "0.8", "weekly"),
             (URL + "site-map/", "0.4", "monthly"),
             (URL + "privacy/", "0.3", "yearly")]
     for c in CATEGORIES:
@@ -2113,6 +2116,28 @@ def llms_txt():
     return "\n".join(L) + "\n"
 
 
+def quote_page_html():
+    title = f"Request a Wholesale Quote | {BRAND}"
+    desc = ("Send your vehicle list, target quantity and market for factory-direct TPE mat pricing, tooling confirmation and sample lead time.")[:158]
+    canonical = URL + "get-quote/"
+    body = f"""<body>
+{nav()}
+{breadcrumb([("Home", "/"), ("Request a quote", "")])}
+<section><div class="wrap" style="max-width:860px">
+<div class="sec-head"><div><span class="tag">Wholesale enquiry</span><h1>Request a Wholesale Quote</h1>
+<p style="color:var(--t2);max-width:680px">Send your vehicle list, target quantity and target market. We reply with tooling status, FOB pricing and sample lead time.</p></div></div>
+<div class="feats" style="margin-top:24px">
+<div class="feat"><h4>Vehicle fitment</h4><p>Tell us the make, model, year, body type and drive side.</p></div>
+<div class="feat"><h4>Commercial details</h4><p>Add quantity, destination market, packaging or OEM branding requirements.</p></div>
+<div class="feat"><h4>Samples before bulk</h4><p>We can confirm the mould and arrange a first-article sample before mass production.</p></div>
+</div>
+<p style="margin-top:28px"><a href="javascript:void(0)" onclick="openQuote(this)" class="btn btn-p">Open quote form</a> <a href="https://wa.me/{WA}" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp +{WA}</a></p>
+<p style="color:var(--t3);margin-top:18px">You can also email us directly or send your vehicle list on WhatsApp. No payment is taken on this website.</p>
+</div></section>
+{footer()}"""
+    return shell(title, desc, canonical, og_image("/images/og-default.jpg"), body)
+
+
 def privacy_html():
     """Privacy and cookie notice. Written against what this site actually loads:
     GA4, Microsoft Clarity, the Web3Forms-backed quote form and WhatsApp click-to-chat."""
@@ -2175,6 +2200,7 @@ def main():
         made.append(write_file(vurl(v).strip("/") + "/index.html", vehicle_page(v)))
     made.append(write_file("shop-by-vehicle/index.html", vehicle_index()))
     made.append(write_file("site-map/index.html", site_map()))
+    made.append(write_file("get-quote/index.html", quote_page_html()))
     if ARTICLES:
         made.append(write_file("blog/index.html", blog_index()))
         for a in ARTICLES:
