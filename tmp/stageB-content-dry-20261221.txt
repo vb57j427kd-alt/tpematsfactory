@@ -1,0 +1,4 @@
+batch 21/30  products to process: 0
+
+changed : 0
+skipped (nothing safe to add): 0

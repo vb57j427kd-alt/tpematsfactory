@@ -1,0 +1,20 @@
+catalogue 882 products | batch size 30 | 30 batches
+day ordinal 739968 -> batch 18  (ids 540..569)
+already enhanced (all batches): 875
+this batch: 3 products to consider
+
+--- honda-cr-v-floor-liners-2
+    id=1601893582082  Honda CR V | floor-liners | moq=1 set price=$14-18/set
+    desc words=102 chars=614
+    desc: Custom-fit TPE floor liners for the Honda CR-V. Set composition is confirmed on the quotation. Coverage is built with a laser-measured three-dimensional form, and raised side walls and a deep channel that holds slush, grit and spilled drinks away from the carpet. The TPE compound is odourless, halogen-free and recyclable, and it stays flexible in cold weather instead of cracking. Water does not soak in, so a rinse and a wipe is normally enough to bring it back. Minimum order 1 set. Listed at $14-18/set. Confirm your model year when ordering and we will check the mould. FOB China pricing, worldwide shipping.
+    points(5): ['Moulded to fit Honda CR-V', 'Tooling reference tpe  Car Mats', 'TPE compound that stays flexible in the cold', 'Hose down and wipe to clean', 'From 1 set for trial orders']
+--- changan-eado-floor-liners
+    id=1601894062857  Changan Eado | floor-liners | moq=1 set price=$15-18/set
+    desc words=102 chars=633
+    desc: Custom-fit TPE floor liners for the Changan Eado. Set composition is confirmed on the quotation, moulded for LHD vehicles. Coverage is built with a laser-measured three-dimensional form, and raised side walls and a deep channel that holds slush, grit and spilled drinks away from the carpet. No plasticiser in the TPE compound means no chemical smell in a hot cabin; the material is halogen-free and recyclable. Mud and spills rinse straight off rather than soaking into the material. Minimum order 1 set. Listed at $15-18/set. Confirm your model year when ordering and we will check the mould. FOB China pricing, worldwide shipping.
+    points(5): ['Moulded to fit Changan Eado', 'Built for LHD drive', 'Tooling reference tpe Car Mats', 'Odourless TPE, no plasticiser', 'Mud and slush rinse straight off']
+--- changan-eado-floor-liners-2
+    id=1601894182194  Changan Eado | floor-liners | moq=1 set price=$14-18/set
+    desc words=105 chars=625
+    desc: Custom-fit TPE floor liners for the Changan Eado. Set size is quoted per model, moulded for LHD vehicles. Coverage is built with a laser-measured three-dimensional form, and raised side walls and a deep channel that holds slush, grit and spilled drinks away from the carpet. The TPE compound is odourless, halogen-free and recyclable, and it stays flexible in cold weather instead of cracking. Water does not soak in, so a rinse and a wipe is normally enough to bring it back. Minimum order 1 set. Listed at $14-18/set. Confirm your model year when ordering and we will check the mould. FOB China pricing, worldwide shipping.
+    points(5): ['Moulded to fit Changan Eado', 'Built for LHD drive', 'Tooling reference tpe Car Mats', 'Odourless and halogen-free TPE', 'Mud and slush rinse straight off']

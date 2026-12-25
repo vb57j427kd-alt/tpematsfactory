@@ -1,0 +1,7 @@
+batch 18/30  products to process: 3
+
+changed : 0
+skipped (nothing safe to add): 3
+   honda-cr-v-floor-liners-2  [('Mix liners, mats and cargo liners into o', 'would exceed 110 words'), ('A first-article sample can be arranged b', 'would exceed 110 words'), ('OEM and ODM orders can carry your brand ', 'would exceed 110 words'), ('Both left- and right-hand drive versions', 'would exceed 110 words')]
+   changan-eado-floor-liners  [('Both left- and right-hand drive versions', 'drive-side already stated'), ('Mix liners, mats and cargo liners into o', 'would exceed 110 words'), ('A first-article sample can be arranged b', 'would exceed 110 words'), ('OEM and ODM orders can carry your brand ', 'would exceed 110 words')]
+   changan-eado-floor-liners-2  [('Mix liners, mats and cargo liners into o', 'would exceed 110 words'), ('A first-article sample can be arranged b', 'would exceed 110 words'), ('OEM and ODM orders can carry your brand ', 'would exceed 110 words'), ('Both left- and right-hand drive versions', 'drive-side already stated')]

@@ -1,0 +1,4 @@
+live PRODUCT urls (HEAD) : 882
+catalogue slugs now      : 882
+LIVE PRODUCT URLS LOST   : 0   (redirected: 0, stale page left behind: 0)
+live VEHICLE urls (HEAD) : 422  -> gone from new build: 0

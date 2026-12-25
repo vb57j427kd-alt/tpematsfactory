@@ -1,0 +1,10 @@
+product dirs kept (in catalogue): 882
+already stubs                   : 491
+merged   -> redirect to survivor: 0
+renamed  -> redirect to new     : 0
+dropped  -> redirect to category: 0
+vehicle rename map: 422 old pages, 857 live products
+vehicles in current build            : 422
+  matched to a dir on disk           : 422
+stale vehicle pages swept           : 0  (dirs on disk: 811)
+   of which renamed -> new vehicle page: 0

@@ -1,0 +1,26 @@
+TOTAL 882
+PHRASE sample TOTAL 653
+PHRASE first-article sample TOTAL 491
+PHRASE tool TOTAL 809
+PHRASE tooling TOTAL 770
+PHRASE mould TOTAL 871
+PHRASE custom TOTAL 841
+PHRASE confirm TOTAL 743
+PHRASE colour TOTAL 435
+PHRASE packaging TOTAL 434
+PHRASE left-hand TOTAL 34
+PHRASE right-hand TOTAL 356
+CATEGORY
+floor-liners 604 436 335 556 523 597 572 503 285 284 29 237
+all-weather-mats 79 55 37 74 72 77 74 72 28 28 4 24
+trunk-mats 158 133 99 158 154 156 155 130 112 112 1 95
+double-layer-mats 41 29 20 21 21 41 40 38 10 10 0 0
+EXACT A first-article sample can be arranged before mass production 491
+EXACT sample approval 434
+EXACT tooling check 434
+EXACT Tooling reference 687
+EXACT confirm your model year 674
+CO sample tool 614
+CO sample mould 644
+CO sample confirm 546
+COUNTS Counter({'floor-liners': 604, 'trunk-mats': 158, 'all-weather-mats': 79, 'double-layer-mats': 41})

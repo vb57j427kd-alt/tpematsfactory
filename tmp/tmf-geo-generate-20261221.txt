@@ -1,0 +1,8 @@
+HTML pages written : 1331
+  home             : 1
+  category pages   : 4
+  product pages    : 882
+  vehicle pages    : 422
+  blog pages       : 19
+vehicles.json      : 422 vehicles, 857 linked product cards
+sitemap.xml        : 1331 URLs

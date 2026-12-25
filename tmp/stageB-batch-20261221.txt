@@ -1,0 +1,5 @@
+catalogue 882 products | batch size 30 | 30 batches
+day ordinal 739971 -> batch 21  (ids 630..659)
+already enhanced (all batches): 875
+this batch: 0 products to consider
+

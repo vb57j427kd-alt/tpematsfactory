@@ -1,0 +1,4 @@
+HEAD      locs=1332   distinct lastmod=['2026-12-23']
+worktree  locs=1332   distinct lastmod=['2026-12-24']
+url set identical: True   added: 0  removed: 0
+identical after stripping lastmod: True

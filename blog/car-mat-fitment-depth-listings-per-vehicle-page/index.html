@@ -502,6 +502,7 @@ function closeQuote(){var m=document.getElementById('modal');if(m)m.classList.re
    var hid=document.getElementById('qProduct'),line=document.getElementById('qfor');
    if(hid)hid.value=p||'';
    if(line)line.textContent=p?('Enquiring about: '+p):'TPE floor liners, all-weather mats and cargo liners - factory-direct FOB pricing.';
+   if(typeof gtag==='function')gtag('event','form_start',{form_id:'quote_form',page_location:location.href});
    m.classList.add('open');
    var n=document.getElementById('qName');
    if(n)setTimeout(function(){n.focus()},60);
@@ -530,6 +531,7 @@ function closeQuote(){var m=document.getElementById('modal');if(m)m.classList.re
      .then(function(r){return r.json()})
      .then(function(d){
        if(d&&d.success){
+         if(typeof gtag==='function')gtag('event','generate_lead',{method:'quote_form',page_location:location.href});
          f.reset();
          var hid=document.getElementById('qProduct');if(hid)hid.value='';
          if(b){b.textContent='Sent - thank you'}

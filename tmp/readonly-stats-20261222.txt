@@ -1,0 +1,31 @@
+pages on disk            : 2211  (real 1331 + stubs 880)
+sitemap urls             : 1331
+  on disk but not in sm  : 880
+  in sm but not on disk  : 0
+redirect stubs           : 880
+missing <title>          : 0
+missing description      : 0
+duplicate <title> groups : 1   (pages: 2)
+duplicate desc groups    : 1   (pages: 2)
+title  len min/med/max   : 42/79/111   >60: 1329
+desc   len min/med/max   : 107/155/158   >160: 0
+canonical not self/abs   : 0
+unparseable ld+json      : 0
+broken internal links    : 0
+
+--- duplicate <title> (top 1 of 1) ---
+    x2  3D TPE Floor Liners for Haval H6 2021-2024 - Factory Direct | TPE Mats Fac
+
+--- duplicate description (top 1 of 1) ---
+    x2  Custom-fit 3D TPE floor liners, mats and cargo liners for Ha...
+        /shop-by-vehicle/haval/h6-2021-2024/ | /shop-by-vehicle/haval/h6/
+
+--- on disk but absent from sitemap (top 6 of 880) ---
+    /products/acura-hyundai-kia-jeep-ford-trunk-mats/
+    /products/audi-a4-left-hand-floor-liners-2/
+    /products/audi-a4-left-hand-floor-liners/
+    /products/audi-a6l-left-hand-floor-liners/
+    /products/audi-ford-double-layer-mats/
+    /products/bmw-7series-hot-selling-flooring-floor-liners/
+
+wrote C:\Users\sy911\AccioWork\2026-09-19-09-31-14-323-991e68d4\tools\_logs\seo_audit.json

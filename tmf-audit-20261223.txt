@@ -1,0 +1,1 @@
+C:\Users\sy911\AppData\Roaming\Accio\pre-install\bd5ff2c6816a\python\python.exe: can't open file 'C:\\Users\\sy911\\AccioWork\\2026-09-19-09-31-14-323-991e68d4\\tpematsfactory-site\\tools\\audit_seo.py': [Errno 2] No such file or directory

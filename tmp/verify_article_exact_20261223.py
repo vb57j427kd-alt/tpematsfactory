@@ -1,0 +1,16 @@
+from pathlib import Path
+import re,html
+p=Path('blog/first-article-sample-approval-491-listings/index.html')
+s=p.read_text(encoding='utf-8')
+def strip(x): return re.sub(r'<[^>]+>','',x)
+t=re.search(r'<title>(.*?)</title>',s,re.S|re.I).group(1)
+d=re.search(r'<meta name="description" content="(.*?)"',s,re.S|re.I).group(1)
+article=re.search(r'<article class="wrap post".*?</article>',s,re.S|re.I).group(0)
+print('title_chars',len(html.unescape(strip(t))))
+print('description_chars',len(html.unescape(d)))
+print('h1_count',len(re.findall(r'<h1\b',article,re.I)))
+print('h2_count',len(re.findall(r'<h2\b',article,re.I)))
+print('internal_links',len(re.findall(r'href="/(?!/|javascript:)',article,re.I)))
+print('blog_card',int('first-article-sample-approval-491-listings' in Path('blog/index.html').read_text(encoding='utf-8')))
+print('llms_entry',int('first-article-sample-approval-491-listings' in Path('llms.txt').read_text(encoding='utf-8')))
+print('h2_texts',re.findall(r'<h2\b[^>]*>(.*?)</h2>',article,re.S|re.I))

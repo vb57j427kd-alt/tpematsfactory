@@ -1,0 +1,27 @@
+products 882 vehicles 422
+categories Counter({None: 882})
+spec keys Counter()
+FIELD price [('$8-20/piece', 104), ('$18-20/set', 91), ('$20-25/set', 80), ('$12-20/piece', 64), ('$8-20/set', 54), ('$14-18/set', 43), ('$8-19/set', 42), ('$20-23/set', 33), ('$23-26/set', 29), ('$18-25/set', 28), ('$12-20/set', 28), ('$20-30/set', 25)]
+FIELD moq [('MOQ 1 set', 333), ('MOQ 10 sets', 277), ('MOQ 10 pieces', 172), ('MOQ 5 sets', 41), ('MOQ 4 sets', 19), ('MOQ 1 piece', 14), ('MOQ 5 pieces', 7), ('MOQ 11 sets', 7), ('MOQ 19 sets', 2), ('MOQ 30 sets', 2), ('MOQ 4 pieces', 2), ('MOQ 9 sets', 2)]
+FIELD model_number [('', 882)]
+FIELD tooling [('', 882)]
+FIELD fitment [('{}', 25), ("{'make': 'Chery', 'model': 'Fulwin T9L', 'years': '', 'body': 'Suv', 'hand': '', 'positions': []}", 13), ("{'make': 'Honda', 'model': 'CR V', 'years': '', 'body': '', 'hand': '', 'positions': []}", 12), ("{'make': 'Mitsubishi', 'model': 'TRITON L200', 'years': '', 'body': '', 'hand': '', 'positions': []}", 12), ("{'make': 'Chery', 'model': 'Tiggo', 'years': '', 'body': '', 'hand': '', 'positions': []}", 11), ("{'make': 'Geely', 'model': 'Xingyue L Monjaro', 'years': '', 'body': '', 'hand': '', 'positions': []}", 11), ("{'make': 'BYD', 'model': 'Seagull', 'years': '', 'body': '', 'hand': '', 'positions': []}", 10), ("{'make': 'MG', 'model': 'HS', 'years': '', 'body': '', 'hand': '', 'positions': []}", 10), ("{'make': 'Hyundai', 'model': 'Elantra', 'years': '', 'body': '', 'hand': '', 'positions': []}", 9), ("{'make': 'Toyota', 'model': 'Corolla', 'years': '', 'body': '', 'hand': '', 'positions': []}", 9), ("{'make': 'Toyota', 'model': 'Camry', 'years': '', 'body': '', 'hand': '', 'positions': []}", 8), ("{'make': 'BYD', 'model': 'SONG', 'years': '', 'body': '', 'hand': '', 'positions': []}", 7)]
+FIELD hand [('', 882)]
+FIELD body [('', 882)]
+FIELD years [('', 882)]
+PHRASE sample 653
+PHRASE tool 809
+PHRASE mould 871
+PHRASE mold 1
+PHRASE custom 841
+PHRASE colour 435
+PHRASE color 0
+PHRASE packaging 434
+PHRASE left-hand 34
+PHRASE right-hand 356
+PHRASE OEM 435
+PHRASE ODM 434
+PHRASE vehicle 294
+PHRASE confirm 743
+families 1 multi 1
+CAT None n 882 price_unit Counter({'set': 686, 'piece': 195, 'other': 1}) moq [('MOQ 1 set', 333), ('MOQ 10 sets', 277), ('MOQ 10 pieces', 172), ('MOQ 5 sets', 41), ('MOQ 4 sets', 19), ('MOQ 1 piece', 14), ('MOQ 5 pieces', 7), ('MOQ 11 sets', 7), ('MOQ 19 sets', 2), ('MOQ 30 sets', 2)]

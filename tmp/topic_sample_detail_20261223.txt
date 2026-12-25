@@ -1,0 +1,8 @@
+floor-liners 604 335 284 284 284
+all-weather-mats 79 37 28 28 28
+trunk-mats 158 99 112 112 112
+double-layer-mats 41 20 10 10 10
+TOTAL a first-article sample can be arranged before mass production 491
+TOTAL sample approval 434
+TOTAL tooling check 434
+TOTAL oem and odm orders can carry your brand mark, colour and packaging, subject to a tooling check and sample approval. 434

@@ -1,0 +1,3 @@
+catalogue products : 882
+products with desc : 882
+duplicate groups   : 0   pages: 0
