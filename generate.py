@@ -1716,6 +1716,39 @@ VEHICLE_GEO = {
                "does not record a model year for this entry, so confirm the year when ordering "
                "and the mould is checked against it."),
     },
+    # 2026-12-26 GEO batch (round-robin: single-listing vehicle pages, slug order,
+    # start = (359 * 3) % 296 = 189). Facts below come from each page's one
+    # catalogue listing and the fields rendered on that page.
+    "mercedes-benz-e-class-w214-2024-2026": {
+        "definition": (
+            "The Mercedes-Benz E Class W214 2024-2026 page carries one TPE cargo-liner "
+            "listing in the Trunk Mats & Cargo Liners category, quoted at $14-18/piece "
+            "with a 10-piece minimum and a 2024-2026 fitment field."),
+        "qa": ("What coverage does the Mercedes-Benz E Class W214 2024-2026 listing state?",
+               "Cargo-area coverage with a raised lip. The page records LHD and the "
+               "2024-2026 fitment range; it does not list footwell coverage for this "
+               "single cargo-liner listing."),
+    },
+    "mercedes-benz-e-w214-standard-wheelbase": {
+        "definition": (
+            "The Mercedes-Benz E W214 Standard Wheelbase page carries one TPE cargo-liner "
+            "listing in the Trunk Mats & Cargo Liners category, quoted at $14-20/set "
+            "with a 10-set minimum; the page asks buyers to confirm the model year."),
+        "qa": ("Does the Mercedes-Benz E W214 Standard Wheelbase page state a model year?",
+               "No. The page records no year range and its fitment row says to confirm the "
+               "model year with the factory. The single listing records LHD and cargo-area "
+               "coverage with a raised lip."),
+    },
+    "mercedes-benz-e300-fit": {
+        "definition": (
+            "The Mercedes-Benz E300 Fit page carries one TPE floor-liner listing in the "
+            "3D TPE Floor Liners category, supplied as a 3-piece set at $20-25/set with "
+            "a 10-set minimum; the page asks buyers to confirm the model year."),
+        "qa": ("How many pieces does the Mercedes-Benz E300 Fit listing state?",
+               "Three pieces. The listing is shown as a 3-piece set, with 3D full coverage "
+               "and high side walls in the specifications; the page does not record a model "
+               "year, so confirm the year before mould approval."),
+    },
 
   }
 
