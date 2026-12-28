@@ -1749,6 +1749,39 @@ VEHICLE_GEO = {
                "and high side walls in the specifications; the page does not record a model "
                "year, so confirm the year before mould approval."),
     },
+    # 2026-12-28 GEO batch (round-robin: single-listing vehicle pages, slug
+    # order, start = (361 * 3) % 296 = 195). Facts below come from each
+    # page's one catalogue listing and the fields rendered on that page.
+    "mercedes-benz-e300l-2024-2026": {
+        "definition": (
+            "The Mercedes-Benz E300L 2024-2026 page carries one TPE floor-liner "
+            "listing in the 3D TPE Floor Liners category, supplied for a sedan at "
+            "$20-23/set with a one-set minimum and a 2024-2026 fitment field."),
+        "qa": ("What vehicle details does the Mercedes-Benz E300L 2024-2026 listing state?",
+               "The listing states Mercedes-Benz E300L 2024-2026, Sedan, and a "
+               "2024-2026 fitment range. It is priced at $20-23/set with a minimum "
+               "order of 1 set."),
+    },
+    "mercedes-benz-e300l-sport": {
+        "definition": (
+            "The Mercedes-Benz E300L Sport 2024 page carries one TPE floor-liner "
+            "listing in the 3D TPE Floor Liners category, quoted at $12-20/piece "
+            "with a 10-piece minimum and a 2024 fitment field."),
+        "qa": ("Is the Mercedes-Benz E300L Sport listing priced per piece or per set?",
+               "Per piece. The single listing reads $12-20/piece with a minimum order "
+               "of 10 pieces, and its fitment field records Mercedes-Benz E300L Sport "
+               "2024."),
+    },
+    "mercedes-benz-glc": {
+        "definition": (
+            "The Mercedes-Benz GLC page carries one TPE floor-liner listing in the "
+            "3D TPE Floor Liners category, quoted at $12-20/piece with a 10-piece "
+            "minimum; the page asks buyers to confirm the model year."),
+        "qa": ("Does the Mercedes-Benz GLC page state a model year?",
+               "No. The catalogue gives no year range for this entry. The single "
+               "listing reads $12-20/piece with a minimum order of 10 pieces, and "
+               "the fitment row says to confirm the model year with the factory."),
+    },
 
   }
 
