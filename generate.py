@@ -1786,9 +1786,25 @@ VEHICLE_GEO = {
   }
 
 
+def vehicle_geo(v):
+    """Resolve GEO copy for both legacy make-prefixed and model-only slugs."""
+    slug = v.get("slug", "")
+    make = re.sub(r"[^a-z0-9]+", "-", v.get("make", "").lower()).strip("-")
+    keys = [slug]
+    prefix = make + "-"
+    if slug.startswith(prefix):
+        keys.append(slug[len(prefix):])
+    else:
+        keys.append(prefix + slug)
+    for key in keys:
+        if key in VEHICLE_GEO:
+            return VEHICLE_GEO[key]
+    return None
+
+
 def geo_lead(v, prods):
     """Definition sentence + counted numbers, or "" for pages not in VEHICLE_GEO."""
-    g = VEHICLE_GEO.get(v.get("slug"))
+    g = vehicle_geo(v)
     if not g:
         return ""
     if not prods:
@@ -1807,7 +1823,7 @@ def geo_lead(v, prods):
 def vehicle_page(v):
     canonical = URL.rstrip("/") + vurl(v)
     prods = products_for_vehicle(v)
-    geo = VEHICLE_GEO.get(v.get("slug"))
+    geo = vehicle_geo(v)
     faq_items = vehicle_faq(v)
     geo_html = ""
     if geo:
