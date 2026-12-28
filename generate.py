@@ -1752,7 +1752,7 @@ VEHICLE_GEO = {
     # 2026-12-28 GEO batch (round-robin: single-listing vehicle pages, slug
     # order, start = (361 * 3) % 296 = 195). Facts below come from each
     # page's one catalogue listing and the fields rendered on that page.
-    "e300l-2024-2026": {
+    "mercedes-benz-e300l-2024-2026": {
         "definition": (
             "The Mercedes-Benz E300L 2024-2026 page carries one TPE floor-liner "
             "listing in the 3D TPE Floor Liners category, supplied for a sedan at "
@@ -1762,7 +1762,7 @@ VEHICLE_GEO = {
                "2024-2026 fitment range. It is priced at $20-23/set with a minimum "
                "order of 1 set."),
     },
-    "e300l-sport": {
+    "mercedes-benz-e300l-sport": {
         "definition": (
             "The Mercedes-Benz E300L Sport 2024 page carries one TPE floor-liner "
             "listing in the 3D TPE Floor Liners category, quoted at $12-20/piece "
@@ -1772,7 +1772,7 @@ VEHICLE_GEO = {
                "of 10 pieces, and its fitment field records Mercedes-Benz E300L Sport "
                "2024."),
     },
-    "glc": {
+    "mercedes-benz-glc": {
         "definition": (
             "The Mercedes-Benz GLC page carries one TPE floor-liner listing in the "
             "3D TPE Floor Liners category, quoted at $12-20/piece with a 10-piece "
