@@ -1782,6 +1782,44 @@ VEHICLE_GEO = {
                "listing reads $12-20/piece with a minimum order of 10 pieces, and "
                "the fitment row says to confirm the model year with the factory."),
     },
+    # 2026-12-30 GEO batch (round-robin: single-listing vehicle pages, slug
+    # order, start = (363 * 3) % 296 = 201). Facts below come from each
+    # page's one catalogue listing and the fields rendered on that page.
+    "mg-hs-lightweight": {
+        "definition": (
+            "MG HS Lightweight cargo liners are custom-fit TPE trunk mats moulded "
+            "to fit the MG HS Lightweight, with cargo-area coverage and a raised "
+            "lip, in a TPE compound that stays flexible in the cold."),
+        "qa": ("Is the MG HS Lightweight listing a floor mat set or a cargo liner?",
+               "A cargo liner. The single listing is a TPE Cargo Liner for the MG HS "
+               "Lightweight, its coverage row reads Cargo-area coverage, raised lip, "
+               "and it is quoted at $8-20/set with a minimum order of 10 sets. The "
+               "page carries no footwell floor-liner listing for this model."),
+    },
+    "mg-hs-liquid": {
+        "definition": (
+            "MG HS Liquid cargo liners are custom-fit moulded TPE trunk mats for "
+            "the MG HS Liquid, with cargo-area coverage and a raised lip, in an "
+            "odourless, halogen-free TPE compound."),
+        "qa": ("Why does the MG HS Liquid listing read \"MG HS Dust Proof Liquid\"?",
+               "The catalogue records the model as MG HS Liquid, which is the name "
+               "on the page and in the fitment row. The listing's own description "
+               "and first bullet call the vehicle MG HS Dust Proof Liquid, so send "
+               "the exact model and year and the mould is checked against that "
+               "before the order is confirmed."),
+    },
+    "mg-hs-rain": {
+        "definition": (
+            "MG HS Rain cargo liners are custom-fit TPE trunk mats for the MG HS "
+            "Rain, with cargo-area coverage and a raised lip, in a TPE compound "
+            "that keeps its shape in freezing temperatures."),
+        "qa": ("Does the MG HS Rain page state a model year?",
+               "No. The catalogue gives no year range for this entry and the "
+               "fitment row reads MG HS Rain - confirm year with us. The single "
+               "listing is a TPE cargo liner quoted at $8-20/set with a minimum "
+               "order of 10 sets; send the model year and body type and the mould "
+               "is checked before the order is confirmed."),
+    },
 
   }
 
