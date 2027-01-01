@@ -39,6 +39,7 @@ Custom-fit TPE car mats: 3D moulded floor liners, cargo liners and all-weather m
 - [First-Article Samples: 491 Listings State the Step](https://tpematsfactory.com/blog/first-article-sample-approval-491-listings/): 491 of 882 listings state that a first-article sample can be arranged before mass production; 434 also print tooling check and sample approval terms.
 - [Car Mat Spec Tables: Six Rows, 13 Values Left Off](https://tpematsfactory.com/blog/car-mat-spec-table-six-rows-13-values-left-off/): Every product page prints at most six spec rows: four on all 882 listings, tooling on 738. On 13 pages a tooling value in the data is not printed.
 - [Car Mat Selling Points: 4,243 Bullets on 882 Pages](https://tpematsfactory.com/blog/car-mat-selling-points-4243-bullets-882-pages/): Product pages print four or five selling points: 4,243 bullets in all, 896 distinct. On 618 pages the trial-order bullet repeats the MOQ row exactly.
+- [Vehicle Page Years: 114 From Listings, 304 Blank](https://tpematsfactory.com/blog/vehicle-page-years-114-from-listings-304-left-blank/): Of 422 vehicle pages, 114 print a year from a listing title, 4 a model-generation reference and 304 ask for the year. 141 listings state one.
 
 ## Reference
 
